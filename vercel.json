@@ -1,0 +1,15 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "routes": [
+    { "src": "/", "dest": "/index.html" },
+    { "src": "/wallets", "dest": "/wallets.html" },
+    { "src": "/referral", "dest": "/referral.html" },
+    { "src": "/leaderboard", "dest": "/leaderboard.html" },
+    { "src": "/history", "dest": "/history.html" },
+    { "src": "/claim", "dest": "/claim.html" },
+    { "src": "/staking", "dest": "/staking.html" },
+    { "src": "/bridge", "dest": "/bridge.html" },
+    { "src": "/(.*)", "dest": "/$1" }
+  ]
+}
