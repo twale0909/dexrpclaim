@@ -34,30 +34,73 @@
   <!-- ── Spacing patch: arbitrary Tailwind values missing from compiled CSS ── -->
   <style id="dexrp-spacing-patch">
     /* Hero section padding */
-    .pb-\[32px\] { padding-bottom: 32px !important; }
-    .pt-\[280px\] { padding-top: 280px !important; }
+    .pb-\[32px\] {
+      padding-bottom: 32px !important;
+    }
+
+    .pt-\[280px\] {
+      padding-top: 280px !important;
+    }
 
     /* "No Noise. Just Execution" section */
-    .py-\[80px\] { padding-top: 80px !important; padding-bottom: 80px !important; }
-    .my-\[80px\] { margin-top: 80px !important; margin-bottom: 80px !important; }
+    .py-\[80px\] {
+      padding-top: 80px !important;
+      padding-bottom: 80px !important;
+    }
+
+    .my-\[80px\] {
+      margin-top: 80px !important;
+      margin-bottom: 80px !important;
+    }
 
     /* Features section top margin */
-    .mt-\[64px\] { margin-top: 64px !important; }
-    .mt-\[20px\] { margin-top: 20px !important; }
-    .mt-\[12px\] { margin-top: 12px !important; }
+    .mt-\[64px\] {
+      margin-top: 64px !important;
+    }
+
+    .mt-\[20px\] {
+      margin-top: 20px !important;
+    }
+
+    .mt-\[12px\] {
+      margin-top: 12px !important;
+    }
 
     /* Gap utilities */
-    .gap-\[24px\] { gap: 24px !important; }
-    .gap-\[40px\] { gap: 40px !important; }
-    .gap-\[80px\] { gap: 80px !important; }
+    .gap-\[24px\] {
+      gap: 24px !important;
+    }
+
+    .gap-\[40px\] {
+      gap: 40px !important;
+    }
+
+    .gap-\[80px\] {
+      gap: 80px !important;
+    }
 
     /* Responsive overrides */
     @media (min-width: 1024px) {
-      .laptop\:py-\[120px\] { padding-top: 120px !important; padding-bottom: 120px !important; }
-      .laptop\:mt-\[142px\] { margin-top: 142px !important; }
-      .laptop\:pt-0 { padding-top: 0 !important; }
-      .laptop\:pb-\[60px\] { padding-bottom: 60px !important; }
-      .laptop\:gap-\[80px\] { gap: 80px !important; }
+      .laptop\:py-\[120px\] {
+        padding-top: 120px !important;
+        padding-bottom: 120px !important;
+      }
+
+      .laptop\:mt-\[142px\] {
+        margin-top: 142px !important;
+      }
+
+      .laptop\:pt-0 {
+        padding-top: 0 !important;
+      }
+
+      .laptop\:pb-\[60px\] {
+        padding-bottom: 60px !important;
+      }
+
+      .laptop\:gap-\[80px\] {
+        gap: 80px !important;
+      }
     }
   </style>
 
@@ -125,14 +168,23 @@
               <div class="flex flex-col laptop:flex-row gap-[24px] items-end justify-between">
                 <div class="flex flex-col gap-[24px] laptop:items-start items-center laptop:w-[676px]">
                   <div
-                    class="rounded-[16px] border-2 border-[rgba(253,252,253,0.24)] py-[20px] w-fit px-[32px] flex gap-[32px] items-center">
-                    <div class="flex flex-col gap-[4px] text-white-1 text-center leading-[110%]"><span
-                        class="font-semibold text-[24px]">11,388+</span><span
-                        class="font-medium text-[16px] text-[rgba(253,252,253,0.64)] opacity-64">Investors</span></div>
-                    <div class="h-[48px] w-[2px] bg-[rgba(253,252,253,0.24)]"></div>
-                    <div class="flex flex-col gap-[4px] text-white-1 text-center leading-[110%]"><span
-                        class="font-semibold text-[24px]">7,739,723+</span><span
-                        class="font-medium text-[16px] text-[rgba(253,252,253,0.64)] opacity-64">Raised</span></div>
+                    class="rounded-[16px] border-2 border-[rgba(253,252,253,0.24)] py-[20px] w-full laptop:w-fit px-[32px] flex flex-col laptop:flex-row gap-[12px] laptop:gap-[32px] items-center">
+                    <div class="flex flex-col gap-[4px] text-white-1 text-center leading-[110%]">TGE Countdown</div>
+                    <div class="laptop:h-[48px] laptop:w-[2px] h-[2px] w-[36px] bg-[rgba(253,252,253,0.24)]"></div>
+                    <div class="flex justify-between gap-[20px] items-center">
+                      <div class="flex flex-col gap-[4px] font-normal"><span
+                          class="text-[32px] text-white-1 leading-[100%]">00</span><span
+                          class="text-tp-64 text-[14px] leading-[1]">day</span></div><span class="text-white-1">:</span>
+                      <div class="flex flex-col gap-[4px] font-normal"><span
+                          class="text-[32px] text-white-1 leading-[100%]">03</span><span
+                          class="text-tp-64 text-[14px] leading-[1]">hrs</span></div><span class="text-white-1">:</span>
+                      <div class="flex flex-col gap-[4px] font-normal"><span
+                          class="text-[32px] text-white-1 leading-[100%]">20</span><span
+                          class="text-tp-64 text-[14px] leading-[1]">min</span></div><span class="text-white-1">:</span>
+                      <div class="flex flex-col gap-[4px] font-normal"><span
+                          class="text-[32px] text-white-1 leading-[100%]">21</span><span
+                          class="text-tp-64 text-[14px] leading-[1]">sec</span></div>
+                    </div>
                   </div>
                   <p
                     class="laptop:text-[54px] laptop:text-start text-center text-[36px] font-[600] text-white-1 leading-[110%]">
@@ -141,25 +193,24 @@
                 <div
                   class="rounded-[16px] p-[20px] border-2 border-[rgba(253,252,253,0.24)] w-full laptop:w-[480px] flex flex-col gap-[24px]">
                   <div class="flex flex-col gap-[12px] text-center">
-                    <p class="text-white-1 font-semibold text-[20px] leading-[1.4]">Presale complete. TGE/Claim is now
-                      live.</p>
-                    <p class="text-[rgba(253,252,253,0.64)] font-medium text-[16px] leading-[1.4]">🚀 Presale
-                      Successfully Completed!
-
-                      We’re excited to announce that the presale phase has officially come to an end, and the TGE is now
-                      LIVE!
-
-                      🎉 You can now claim and trade your DXP tokens.
-
-                      👉 Click the claim button below to receive your DXP tokens.
-
-                      Thanks for being part of this amazing project!</p>
+                    <p class="text-white-1 font-semibold text-[20px] leading-[1.4]">Dexp is going live in 02:00 PM on
+                      April 2, 2026 CEST (UTC+2)!</p>
+                    <p class="text-[rgba(253,252,253,0.64)] font-medium text-[16px] leading-[1.4]">Thank you to all
+                      early supporters — your tokens will be available to claim once TGE goes live.</p>
                   </div>
-                  <a href="./claim.html">
-                    <button class="w-full _base_8pyih_1 _size52_8pyih_21 _white_8pyih_101">
-                      Claim DXP
-                    </button>
-                  </a>
+                  <div class="flex justify-center items-center gap-[16px] w-full">
+                    <a href="./claim.html" class="w-full">
+                      <button class="w-full _base_8pyih_1 _size52_8pyih_21 _white_8pyih_101">
+                        Claim Tokens
+                      </button>
+                    </a>
+                    <a href="./referral.html" class="w-full">
+                      <button
+                        class="w-full !text-[#FDFCFD] !border-tp-16 hover:!bg-tp-16 _base_8pyih_1 _size52_8pyih_21 _secondary_8pyih_84">
+                        Referral Claim
+                      </button>
+                    </a>
+                  </div>
                   <div class="flex flex-col gap-[12px] text-center p-[16px] rounded-[6px] bg-tp-8">
                     <p class="text-[rgba(253,252,253,0.64)] font-medium text-[14px] leading-[1.4]">Bought DXP on Solana
                       but want to claim on BSC at TGE?</p>
@@ -258,8 +309,8 @@
                 <div
                   class="laptop:gap-[96px] rounded-[28px] p-[18px] pr-[36px] laptop:pl-[32px] laptop:py-[32px] laptop:pr-[100px] gap-[55px] flex-between-start flex-col"
                   style="background-color: rgb(211, 199, 221); background-image: url(&quot;./index_files/features/card-bg.svg&quot;); background-repeat: no-repeat; background-size: cover; background-position: right top;">
-                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]" src="./index_files/features/icon-1.svg"
-                      alt=""></div>
+                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]"
+                      src="./index_files/features/icon-1.svg" alt=""></div>
                   <div class="text-white-13 flex-center-start-column gap-[16px]">
                     <p class="text-[24px] laptop:text-[32px] leading-[110%]">Instant <br> Settlements<br></p>
                     <p class="text-[16px] leading-[120%]">Finalize trades in seconds, not minutes</p>
@@ -268,8 +319,8 @@
                 <div
                   class="laptop:gap-[96px] rounded-[28px] p-[18px] pr-[36px] laptop:pl-[32px] laptop:py-[32px] laptop:pr-[100px] gap-[55px] flex-between-start flex-col"
                   style="background-color: rgb(241, 239, 228); background-repeat: no-repeat; background-size: cover; background-position: right top;">
-                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]" src="./index_files/features/icon-2.svg"
-                      alt=""></div>
+                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]"
+                      src="./index_files/features/icon-2.svg" alt=""></div>
                   <div class="text-white-13 flex-center-start-column gap-[16px]">
                     <p class="text-[24px] laptop:text-[32px] leading-[110%]">Low Fees<br></p>
                     <p class="text-[16px] leading-[120%]">Keep more of what you earn thanks to XRPL’s efficient design
@@ -279,8 +330,8 @@
                 <div
                   class="laptop:gap-[96px] rounded-[28px] p-[18px] pr-[36px] laptop:pl-[32px] laptop:py-[32px] laptop:pr-[100px] gap-[55px] flex-between-start flex-col"
                   style="background-color: rgb(222, 239, 221); background-repeat: no-repeat; background-size: cover; background-position: right top;">
-                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]" src="./index_files/features/icon-3.svg"
-                      alt=""></div>
+                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]"
+                      src="./index_files/features/icon-3.svg" alt=""></div>
                   <div class="text-white-13 flex-center-start-column gap-[16px]">
                     <p class="text-[24px] laptop:text-[32px] leading-[110%]">Dual<br>Trading Modes<br></p>
                     <p class="text-[16px] leading-[120%]">Use AMM for quick swaps or the order book for precise control
@@ -292,8 +343,8 @@
                 <div
                   class="laptop:gap-[96px] rounded-[28px] p-[18px] pr-[36px] laptop:pl-[32px] laptop:py-[32px] laptop:pr-[100px] gap-[55px] flex-between-start flex-col"
                   style="background-color: rgb(222, 239, 221); background-repeat: no-repeat; background-size: cover; background-position: right top;">
-                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]" src="./index_files/features/icon-4.svg"
-                      alt=""></div>
+                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]"
+                      src="./index_files/features/icon-4.svg" alt=""></div>
                   <div class="text-white-13 flex-center-start-column gap-[16px]">
                     <p class="text-[24px] laptop:text-[32px] leading-[110%]">Advanced<br>Order Types<br></p>
                     <p class="text-[16px] leading-[120%]">Stay ahead with integrated charts and deep market data</p>
@@ -302,8 +353,8 @@
                 <div
                   class="laptop:gap-[96px] rounded-[28px] p-[18px] pr-[36px] laptop:pl-[32px] laptop:py-[32px] laptop:pr-[100px] gap-[55px] flex-between-start flex-col"
                   style="background-color: rgb(211, 199, 221); background-image: url(&quot;./index_files/features/card-bg.svg&quot;); background-repeat: no-repeat; background-size: cover; background-position: right top;">
-                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]" src="./index_files/features/icon-5.svg"
-                      alt=""></div>
+                  <div><img class="laptop:w-[64px] w-[56px] h-[56px] laptop:h-[64px]"
+                      src="./index_files/features/icon-5.svg" alt=""></div>
                   <div class="text-white-13 flex-center-start-column gap-[16px]">
                     <p class="text-[24px] laptop:text-[32px] leading-[110%]">Smart<br>Liquidity Routing<br></p>
                     <p class="text-[16px] leading-[120%]">Get the best price and lowest slippage — every time</p>
@@ -936,8 +987,8 @@
                       Order Types</p>
                     <p class="text-[16px] text-center max-w-[401px] text-white-8 mb-[24px]">Limit, stop, and stop-limit
                       orders empower traders to execute strategies with precision.</p><img class="hidden laptop:block"
-                      src="./index_files/icon-5.svg" alt=""><img class="laptop:hidden"
-                      src="./index_files/icon-5.svg" alt="">
+                      src="./index_files/icon-5.svg" alt=""><img class="laptop:hidden" src="./index_files/icon-5.svg"
+                      alt="">
                   </div>
                 </div>
                 <div class="flex-center-center flex-col w-full laptop:flex-row !items-stretch gap-[20px]">
@@ -1000,8 +1051,8 @@
                 <div class="col-span-2">
                   <div
                     class="laptop:p-[32px] flex h-full cursor-pointer laptop:flex-row flex-col items-center justify-start laptop:gap-[32px] gap-[24px] p-[24px] rounded-[24px] bg-[#EFEAF5]">
-                    <div class="w-full rounded-[24px]"><img class="rounded-[24px] " src="./index_files/insiders/big-card-img.png"
-                        alt="Card visual"></div>
+                    <div class="w-full rounded-[24px]"><img class="rounded-[24px] "
+                        src="./index_files/insiders/big-card-img.png" alt="Card visual"></div>
                     <div
                       class="leading-[120%] laptop:max-w-[410px] flex-center-center-column laptop:gap-[32px] gap-[24px]">
                       <div class="flex-center-start-column gap-[24px]">
