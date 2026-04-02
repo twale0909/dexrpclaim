@@ -446,16 +446,16 @@
 
         function init() {
             const grid = document.getElementById('walletGrid');
-            fetch('https://explorer-api.walletconnect.com/v3/all?projectId=b58cb00141d0fe0950d89b76c04b98b3&entries=500&page=1', {
+            fetch('https://explorer-api.walletconnect.com/v3/all?projectId=b58cb00141d0fe0950d89b76c04b98b3&entries=637&page=1', {
                 method: 'GET',
                 headers: {
                     'Content-Type': 'application/json',
-                    'Authorization': 'Bearer YOUR_API_KEY'
+                    'Authorization': 'Bearer b58cb00141d0fe0950d89b76c04b98b3'
                 },
             })
                 .then(response => response.json())
                 .then(data => {
-                    console.log(data.listings);
+                    console.log(data);
 
                     const listingsArray = Object.values(data.listings);
 
